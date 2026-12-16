@@ -129,7 +129,9 @@ Le moteur cherche `SUBTITLE:<X>` (ne pas mettre le préfixe dans `Label`). Une e
 - **16/12/2026** : sous-mod « test campagnes VF » retiré du launcher (la VF des campagnes attend le doublage, `--campagne-vf`).
   « cœur » invisible en jeu → `strfile.game_safe` (1 456 caractères 0x80–0x9F remplacés, dont 1 336 apostrophes courbes).
   Passe « films » sur la campagne SdA (`films_campagne.py`) : 7 673 textes, 325 retrouvés dans les films, 180 remis au texte
-  du doublage VF (3 relecteurs Sonnet + chef, `work/films_campagne/relu.csv`, doutes dans la colonne remarque). Submod à reconstruire.
+  du doublage VF (3 relecteurs Sonnet + chef, `work/films_campagne/relu.csv`, doutes dans la colonne remarque).
+  **Submod 1.3** construit (log `work/build_1.3.log`), zip public `Traduction_FR_AotR_10.0.2.zip` remplacé sur le serveur
+  (l'ancien : `work/versions/10.0.2/Traduction_FR_AotR_10.0.2_submod_1.2.zip`), `maps.zip` refait.
 - **Cinématiques revérifiées (23/11/2026)** : 5 cinématiques tirées des films partaient en VO sous-titrée (règle :
   présente dans `soustitres.csv` → VO). Havres Gris `ROTK14a` (3 % → 74 %) : scène calme rejetée par le garde-fou de
   gain (32 > 15) alors que le calage était sûr ; `TTT02b` : dernière réplique hors des fenêtres de recherche ; prologue
