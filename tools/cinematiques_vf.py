@@ -5,7 +5,10 @@ montés à partir des films de P. Jackson ou des cinématiques d'EA. Pour chaque
   1. chaque morceau est recherché dans les sources (flux spectral par bandes, à 10 puis 50 trames/s) ;
   2. calage fin à 8 kHz : décalage et vitesse (24 contre 23,976 i/s) ;
   3. la VF de la source est posée au même endroit, au niveau sonore d'AotR. Le reste (montage, musique
-     ou narration propres à AotR) est gardé tel quel.
+     ou narration propres à AotR) est gardé tel quel ;
+  4. passe de secours sur ce reste (`remixed`) : une réplique du film qu'AotR a posée sur une autre musique
+     (Conseil d'Elrond, Dwarrowdelf…) est retrouvée par la bande de la voix près des morceaux voisins ; Demucs
+     (facultatif) sépare voix et musique, et la voix VF du film est posée sur la musique d'AotR.
 
 Usage : python tools/cinematiques_vf.py <sortie> [<extrait> ou "<motif*>"…] [--controle] [--sans-ea] [--voix]
   Sans extrait : tout data/audio/speech du mod. Écrit <sortie>/<nom>.mp3 (VF) et <sortie>/liste.csv.
@@ -154,7 +157,9 @@ def find(W, sources, cache_fft):
 def segment(C, sources):
     """Découpe l'extrait en morceaux [(source, décalage) ou None, début, fin, score] (s)."""
     w, cands = int(4 * FPS), set()
-    for a in range(0, max(1, len(C) - w + 1), int(2 * FPS)):
+    starts = list(range(0, max(1, len(C) - w + 1), int(2 * FPS)))
+    starts += [max(0, len(C) - w)]     # fenêtre collée à la fin (TTT02b : « Lead the way, Sméagol » en dernier)
+    for a in sorted(set(starts)):
         si, k, s = find(C[a:a + w], sources, {})
         if s >= MIN_SCORE:
             cands.add((si, k - a))
@@ -277,7 +282,8 @@ def build(clip, sources, out_dir, controle=False):
     aotr = decode(clip, sr=OUT_SR, channels=2).reshape(-1, 2)
     out, out_vo = aotr.copy(), aotr.copy()
     fade = int(0.004 * OUT_SR)
-    detail, used, done, gaps = [], [], 0.0, []
+    detail, used, done, gaps = [], [], 0.0, []      # detail : (début, fin, texte)
+    holes = []                                      # passages laissés à AotR : (début, fin, raison)
 
     def place(y, piece, start):         # chaque morceau à sa position exacte : aucune dérive aux raccords
         piece = piece[:len(y) - start].copy()
@@ -293,26 +299,53 @@ def build(clip, sources, out_dir, controle=False):
         b = total if b >= total - BLOCK else b
         dur, start = b - a, int(round(a * OUT_SR))
         if lab is None:
-            detail.append(f'{a:.1f}-{b:.1f} AotR')
+            holes.append((a, b, ''))
             continue
         si, off = lab
         src = sources[si]
         t, speed, fine = refine(clip8k, src, off / FPS + a, a, dur)
         if fine < 0.5:
-            detail.append(f'{a:.1f}-{b:.1f} AotR (calage incertain)')
+            holes.append((a, b, ' (calage incertain)'))
             continue
         vo = stereo(*src.eng, t, dur, speed)
         vf = stereo(*src.fre, t, dur, speed)
         g = rms(aotr[start:start + len(vo)]) / rms(vo)
-        if not 0.1 < g < 15:            # correspondance sur un silence
-            detail.append(f'{a:.1f}-{b:.1f} AotR (gain {g:.0f})')
+        # correspondance sur un silence ; mais un calage fin sûr tolère un gros gain (scène calme du film
+        # remontée par AotR : Havres Gris, gain 32 pour une qualité de 0,96)
+        if not 0.1 < g < (60 if fine >= 0.8 else 15):
+            holes.append((a, b, f' (gain {g:.0f})'))
             continue
         place(out, vf * g, start)
         place(out_vo, vo * g, start)
         done += dur
         gaps.append((dur, voice_gap(vo, vf)))
         used.append(src.name)
-        detail.append(f'{a:.1f}-{b:.1f} {src.name} {t:.2f}s')
+        detail.append((a, b, f'{src.name} {t:.2f}s'))
+    # passe de secours : répliques des films qu'AotR a remixées sur une autre musique ; trous voisins réunis
+    # (le découpage alterne souvent « AotR » et « calage incertain » par bouts de moins d'1 s)
+    merged = []
+    for a, b, why in holes:
+        if merged and abs(merged[-1][1] - a) < 1e-6:
+            merged[-1][1] = b
+        else:
+            merged.append([a, b, why])
+    for a, b, why in merged:
+        cut = a
+        for s, e, src, t, piece, piece_vo, gap in remixed(clip, name, a, b, segs, sources,
+                                                          os.path.join(out_dir, 'cache', 'demucs')):
+            if s > cut:
+                detail.append((cut, s, 'AotR' + why))
+            start = int(round(s * OUT_SR))
+            place(out, piece, start)
+            place(out_vo, piece_vo, start)
+            done += e - s
+            gaps.append((e - s, gap))
+            used.append(src.name)
+            detail.append((s, e, f'{src.name} {t:.2f}s (voix seule)'))
+            cut = e
+        if b > cut:
+            detail.append((cut, b, 'AotR' + why))
+    detail = [f'{a:.1f}-{b:.1f} {txt}' for a, b, txt in sorted(detail)]
     if done:
         ext = os.path.splitext(clip)[1].lower()
         encode(out, os.path.join(out_dir, name + ext), clip)
@@ -330,6 +363,139 @@ def bandpass(x, lo=300, hi=3400, sr=FINE_SR):
     f = np.fft.rfftfreq(len(x), 1 / sr)
     X[(f < lo) | (f > hi)] = 0
     return np.fft.irfft(X, len(x))
+
+
+VOICE_MIN = 0.6     # bloc de 1 s retrouvé seul dans la bande de la voix du film : donne un calage
+FIXED_MIN = 0.35    # bloc de 1 s vérifié à un calage déjà trouvé (pas de recherche, donc seuil plus bas)
+ENV_MIN = 0.6       # enveloppes de la voix d'AotR et de la voix VO du film, isolées par Demucs
+NEAR = 60           # recherche à ±60 s du calage des morceaux voisins
+
+
+def voice_search(xbp, a, b, src, lo, hi):
+    """Blocs de 1 s (pas de 0,5 s) de [a, b] retrouvés dans la voix de `src` entre lo et hi (s).
+    xbp : l'extrait à 8 kHz, bande 300-3 400 Hz. -> (voix du film, lo, [(t, décalage source - extrait)])"""
+    lo, n = max(0.0, lo), FINE_SR
+    y = bandpass(decode(*src.eng, sr=FINE_SR, start=lo, dur=hi - lo))
+    if len(y) < n:
+        return y, lo, []
+    e = np.concatenate([[0], np.cumsum(y.astype(np.float64) ** 2)])
+    nfft = 1 << int(np.ceil(np.log2(len(y) + n)))
+    Y = np.fft.rfft(y, nfft)
+    out = []
+    for t in np.arange(a, b - 0.99, 0.5):
+        x = xbp[int(t * FINE_SR):int(t * FINE_SR) + n]
+        if len(x) < n or np.linalg.norm(x) < 1e-3:
+            continue
+        r = np.fft.irfft(Y * np.conj(np.fft.rfft(x, nfft)), nfft)[:len(y) - n + 1]
+        c = r / (np.sqrt(np.maximum(e[n:] - e[:-n], 0)) * np.linalg.norm(x) + 1e-9)
+        j = int(np.argmax(c))
+        if c[j] >= VOICE_MIN:
+            out.append((float(t), lo + j / FINE_SR - float(t)))
+    return y, lo, out
+
+
+def fixed_corr(xbp, y, lo, t, d, lag=80):
+    """Corrélation du bloc [t, t+1 s] de l'extrait avec la voix du film au calage d (±10 ms)."""
+    i, k = int(t * FINE_SR), int((t + d - lo) * FINE_SR)
+    x = xbp[i:i + FINE_SR]
+    if len(x) < FINE_SR or k - lag < 0 or k + lag + FINE_SR > len(y) or np.linalg.norm(x) < 1e-3:
+        return 0.0
+    w = y[k - lag:k + lag + FINE_SR]
+    r = np.correlate(w, x, 'valid')
+    e = np.concatenate([[0], np.cumsum(w.astype(np.float64) ** 2)])
+    c = r / (np.sqrt(np.maximum(e[FINE_SR:] - e[:-FINE_SR], 0)) * np.linalg.norm(x) + 1e-9)
+    return float(c.max())
+
+
+def separate(paths, work):
+    """Demucs (htdemucs, voix / reste) -> {chemin: (voix, reste)} en stéréo 48 kHz ; None sans Demucs."""
+    try:
+        import demucs  # noqa: F401
+    except ImportError:
+        return None
+    stem = lambda p, f: os.path.join(work, 'htdemucs', os.path.splitext(os.path.basename(p))[0], f)  # noqa: E731
+    todo = [p for p in paths if not os.path.exists(stem(p, 'no_vocals.wav'))]
+    if todo:
+        subprocess.run([sys.executable, '-m', 'demucs', '--two-stems=vocals', '-n', 'htdemucs', '--float32',
+                        '-o', work, *todo], check=True, capture_output=True)
+    return {p: tuple(decode(stem(p, f), sr=OUT_SR, channels=2).reshape(-1, 2) for f in ('vocals.wav', 'no_vocals.wav'))
+            for p in paths}
+
+
+def env_corr(x, y):
+    """Corrélation des enveloppes (énergie par trames de 20 ms, en log) de deux voix mono à 48 kHz."""
+    def env(z):
+        n = len(z) // 960
+        v = np.log1p((z[:n * 960].reshape(n, 960) ** 2).sum(1) * 1e3)
+        return v - v.mean()
+    p, q = env(x), env(y)
+    return float((p * q).sum() / (np.sqrt((p * p).sum() * (q * q).sum()) + 1e-9))
+
+
+def remixed(clip, name, a, b, segs, sources, work):
+    """Répliques d'un film qu'AotR a posées sur une autre musique, dans le passage [a, b] laissé à AotR.
+
+    Les blocs de 1 s sont cherchés dans la voix (300-3 400 Hz) du film des morceaux voisins, à ±NEAR s de
+    leur calage ; les calages trouvés sont ensuite vérifiés bloc par bloc sur tout le passage. Demucs sépare
+    la voix de la musique : la voix d'AotR doit suivre la voix VO du film (sinon c'est une narration d'AotR,
+    gardée), et on pose la voix VF du film sur la musique d'AotR.
+    -> [(début, fin, source, t_source, morceau VF, morceau VO, écart VO/VF)]"""
+    if b - a < 0.75:
+        return []
+    before = [(x, lab) for lab, x, y, _ in segs if lab is not None and y <= a + 1e-6]
+    after = [(x, lab) for lab, x, y, _ in segs if lab is not None and x >= b - 1e-6]
+    hints = {lab for _, lab in before[-1:] + after[:1]}
+    if not hints:
+        return []
+    xbp = bandpass(decode(clip, sr=FINE_SR))
+    films, cands = {}, set()
+    for si, off in hints:
+        o = off / FPS
+        y, lo, found = voice_search(xbp, a, b, sources[si], a + o - NEAR, b + o + NEAR)
+        films[si] = (y, lo)
+        cands |= {(si, round(d / 0.005) * 0.005) for _, d in found}
+    blocks = {}                                    # meilleur calage vérifié de chaque bloc
+    for t in np.arange(a, b - 0.99, 0.5):
+        for si, d in cands:
+            c = fixed_corr(xbp, *films[si], float(t), d)
+            if c >= FIXED_MIN and c > blocks.get(float(t), (0, 0, 0))[2]:
+                blocks[float(t)] = (si, d, c)
+    spans = []                                     # blocs consécutifs au même calage
+    for t in sorted(blocks):
+        si, d, c = blocks[t]
+        if spans and spans[-1][2] == si and spans[-1][3] == d and t <= spans[-1][1]:
+            spans[-1][1] = min(b, t + 1)
+        else:
+            spans.append([max(t, spans[-1][1]) if spans else t, min(b, t + 1), si, d])
+    spans = [s for s in spans if s[1] - s[0] >= 0.75]
+    if not spans:
+        return []
+    os.makedirs(work, exist_ok=True)
+    files = []
+    for s, e, si, d in spans:
+        for lang, st in (('vo', sources[si].eng), ('vf', sources[si].fre)):
+            p = os.path.join(work, f'{name}_{s:.1f}_{s + d:.2f}_{lang}.wav')
+            if not os.path.exists(p):
+                y = stereo(*st, s + d - 0.5, e - s + 1)
+                subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(OUT_SR), '-ac', '2',
+                                '-i', '-', p], input=y.astype(np.float32).tobytes(), check=True)
+            files.append(p)
+    stems = separate([clip] + files, work)
+    if stems is None:
+        print('  Demucs absent : passe des répliques remixées ignorée', flush=True)
+        return []
+    voice, rest = stems[clip]
+    out, m = [], int(0.5 * OUT_SR)
+    for k, (s, e, si, d) in enumerate(spans):
+        i, j = int(round(s * OUT_SR)), int(round(e * OUT_SR))
+        vo_v, vf_v = stems[files[2 * k]][0][m:m + j - i], stems[files[2 * k + 1]][0][m:m + j - i]
+        if len(vo_v) < j - i or len(vf_v) < j - i:
+            continue
+        if env_corr(voice[i:j].mean(1), vo_v.mean(1)) < ENV_MIN:
+            continue                               # autre voix : narration d'AotR
+        g = min(50.0, rms(voice[i:j]) / rms(vo_v))
+        out.append((s, e, sources[si], s + d, rest[i:j] + vf_v * g, rest[i:j] + vo_v * g, voice_gap(vo_v, vf_v)))
+    return out
 
 
 def build_voice(clip, sources, out_dir, controle=False):

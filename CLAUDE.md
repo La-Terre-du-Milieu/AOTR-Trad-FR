@@ -35,8 +35,10 @@ par *delta* avec des scripts, plutôt qu'à la main sur un fichier de 3 Mo.
    celle du mod), 230 à écouter.
 4. **Cinématiques** (73 extraits `data/audio/speech/*.mp3`, son lu à part de la vidéo `data/movies/*.vp6`) :
    `cinematiques_vf.py` y retrouve les plans des films (pistes eng/fre de `C:\Users\Paulr\Videos\lotr`) et les
-   cinématiques EA (VO/VF des jeux) et y pose la VF → 87 min sur 97. Le reste (narration propre à AotR, montages sur
-   une autre musique) est **sous-titré** via `soustitres.csv` (voir §4), en attendant un doublage.
+   cinématiques EA (VO/VF des jeux) et y pose la VF → 88 min sur 97. Une réplique des films remontée par AotR sur
+   une autre musique est retrouvée par la bande de la voix et remplacée via Demucs (voix VF du film sur la musique
+   d'AotR). Le reste (narration propre à AotR, Dwarrowdelf) est **sous-titré** via `soustitres.csv` (voir §4), en
+   attendant un doublage.
    `CS01` (intro du jeu) : narration AotR sur musique, seulement sous-titrée ; la séparation voix/musique (Demucs)
    n'a pas trouvé de répliques des films exploitables.
 5. **Doublage des campagnes** (6 200 répliques sans VF d'EA : `mgfotr_*` de la campagne 10.0, anciennes campagnes
@@ -76,7 +78,7 @@ par *delta* avec des scripts, plutôt qu'à la main sur un fichier de 3 Mo.
   identifiants restent là-bas).
 - **Version 1 (01/11/2026) : « VO sous-titrée »** — pas d'alternance VF/VO dans une même scène. Texte et voix d'unités
   en FR ; dialogues de campagne en VO (toutes les missions mêlent répliques VF et ajouts d'AotR en anglais) ; cinématiques
-  100 % films en VF, cinématiques mixtes (11) et intro `CS01` en VO avec sous-titres complets (texte du doublage pour les
+  100 % films en VF, cinématiques mixtes (6 : Dwarrowdelf, `ROTK01a`, 4 d'Angmar) et intro `CS01` en VO avec sous-titres complets (texte du doublage pour les
   répliques des films). La VF des campagnes viendra avec le doublage (`build_submod.py --campagne-vf`).
 - Les voix VF sont des ressources EA : **jamais dans le dépôt Git** (`*.big` est ignoré). On les génère depuis les jeux FR installés.
   Idem pour les cinématiques VF (son des films, sous droits Warner/New Line) : `work/` seulement, à ne pas publier sans réflexion.
@@ -85,7 +87,7 @@ par *delta* avec des scripts, plutôt qu'à la main sur un fichier de 3 Mo.
 
 | Script | Rôle |
 |---|---|
-| `strfile.py` | Lecture/écriture `.str` (cp1252, CRLF, commentaires dans les entrées, doublons) |
+| `strfile.py` | Lecture/écriture `.str` (cp1252, CRLF, commentaires dans les entrées, doublons) ; `write` remplace les caractères que le jeu n'affiche pas (`game_safe` : œ → oe, ’ → ', … → ..., tirets longs → -) |
 | `bigfile.py` | Lecture/extraction des archives `.big` |
 | `rules.py` | Placeholders, raccourcis `&`, typographie FR (espace insécable) |
 | `check.py fr vo [csv]` | Contrôles : manquantes, obsolètes, doublons, placeholders, `&`, identiques à la VO, format |
@@ -97,10 +99,11 @@ par *delta* avec des scripts, plutôt qu'à la main sur un fichier de 3 Mo.
 | `memoire.py liste.csv… --nous vo fr` | Pré-remplit les listes de diff (`*_tm.csv`) depuis notre traduction et les VF officielles BFME1 (`C:\BFME1`), BFME II, RotWK ; répare le mojibake |
 | `lots.py decoupe \| verifie \| reinjecte` | Découpe en `lot_NN.csv` (+ glossaire du lot, traduction proche de référence), contrôle un `lot_NN_fr.csv`, réunit les lots en `.str` |
 | `audio_vf.py analyse \| ecoute <dir> \| build <dir>` | Classement des voix, paires à écouter, construction de l'audio VF |
-| `cinematiques_vf.py <sortie> [extrait…] [--controle]` | VF des cinématiques (numpy + ffmpeg) → `<sortie>/<extrait>.mp3` + `liste.csv` (part VF, passages restés en anglais) |
+| `cinematiques_vf.py <sortie> [extrait…] [--controle]` | VF des cinématiques (numpy + ffmpeg ; Demucs facultatif, Python global) → `<sortie>/<extrait>.mp3` + `liste.csv` (part VF, passages restés en anglais ; « voix seule » = réplique remixée par AotR, voix VF posée sur sa musique). Contrôle : Whisper anglais horodaté sur la VO, mots tombant dans les passages « AotR » (le mode multilingue de Whisper traduit, inutilisable) |
 | `cinematiques_vf.py <sortie> "mgfotr_*" --voix` | Même chose pour les répliques de campagne (`data/audio/sounds`) tirées des films → `work/voix_vf` (233) |
 | `films_voix.py [--controle]` | Répliques de campagne tirées des films retrouvées **par le texte** (sous-titres anglais des versions longues), calées par le son dans ±20 s, VF posée → `work/voix_vf` + `liste_texte.csv` |
 | `films_texte.py [--applique <relu.csv>]` | **Avec le Python de Shire** (`..\Shire\.venv\Scripts\python.exe`, faster-whisper sur la carte graphique). Pour les 708 répliques de `work/voix_vf` : piste VF du film transcrite autour de la réplique (medium + noms en amorce, contexte ±20 s) et sous-titres français complets du même fichier → `work/voix_vf/texte_fr.csv`, à réconcilier (formulation du doublage, noms des sous-titres) puis `--applique` dans `repliques.csv` |
+| `films_campagne.py [--sans-whisper] \| --applique <relu.csv>` | **Python de Shire.** Passe « films » sur tous les textes des missions de la campagne SdA (`map good …` + `_rotk resources`) : clés lues par les cartes (`map.str`, `lotr.str`) et sous-titres de `repliques.csv` (hors répliques déjà relues dans `work/voix_vf/relecture/relu.csv`). Phrases de la VO cherchées dans les sous-titres anglais des films, puis texte du doublage VF (Whisper, cache de `films_texte.py`) et sous-titres FR → `work/films_campagne/films.csv` ; `--applique` (colonnes `id ; FR ; changé`) reporte dans les `.str` et `repliques.csv` (copies dans `work/films_campagne/avant/`) |
 | `base_vf.py` | `lotr_base.str` : clés du jeu de base absentes du `lotr.str` d'AotR (sinon lues en anglais dans `English.big`), VF officielle de RotWK ; ajouté au `lotr.str` du submod par `build_submod.py` |
 | `chargement.py` | Image de fond de l'écran de chargement avec « CHARGEMENT » (police Aniron à installer, DDS DXT3, Pillow) → `work/chargement/` ; copiée par `build_submod.py` |
 | `mapfile.py` | Décompression RefPack des `.map` et chaînes des scripts (« Audio - Qui - Texte » avant le son joué) |
@@ -123,6 +126,17 @@ Le moteur cherche `SUBTITLE:<X>` (ne pas mettre le préfixe dans `Label`). Une e
 
 ## 5. État au 31/10/2026 (base 10.0)
 
+- **16/12/2026** : sous-mod « test campagnes VF » retiré du launcher (la VF des campagnes attend le doublage, `--campagne-vf`).
+  « cœur » invisible en jeu → `strfile.game_safe` (1 456 caractères 0x80–0x9F remplacés, dont 1 336 apostrophes courbes).
+  Passe « films » sur la campagne SdA (`films_campagne.py`) : 7 673 textes, 325 retrouvés dans les films, 180 remis au texte
+  du doublage VF (3 relecteurs Sonnet + chef, `work/films_campagne/relu.csv`, doutes dans la colonne remarque). Submod à reconstruire.
+- **Cinématiques revérifiées (23/11/2026)** : 5 cinématiques tirées des films partaient en VO sous-titrée (règle :
+  présente dans `soustitres.csv` → VO). Havres Gris `ROTK14a` (3 % → 74 %) : scène calme rejetée par le garde-fou de
+  gain (32 > 15) alors que le calage était sûr ; `TTT02b` : dernière réplique hors des fenêtres de recherche ; prologue
+  `01` et Conseil `03c` : répliques remixées par AotR (passe « voix seule »). `TTT06b` n'avait déjà plus d'anglais.
+  Plus aucun mot anglais dans les cinématiques des films sauf Dwarrowdelf `05` (montage haché, non retrouvé) et
+  `ROTK01a` (narration AotR) : ces 5 retirées de `soustitres.csv`. Ancienne liste : `work/cinematiques/vf/liste_avant_23-11.csv`.
+  *La Désolation de Smaug* reste inutilisable (pas de piste anglaise dans le fichier).
 - **Corrections du 23/11/2026** (retours de la campagne SdA en jeu) → **submod 1.2** (même zip `Traduction_FR_AotR_10.0.2.zip`,
   l'ancien rangé dans `work/versions/10.0.2/`, log `build_1.2.log`) :
   - crash à « L'Anneau part vers le Sud » (Redhorn) : `SHOW_MILITARY_CAPTION` de 5 lignes (`mgfotr_gandalf129`, 480 car.) ;
@@ -213,6 +227,8 @@ Fable/Opus en sous-agent seulement pour un lot à forte valeur littéraire (dial
 ## 7. Règles de traduction (tous les agents)
 
 - **Encodage** : `.str` en **Windows-1252**, fins de ligne **CRLF**. Ne jamais réécrire en UTF-8. Toujours écrire via `strfile.py`.
+- **Caractères** : le jeu lit les `.str` en Latin-1, il n'affiche pas les caractères 0x80–0x9F de Windows-1252 (« cœur » s'affichait « cur »).
+  Écrire `coeur`, `oeuvre`, `'`, `...`, `-` ; `strfile.write` les remplace de toute façon, `check.py` les signale (`caractere_invisible`).
 - **Structure** : `CLÉ` / `"texte"` / `END`. **Ne jamais traduire ni modifier une clé** (même mal orthographiée dans la VO, ex. `OBJECT:ArgonathStatues"`).
 - **Ne pas toucher** : placeholders `%d %s %ls %l %h %02d` (même nombre que la VO), `\n`. Ne jamais coller un `%` à une lettre (`15%d'armure` serait lu comme `%d`).
 - **Raccourcis `&`** : autant de `&` que la VO, devant une lettre du libellé ou sous la forme `(&X)`.

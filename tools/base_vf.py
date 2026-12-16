@@ -47,7 +47,7 @@ def main(vo_path):
         text = rules.french_typography(text.replace('"', '«', 1).replace('"', '»', 1).replace('"', "'"))
         lines += [e.key, f'"{text}"', 'END', '']
     with open(OUT, 'w', encoding=strfile.ENCODING, newline='\r\n') as f:
-        f.write('\n'.join(lines))
+        f.write(strfile.game_safe('\n'.join(lines)))
     print(f'{(len(lines) - 2) // 4} clés -> {OUT}' + (f' ; sans VF : {", ".join(missing)}' if missing else ''))
 
 

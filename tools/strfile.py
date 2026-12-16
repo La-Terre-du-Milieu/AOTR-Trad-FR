@@ -3,9 +3,25 @@
 Format : une clé, des lignes de valeur entre guillemets (éventuellement précédées
 de commentaires //), puis END. Encodage Windows-1252, fins de ligne CRLF.
 """
+import re
 from dataclasses import dataclass, field
 
 ENCODING = 'cp1252'
+
+# Le jeu lit les .str octet par octet (Latin-1) : les caractères propres à Windows-1252 (0x80-0x9F) ne
+# s'affichent pas (« cœur » -> « cur »). On les remplace à l'écriture. Les .csf d'EA (UTF-16) ont bien « œ ».
+GAME_SAFE = str.maketrans({
+    'œ': 'oe', 'Œ': 'Oe', '’': "'", '‘': "'", '‚': ',', '…': '...', '–': '-', '—': '-',
+    '“': '«\xa0', '”': '\xa0»', '„': '«\xa0', '‹': '<', '›': '>', '•': '-', '€': 'euros',
+    '™': '(TM)', 'Š': 'S', 'š': 's', 'Ž': 'Z', 'ž': 'z', 'Ÿ': 'Y', 'ˆ': '^', '˜': '~', '†': '+', '‡': '+', '‰': ' pour mille', 'ƒ': 'f',
+})
+UNSAFE = re.compile('[Œœ‘-„…–—‹›•€™Šš'
+                    'ŽžŸˆ˜†‡‰ƒ]')
+
+
+def game_safe(line):
+    line = re.sub('Œ(?=[A-ZÀ-Þ])', 'OE', line)       # « CŒUR » -> « COEUR »
+    return line.translate(GAME_SAFE)
 
 
 @dataclass
@@ -99,4 +115,4 @@ def write(path, items):
         else:
             out.append(i)
     with open(path, 'w', encoding=ENCODING, newline='') as f:
-        f.write('\r\n'.join(out) + '\r\n')
+        f.write(game_safe('\r\n'.join(out) + '\r\n'))

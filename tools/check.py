@@ -33,6 +33,9 @@ def check(fr_path, en_path):
             rows.append(('placeholder', e.key, e.text, f.text, f'{placeholders(e.text)} != {placeholders(f.text)}'))
         if hotkeys(e.text) != hotkeys(f.text):
             rows.append(('raccourci_&', e.key, e.text, f.text, f'{hotkeys(e.text)} & en VO, {hotkeys(f.text)} en FR'))
+        if strfile.UNSAFE.search(f.text):
+            rows.append(('caractere_invisible', e.key, e.text, f.text,
+                         f'{"".join(sorted(set(strfile.UNSAFE.findall(f.text))))} non affiché par le jeu (strfile.game_safe)'))
         if f.text == e.text and _LONG_WORDS.search(e.text):
             rows.append(('identique_vo', e.key, e.text, f.text, ''))
     for k, f in fi.items():
