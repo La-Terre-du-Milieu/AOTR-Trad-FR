@@ -33,6 +33,9 @@ MOD_MAPS = os.path.join(audio_vf.AOTR, 'aotr', 'maps')
 SUBTITLES = os.path.join(ROOT, 'soustitres.csv')
 BASE_STRINGS = os.path.join(ROOT, 'lotr_base.str')
 CINEMATICS = os.path.join(ROOT, 'work', 'cinematiques', 'vf')
+# cinématiques toujours en VO (16/12/2026) : campagne « Le Seigneur des Anneaux », pour ne pas mêler cinématiques VF
+# et dialogues de mission en VO ; sous-titres complets à venir (tools/soustitres_vo.py)
+VO_CINEMATICS = ('AOTRCampaign',)
 FILM_VOICES = os.path.join(ROOT, 'work', 'voix_vf')
 DUBBING_LIST = os.path.join(ROOT, 'work', 'doublage', 'repliques.csv')
 RECORDINGS = os.path.join(ROOT, 'work', 'doublage', 'enregistrements')   # livraisons des doubleurs (.wav)
@@ -133,11 +136,11 @@ def build(dest, audio=True, campaign_vf=False):
         os.makedirs(speech, exist_ok=True)
         subtitled = {r['fichier'] for r in soustitres.read_csv(SUBTITLES)} if os.path.exists(SUBTITLES) else set()
         clips = [f for f in os.listdir(CINEMATICS) if f.endswith('.mp3') and '__' not in f]
-        vo = [f for f in clips if f[:-4] in subtitled]       # sous-titrée : reste en VO
+        vo = [f for f in clips if f[:-4] in subtitled or f.startswith(VO_CINEMATICS)]   # reste en VO
         for f in clips:
             if f not in vo:
                 shutil.copy(os.path.join(CINEMATICS, f), os.path.join(speech, f))
-        print(f'cinématiques : {len(clips) - len(vo)} extraits en VF, {len(vo)} laissés en VO sous-titrée -> {speech}')
+        print(f'cinématiques : {len(clips) - len(vo)} extraits en VF, {len(vo)} laissés en VO -> {speech}')
     if audio and os.path.isdir(FILM_VOICES):
         # répliques de la campagne tirées des films (cinematiques_vf.py --voix), même nom que dans data/audio/sounds
         sounds = os.path.join(dest, 'data', 'audio', 'sounds')

@@ -132,6 +132,10 @@ Le moteur cherche `SUBTITLE:<X>` (ne pas mettre le préfixe dans `Label`). Une e
   du doublage VF (3 relecteurs Sonnet + chef, `work/films_campagne/relu.csv`, doutes dans la colonne remarque).
   **Submod 1.3** construit (log `work/build_1.3.log`), zip public `Traduction_FR_AotR_10.0.2.zip` remplacé sur le serveur
   (l'ancien : `work/versions/10.0.2/Traduction_FR_AotR_10.0.2_submod_1.2.zip`), `maps.zip` refait.
+  **Submod 1.4** (même soir, décision de l'utilisateur) : toutes les cinématiques de la campagne SdA (`AOTRCampaign*`) en **VO**,
+  sans sous-titres ajoutés (`VO_CINEMATICS` de `build_submod.py`) : trop de dissonance avec les dialogues de mission en VO.
+  Les autres campagnes gardent leurs cinématiques VF. `soustitres_vo.py` (sous-titres complets d'après le doublage) est prêt
+  mais non utilisé (« pas besoin des sous-titres »).
 - **Cinématiques revérifiées (23/11/2026)** : 5 cinématiques tirées des films partaient en VO sous-titrée (règle :
   présente dans `soustitres.csv` → VO). Havres Gris `ROTK14a` (3 % → 74 %) : scène calme rejetée par le garde-fou de
   gain (32 > 15) alors que le calage était sûr ; `TTT02b` : dernière réplique hors des fenêtres de recherche ; prologue
