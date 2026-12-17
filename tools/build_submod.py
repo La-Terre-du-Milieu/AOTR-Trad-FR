@@ -9,6 +9,9 @@ Usage :
   options : --sans-audio
             --campagne-vf : dialogues de campagne en VF (films, EA, doublage) ; par défaut ils restent en VO
                             sous-titrée, pour ne pas alterner VF et VO dans une même mission (version 1)
+            --vostr : toutes les voix en VO (unités, dialogues, cinématiques), aucun fichier son ; toutes les
+                      cinématiques sous-titrées (soustitres.csv + soustitres_vostr.csv). Avec --dest (défaut :
+                      work/submod_vostr/source), à empaqueter par paquet_test.py --public --vostr
 
 Une cinématique qui a des sous-titres dans soustitres.csv est livrée en VO : son mix VF éventuel (films + VO d'AotR)
 mélangerait les deux langues.
@@ -31,6 +34,10 @@ import strfile
 ROOT = audio_vf.ROOT
 MOD_MAPS = os.path.join(audio_vf.AOTR, 'aotr', 'maps')
 SUBTITLES = os.path.join(ROOT, 'soustitres.csv')
+# sous-titres du reste des cinématiques (tools/soustitres_vo.py), pour la version VOSTR seulement : dans
+# soustitres.csv, ils feraient passer en VO les cinématiques VF de la version complète
+SUBTITLES_VOSTR = os.path.join(ROOT, 'soustitres_vostr.csv')
+VOSTR_DEST = os.path.join(ROOT, 'work', 'submod_vostr', 'source')
 BASE_STRINGS = os.path.join(ROOT, 'lotr_base.str')
 CINEMATICS = os.path.join(ROOT, 'work', 'cinematiques', 'vf')
 # cinématiques toujours en VO (16/12/2026) : campagne « Le Seigneur des Anneaux », pour ne pas mêler cinématiques VF
@@ -87,7 +94,8 @@ def launcher_source(display_name):
              f'Mods existants : {", ".join(m.get("display_name", k) for k, m in submods.items())}')
 
 
-def build(dest, audio=True, campaign_vf=False):
+def build(dest, audio=True, campaign_vf=False, vostr=False):
+    audio = audio and not vostr
     keep = (lambda name: True) if campaign_vf else (lambda name: not campaign_line(name))
     for sub in ('data', 'maps', 'art'):    # repartir propre (maps supprimées du mod, voix retirées…)
         shutil.rmtree(os.path.join(dest, sub), ignore_errors=True)
@@ -129,7 +137,7 @@ def build(dest, audio=True, campaign_vf=False):
         chargement.build(chargement.OUT)
     shutil.copy(chargement.OUT, os.path.join(art, 'loadpage_bg.dds'))
     if os.path.exists(SUBTITLES):
-        soustitres.construit(SUBTITLES, dest)
+        soustitres.construit([SUBTITLES, SUBTITLES_VOSTR] if vostr else SUBTITLES, dest)
     if audio and os.path.isdir(CINEMATICS):
         # cinématiques en VF (tools/cinematiques_vf.py) : jamais dans le dépôt, voir CLAUDE.md
         speech = os.path.join(dest, 'data', 'audio', 'speech')
@@ -170,6 +178,9 @@ if __name__ == '__main__':
         dest = launcher_source(args[args.index('--mod') + 1])
     elif '--dest' in args:
         dest = args[args.index('--dest') + 1]
+    elif '--vostr' in args:
+        dest = VOSTR_DEST
     else:
         sys.exit(__doc__)
-    build(dest, audio='--sans-audio' not in args, campaign_vf='--campagne-vf' in args)
+    build(dest, audio='--sans-audio' not in args, campaign_vf='--campagne-vf' in args,
+          vostr='--vostr' in args)

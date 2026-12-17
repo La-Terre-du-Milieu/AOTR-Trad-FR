@@ -37,6 +37,9 @@ MAX_CHARS = 60          # au-delà, une réplique est coupée en plusieurs sous-
 FONT, PITCH, LINE = 'Albertus MT', 18, 13
 WIDTH = 90                      # au-delà, le sous-titre passe sur deux lignes (Line 12 et 13)
 LINE_TABLE = ' '.join(f'{0.08 + 0.06 * i:.2f}' for i in range(15))
+# vidéos de la liste officielle du launcher absentes de cette installation : cadence supposée (celle des cinématiques
+# voisines, ROTK05a à ROTK14a) ; à vérifier si les sous-titres de l'épilogue se décalent
+MISSING_FPS = {'AOTRCampaignROTK14b': 24}
 COLS = ['clé', 'vidéo', 'fichier', 'début', 'fin', 'VO', 'FR']
 
 
@@ -107,8 +110,10 @@ def transcrit(liste, out):
 
 def fps(video_file):
     """Cadence de la vidéo : celle du mod, sinon celle des jeux de base du launcher (vidéos vanilla)."""
-    path = next(p for base in (AOTR, r'C:\AgeoftheRing\rotwk', r'C:\AgeoftheRing\bfme2')
-                for p in [os.path.join(base, 'data', 'movies', video_file + '.vp6')] if os.path.exists(p))
+    path = next((p for base in (AOTR, r'C:\AgeoftheRing\rotwk', r'C:\AgeoftheRing\bfme2')
+                 for p in [os.path.join(base, 'data', 'movies', video_file + '.vp6')] if os.path.exists(p)), None)
+    if path is None:
+        return MISSING_FPS[video_file]
     out = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=r_frame_rate',
                           '-of', 'csv=p=0', path], capture_output=True, text=True).stdout.strip()
     num, den = out.split('/')
@@ -130,7 +135,8 @@ def video_files():
 
 
 def construit(table, dest):
-    rows = [r for r in read_csv(table) if r['FR'].strip()]
+    tables = [table] if isinstance(table, str) else table
+    rows = [r for t in tables for r in read_csv(t) if r['FR'].strip()]
     by_video = {}
     for r in rows:
         by_video.setdefault(r['vidéo'], []).append(r)

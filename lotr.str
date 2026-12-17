@@ -12614,11 +12614,11 @@ SCRIPT:Announcement_G01_07
 END
 
 SCRIPT:Announcement_G01_08
-"Arwen est revenue avec des lanciers d'Imladris."
+"Je suis revenue avec les lanciers, père !"
 END
 
 SCRIPT:Announcement_G01_09
-"Les aigles ont rejoint la bataille."
+"Les Aigles sont venus nous sauver !"
 END
 
 SCRIPT:Announcement_G01_10
@@ -13129,7 +13129,7 @@ SCRIPT:ANNOUNCEMENT_G03_B02B
 END
 
 SCRIPT:COMPLETION_G03_B02
-"Le troll et le tambour géant ont été détruits."
+"Le tambour géant a été détruit."
 END
 
 SCRIPT:OBJECTIVE_G03_B03
@@ -13189,7 +13189,7 @@ SCRIPT:MGEttenmoors_Hint01
 END
 
 SCRIPT:Dialog_G03_01
-"Jadis, les Landes d'Etten furent la demeure du Roi-Sorcier d'Angmar. À présent, le nouveau chef des Gobelins a fait de ces terres son domaine."
+"Jadis, les Landes d'Etten étaient aux mains du Roi-Sorcier d'Angmar. À présent, le nouveau chef des Gobelins a fait de ces terres son domaine."
 END
 
 SCRIPT:Dialog_G03_02
@@ -14896,11 +14896,11 @@ SCRIPT:EvilLorienHintText_AllBuildersDeadReminder
 END
 
 SCRIPT:OBJECTIVE_SPELorien_01
-"Construisez une cave à Gobelins."
+"Construisez une base et levez une armée."
 END
 
 SCRIPT:Complete_SPELorien_01
-"La cave à gobelins a été construite."
+"Vos forces sont prêtes."
 END
 
 SCRIPT:OBJECTIVE_SPELorien_02
@@ -14988,11 +14988,11 @@ SCRIPT:SUBTITLE_MELorie_MouthOfSauron016
 END
 
 SCRIPT:SUBTITLE_MELorie_MouthOfSauron017
-"BOUCHE DE SAURON : Alors ! Est ce Celeborn et sa sorcière elfique\n menant leurs troupes dans un dramatique final ? Comme c'est touchant ! Abattez les !"
+"Ainsi, ce Celeborn et sa sorcière elfe\n conduisent leur peuple vers leur mort certaine ? Comme c'est touchant ! Tuez-les !"
 END
 
 SCRIPT:SUBTITLE_MELorie_MouthOfSauron018
-"BOUCHE DE SAURON : La sorcière elfique Galadriel et son fou\n de compagnon nous font grâce de leur présence - Quel plaisir divin leur\n mort nous apportera !"
+"La reine-sorcière Galadriel et son stupide\n compagnon nous font grâce de leur présence. Quel plaisir\n de pouvoir assister à leur mort !"
 END
 
 SCRIPT:SUBTITLE_MELorie_Galadriel004
@@ -15011,16 +15011,60 @@ SCRIPT:SUBTITLE_MELorie_GoblinOfficer067
 "OFFICER GOBELIN : La forteresse elfique tient toujours debout ! Mettez la à terre pour en finir avec elle !"
 END
 
-DIALOGEVENT:MELorie_Gala003subtitle
-"*Celeborn !"
+SCRIPT:DIALOG_E01_01
+"Ainsi... cette longue défaite connaît la plus terrible des fins. Galadhrim, fuyez !"
 END
 
-DIALOGEVENT:MELorie_Mout015subtitle
-"*<rire hautain...>... que c'est tragique !"
+SCRIPT:DIALOG_E01_02
+"La reine des elfes s'est échappée !"
 END
 
-DIALOGEVENT:MELorie_Elf1005subtitle
-"*Celeborn est mort !"
+SCRIPT:DIALOG_E01_03
+"Peu importe. Nous nous occuperons d'elle plus tard."
+END
+
+SCRIPT:DIALOG_E01_04
+"Votre saleté ne se répandra pas sur cette terre ! Partez maintenant ou mourez !"
+END
+
+SCRIPT:DIALOG_E01_05
+"Qui est cet elfe ?! Un tel courage doit être réprimé. Tue-le !"
+END
+
+SCRIPT:DIALOG_E01_06
+"Elfes ! Aux armes ! L'ennemi est là !"
+END
+
+SCRIPT:DIALOG_E01_07
+"Quitte cet endroit, de peur qu'il ne devienne ta tombe !"
+END
+
+SCRIPT:DIALOG_E01_08
+"En avant !"
+END
+
+SCRIPT:DIALOG_E01_09
+"Je mourrai avant que vous mettiez le pied sur ce sanctuaire !"
+END
+
+SCRIPT:DIALOG_E01_10
+"Ce chef elfe se moque de nous ! Tuez-le maintenant !"
+END
+
+SCRIPT:DIALOG_E01_11
+"Celeborn !"
+END
+
+SCRIPT:DIALOG_E01_12
+"<rire hautain...> Comme c'est tragique !"
+END
+
+SCRIPT:DIALOG_E01_13
+"Celeborn est mort !"
+END
+
+SCRIPT:DIALOG_E01_14
+"Sauvez-vous, Galadriel ! Fuyez et prévenez les autres !"
 END
 
 /////////////////////// EVIL GREY HAVENS MISSION TEXT //////////////////////////
@@ -15190,7 +15234,6 @@ SCRIPT:EvilGreyHavensHintText_Fissure
 "Les semi-Trolls maraudeurs peuvent être entrainés depuis la fissure."
 END
 
-
 SCRIPT:EvilGreyHavensHintText_Marauders
 "Les semi troll maraudeurs sont de puissantes unités de mêlée qui excellent contre la cavalerie."
 END
@@ -15203,56 +15246,56 @@ SCRIPT:EVILGreyHavensHintText_LastFort
 "Il reste une dernière forteresse elfe près de l'eau. Nous devrions utiliser des vaisseaux pour la détruire."
 END
 
-SCRIPT:DIALOG_E01_01
-"Ainsi... la longue défaite en arrive là... la fin la plus amère. Galadhrim - fuyez !"
+SCRIPT:DIALOG_E02_00
+"Les Elfes quittent la Terre du Milieu par ce port, qu'ils appellent les Havres Gris.\n Ils ne s'attendent pas à nous voir ici.\n Une fois que nous y aurons détruit toute trace des Elfes, nous utiliserons ce port pour renforcer nos troupes d'invasion vers l'Eriador."
 END
 
-SCRIPT:DIALOG_E01_02
-"La reine des elfes s'est échappée !"
+SCRIPT:DIALOG_E02_01
+"Les Elfes se cachent dans les arbres ! C'est une embuscade !"
 END
 
-SCRIPT:DIALOG_E01_03
-"Peu importe. Nous nous occuperons d'elle plus tard."
+SCRIPT:DIALOG_E02_02
+"Les Havres Gris, enfin ! Tuez-les tous, n'en épargnez aucun !"
 END
 
-SCRIPT:DIALOG_E01_04
-"Votre saleté ne se répandra pas sur cette terre ! Partez maintenant ou mourez !"
+SCRIPT:DIALOG_E02_03
+"Nous allons tous mourir !"
 END
 
-SCRIPT:DIALOG_E01_05
-"Qui est cet elfe ?! Un tel courage doit être réprimé. Tue-le !"
+SCRIPT:DIALOG_E02_04
+"Des Gobelins ! Fuyez !"
 END
 
-SCRIPT:DIALOG_E01_06
-"Elfes ! Aux armes ! L'ennemi est là !"
+SCRIPT:DIALOG_E02_05
+"Excellent ! Notre première prise de la journée !"
 END
 
-SCRIPT:DIALOG_E01_07
-"Quitte cet endroit, de peur qu'il ne devienne ta tombe !"
+SCRIPT:DIALOG_E02_06
+"L'ennemi est là ! C'est une invasion !"
 END
 
-SCRIPT:DIALOG_E01_08
-"En avant !"
+SCRIPT:DIALOG_E02_07
+"L'armada est rassemblée, préparez-vous à l'attaque !"
 END
 
-SCRIPT:DIALOG_E01_09
-"Je mourrai avant que vous mettiez le pied sur ce sanctuaire !"
+SCRIPT:DIALOG_E02_08
+"Détruisez leurs quais ! Aucun Elfe ne partira d'ici vivant !"
 END
 
-SCRIPT:DIALOG_E01_10
-"Ce chef elfe se moque de nous ! Tuez-le maintenant !"
+SCRIPT:DIALOG_E02_09
+"Ha ha ha ! Ces petits Elfes terrifiés qui courent dans tous les sens !"
 END
 
-SCRIPT:EvilGreyHavensGKArrivalX
-"Le puissant chef orque Muzgash est arrivé avec des renforts !"
+SCRIPT:DIALOG_E02_10
+"Nous avons échoué - Mithlond est tombée aux mains de l'ennemi !"
 END
 
-SCRIPT:MEGreyHavens_Cirdan
-"Tue Cirdan, Seigneur des Havres !"
+SCRIPT:DIALOG_E02_11
+"Tuez Círdan, Seigneur des Havres !"
 END
 
-SCRIPT:MEGreyHavens_CirdanX
-"Le Seigneur des Havres est mort !"
+SCRIPT:DIALOG_E02_12
+"Círdan est mort !"
 END
 
 /////////////////////////// EVIL SHIRE MISSION TEXT ////////////////////////////
@@ -15409,11 +15452,11 @@ SCRIPT:MEShire_Prompt05
 End
 
 SCRIPT:MEShire_Prompt06
-"Capturer la ferme du Père Magotte nous aidera à remplir nos coffres."
+"Qu'est-ce que c'est ? Des champignons du père Maggot ? Prenez-les !"
 End
 
 SCRIPT:MEShire_Prompt07
-"Capturer la ferme de Longoulet nous aidera à remplir nos coffres."
+"Ah, les fermes d'herbe à pipe de Longoulet. Elles doivent avoir de la valeur. Prenez-les !"
 End
 
 SCRIPT:MEShire_Prompt08
@@ -15421,7 +15464,175 @@ SCRIPT:MEShire_Prompt08
 End
 
 SCRIPT:MEShire_Prompt09
-"Les hommes sauvages du Pays de Dun nous viennent en aide. Vous pouvez utiliser vos pouvoirs pour en convoquer encore plus."
+"Nous sommes venus du Pays de Dun pour vous aider, Grand Roi Gobelin."
+END
+
+SCRIPT:DIALOG_E03_01
+"Nous devons exterminer TOUS les Dúnedain !"
+END
+
+SCRIPT:DIALOG_E03_02
+"Il reste encore des Dúnedain sur ces terres ! Ils doivent tous mourir !"
+END
+
+SCRIPT:DIALOG_E03_03
+"Les voilà, les gars ! Attrapez-les !"
+END
+
+SCRIPT:DIALOG_E03_04
+"Embuscade !"
+END
+
+SCRIPT:DIALOG_E03_05
+"Sire ! Voilà les Orques de l'Isengard !"
+END
+
+SCRIPT:DIALOG_E03_06
+"Quoi ?! Mais que font-ILS ici ?!"
+END
+
+SCRIPT:DIALOG_E03_07
+"Je tiens à exprimer ma gratitude au Grand Roi, pour avoir débarrassé la Comté de ces fouineurs de Dúnedain."
+END
+
+SCRIPT:DIALOG_E03_08
+"Vous pouvez disposer. Réintégrez les grottes qui vous servent de foyer."
+END
+
+SCRIPT:DIALOG_E03_09
+"Aah !! La Comté est À MOI !! Exterminez-les !!"
+END
+
+SCRIPT:DIALOG_E03_10
+"Que regardez-vous ? Tuez les intrus !!!"
+END
+
+SCRIPT:DIALOG_E03_11
+"Repliez-vous ! Repliez-vous !"
+END
+
+SCRIPT:DIALOG_E03_12
+"Enfin ! La Comté est à moi ! Ha ha ! C'était trop facile !"
+END
+
+SCRIPT:DIALOG_E03_13
+"Tom nous sauvera !"
+END
+
+SCRIPT:DIALOG_E03_14
+"Non... non, non, non ! Faites-les partir !"
+END
+
+SCRIPT:DIALOG_E03_15
+"Les Hobbits tremblent de peur. Amenez-les à leur nouveau foyer... dans les puits !"
+END
+
+SCRIPT:DIALOG_E03_16
+"Aah !! Qui sont ces gens épouvantables ?!"
+END
+
+SCRIPT:DIALOG_E03_17
+"Ils sont venus piller la Comté !"
+END
+
+SCRIPT:DIALOG_E03_18
+"Nous devons défendre le Pays-de-Bouc !"
+END
+
+SCRIPT:DIALOG_E03_19
+"Des Gobelins ! Exactement comme prévu ! Aux armes !"
+END
+
+SCRIPT:DIALOG_E03_20
+"Des Dúnedain... ici ? Hmph ! Ils ne sauveront pas ces petites pestes !"
+END
+
+SCRIPT:DIALOG_E03_21
+"Sauvez les Hobbits !"
+END
+
+SCRIPT:DIALOG_E03_22
+"Ils sont entrés dans le camp !"
+END
+
+SCRIPT:DIALOG_E03_23
+"Ainsi, les Dúnedain ont installé leur camp ici."
+END
+
+SCRIPT:DIALOG_E03_24
+"On dirait un campement de Dúnedain. Prudence."
+END
+
+SCRIPT:DIALOG_E03_25
+"Écoutez, maintenant... les Hobbits détiennent quatre sièges du pouvoir. Détruisez ces bâtiments, et tous leurs espoirs seront anéantis."
+END
+
+SCRIPT:DIALOG_E03_26
+"C'est la célèbre auberge du Dragon Vert. Réduisez-la en cendres !"
+END
+
+SCRIPT:DIALOG_E03_27
+"C'est Cul-de-Sac ! Ha ha ha ! Détruisez-le !"
+END
+
+SCRIPT:DIALOG_E03_28
+"C'était le dernier siège du pouvoir... maintenant, les Hobbits vont ramper devant nous."
+END
+
+SCRIPT:DIALOG_E03_29
+"Ha ! Pauvre Langue de Serpent ! Vous n'auriez jamais dû venir !"
+END
+
+SCRIPT:DIALOG_E03_30
+"L'auberge du Dragon Vert n'est plus qu'un tas de ruines. Ha ha !"
+END
+
+SCRIPT:DIALOG_E03_31
+"Nous avons enfin détruit Cul-de-Sac, ce trou de Hobbits ! Ha ha ha !!"
+END
+
+SCRIPT:DIALOG_E03_32
+"Un siège du pouvoir en moins. Il en reste trois !"
+END
+
+SCRIPT:DIALOG_E03_33
+"Deux sièges du pouvoir en moins. Encore deux !"
+END
+
+SCRIPT:DIALOG_E03_34
+"Trois sièges du pouvoir en moins. Il n'en reste plus qu'un !"
+END
+
+SCRIPT:DIALOG_E03_35
+"Nous devons détruire les sièges du pouvoir. Les Hobbits se plieront alors à notre loi."
+END
+
+SCRIPT:DIALOG_E03_36
+"Golfimbul : Ce lâche rabougri et ventru est de retour avec une armée, tuez-les tous !"
+END
+
+SCRIPT:DIALOG_E03_37
+"Fatty Bolger a rallié les Hobbits contre nos forces. Tuez cette armée inattendue !"
+END
+
+SCRIPT:DIALOG_E03_38
+"C'est impossible ! Cachez-vous !"
+END
+
+SCRIPT:DIALOG_E03_39
+"Sauvez les légumes !"
+END
+
+SCRIPT:DIALOG_E03_40
+"Nous serons bientôt libérés... vous verrez !"
+END
+
+SCRIPT:DIALOG_E03_41
+"Charognes de Gobelins !... Écrasez-les, Uruk-hai !"
+END
+
+SCRIPT:DIALOG_E03_42
+"Bien, les bâtisseurs sont là. Construisons cette forteresse !"
 END
 
 ////////////////////////// EVIL FORNOST MISSION TEXT ///////////////////////////
@@ -15500,7 +15711,7 @@ SCRIPT:BonusObjective_E04_02
 END
 
 SCRIPT:BonusObjective_E04_03
-"Utilisez l'allégeance naturelle sur chaque antre d'araignées."
+"Utilisez l'Allégeance Naturelle sur les antres d'araignées et de spectres."
 END
 
 SCRIPT:Completed_E04_01
@@ -15519,9 +15730,48 @@ SCRIPT:Timer_E04_01
 "Le Marteau de la Terre fait feu dans:"
 End
 
+SCRIPT:DIALOG_E04_01
+"Concentrez vos attaques sur leur arme de destruction !"
+END
+
+SCRIPT:DIALOG_E04_02
+"Des araignées ! Ralliez-les à notre cause !"
+END
+
+SCRIPT:DIALOG_E04_03
+"Capturez ce feu d'alarme !"
+END
+
+SCRIPT:DIALOG_E04_04
+"Envoyez les géants détruire ces tours !"
+END
+
+SCRIPT:DIALOG_E04_05
+"J'en ai plus qu'assez de ces pestes !! Yaaah !!"
+END
+
+SCRIPT:DIALOG_E04_06
+"Libérez le marteau !"
+END
+
+SCRIPT:DIALOG_E04_07
+"Laissez tomber le marteau ! Ha ha !"
+END
+
+SCRIPT:DIALOG_E04_08
+"Encore !"
+END
+
+SCRIPT:DIALOG_E04_09
+"Ce doit être le Marteau de la Terre ! Nous devons le détruire !"
+END
+
+SCRIPT:DIALOG_E04_10
+"Leur arme ancienne ! Elle nous décime ! Détruisez-la avant qu'elle ne frappe encore !"
+END
+
 ///////////////////////// EVIL MIRKWOOD MISSION TEXT ///////////////////////////
 ///////// A single line of text should be no longer than this one. /////////////
-
 
 
 SCRIPT:MEMirkwood_MissionObjective01
@@ -15531,10 +15781,9 @@ END
 SCRIPT:Complete_MEMirkwood_MissionObjective01
 "Nos forces ont atteint la vieille route de la foret."
 END
- 
 
 SCRIPT:MEMirkwood_MissionObjective02
-"Trouvez un autre chemin pour traverser la rivière."
+"Nous devons trouver un autre moyen de traverser la rivière."
 END
 
 SCRIPT:Complete_MEMirkwood_MissionObjective02
@@ -15550,7 +15799,7 @@ SCRIPT:Complete_MEMirkwood_MissionObjective03
 END
 
 SCRIPT:MEMirkwood_MissionObjective04
-"Construisez et défendez des tours de garde sur les emplacements désignés avant que les elfes ne le fassent."
+"C'est la Vieille Route de la Forêt ! Construisez des tours de garde aux quatre points clés... et la route sera à nous !"
 END
 
 SCRIPT:Complete_MEMirkwood_MissionObjective04
@@ -15582,23 +15831,23 @@ SCRIPT:Complete_MEMirkwood_BonusObjective03
 END
 
 SCRIPT:MEOldForestRoad_MissionAnnouncement01
-"OFFICIER ORQUE : Nous devons assembler une armée et avancer vers la vieille route de la foret."
+"Les terres du nord de la Forêt Noire sont le foyer des Elfes sylvestres. Pour les expulser de leur demeure, il faut d'abord s'emparer de la Vieille Route de la Forêt.\n Une fois que nous la contrôlerons, nous pourrons dominer le reste de la Forêt Noire."
 END
 
 SCRIPT:MEOldForestRoad_MissionAnnouncement02
-"OFFICIER ORQUE : Nous pouvons traverser vers le Nord en empruntant le pont qui longe la rivière."
+"Nous pouvons traverser au nord par le pont, le long de la rivière."
 END
 
 SCRIPT:MEOldForestRoad_MissionHint01
-"OFFICIER ORQUE : Nos éclaireurs ont trouvé une route qui contourne la rivière vers l'Est."
+"Nos éclaireurs ont trouvé un passage par la rivière, à l'est !"
 END
 
 SCRIPT:MEOldForestRoad_MissionHint02
-"OFFICIER ORQUE : Nous avons besoin de feu pour bruler ces Ents !"
+"Nous avons besoin de feu pour brûler ces Ents !"
 END
 
 SCRIPT:MEOldForestRoad_MissionHint03
-"OFFICIER ORQUE : Nous pouvons rechercher les flèches enflammées depuis la Taverne."
+"Nous pouvons acheter des flèches enflammées à la Geôle."
 END
 
 SCRIPT:MEOldForestRoad_MissionHint04
@@ -15606,16 +15855,15 @@ SCRIPT:MEOldForestRoad_MissionHint04
 END
 
 SCRIPT:MEOldForestRoad_MissionHint05
-"OFFICIER ORQUE : Nous avons trouvé la base des Ents ! Brulez-la et brulez les Ents jusqu'au dernier des Ents !"
+"Nous avons trouvé la base des Ents ! Brûlez tous les Ents et leurs Chambres !"
 END
 
 SCRIPT:MEOldForestRoad_MissionHint06
-
 "OFFICIER ORQUE : Les elfes sont cachés dans les arbres. Utilisez la dévastation pour faire disparaitre leur couverture !"
 End
 
 SCRIPT:MEOldForestRoad_MissionHint07
-"OFFICIER ORQUE : Trouvez les bases des elfes et détruisez-les pour arrêter leur défense de cette route !"
+"Trouvez les bases elfes et détruisez-les, pour qu'ils ne défendent plus cette route !"
 END
 
 SCRIPT:MEOldForestRoad_MissionHint08
@@ -15627,11 +15875,11 @@ SCRIPT:MEOldForestRoad_MissionHint09
 END
 
 SCRIPT:MEOldForestRoad_MissionHint10
-"OFFICIER ORQUE : Les Elfes ont érigé leurs 4 tours. Repoussez les rapidement ou nous devrons leur céder la route."
+"Les Elfes ont leurs quatre tours qui se dressent. Détruisez-les vite, ou nous perdrons la route !"
 END
 
 SCRIPT:MEOldForestRoad_MissionHint11
-"OFFICIER ORQUE : Nous avons érigé nos 4 tours ! Défendez les encore un peu et la route sera à nous !"
+"Toutes les tours sont construites ! Tenez-les encore un peu et la route sera nôtre !"
 END
 
 SCRIPT:MEOldForestRoad_WinTimer
@@ -15642,12 +15890,76 @@ SCRIPT:MEOldForestRoad_LossTimer
 "Route perdue dans:"
 END
 
+SCRIPT:DIALOG_E05_01
+"Elfes, nous devons leur céder la route !"
+END
+
+SCRIPT:DIALOG_E05_02
+"La Forêt Noire est à nous !"
+END
+
+SCRIPT:DIALOG_E05_03
+"Nous les affronterons à nouveau !"
+END
+
+SCRIPT:DIALOG_E05_04
+"Les araignées de la Forêt Noire sont les enfants de Saenathra. Allez la chercher, et nous prendrons leur contrôle !"
+END
+
+SCRIPT:DIALOG_E05_05
+"Parfait. Nous pouvons maintenant recruter plus d'araignées dans leurs antres."
+END
+
+SCRIPT:MEOldForestRoad_Radagast
+"Ce magicien insensé de Rhosgobel est ici, pensant pouvoir sauver les Elfes de leur perte. Tuez-le !"
+END
+
+SCRIPT:MEOldForestRoad_KillRadagast
+"Tuez Radagast et sa suite !"
+END
+
+SCRIPT:MEOldForestRoad_RadagastKilled
+"L'un des Istari est mort. Le Seigneur des Ténèbres sera content !"
+END
+
+SCRIPT:DIALOG_E05_06
+"La Forêt Noire sera nôtre !"
+END
+
+SCRIPT:DIALOG_E05_07
+"Le Mal n'aura jamais ces forêts !"
+END
+
+SCRIPT:DIALOG_E05_08
+"Ils détruisent le pont !"
+END
+
+SCRIPT:DIALOG_E05_09
+"S'ils construisent leurs quatre tours, nous perdrons la route !"
+END
+
+SCRIPT:DIALOG_E05_10
+"Nous ne devons pas les laisser construire d'autres tours !"
+END
+
+SCRIPT:DIALOG_E05_11
+"Plus qu'une dernière tour ! Dépêchez-vous, misérables Orques !"
+END
+
+SCRIPT:DIALOG_E05_12
+"Ils attaquent les tours !"
+END
+
+SCRIPT:DIALOG_E05_13
+"Ils envoient leurs bâtisseurs ! Ne les laissez pas bâtir leurs tours !"
+END
+
 
 ////////////////////// EVIL WITHERED HEATH MISSION TEXT ////////////////////////
 ///////// A single line of text should be no longer than this one. /////////////
 
 SCRIPT:MEWitheredHeath_Missionobjective01
-"Construisez une forteresse."
+"Bâtissons cette forteresse !"
 End
 
 SCRIPT:Complete_MEWitheredHeath_Missionobjective01
@@ -15683,10 +15995,8 @@ SCRIPT:MEWitheredHeath_MissionObjective04
 END
 
 SCRIPT:MEWitheredHeath_MissionObjective04A
-"Trouvez le Seigneur dragon."
+"Le Seigneur Dragon sera ravi que nous le débarrassions des Nains."
 END
-
-
 
 SCRIPT:MEWitheredHeath_MissionObjective05
 "Détruisez toutes les mines naines."
@@ -15701,7 +16011,7 @@ SCRIPT:MEWitheredHeath_SpidersFlanking
 End
 
 SCRIPT:MEWitheredHeath_MissionHint01
-"Il semble que les nains capturent les dragons quand ces derniers sont encore jeunes. Libérez ces drakes et ils se joindront surement à nous contre les nains !"
+"Les Nains capturent les jeunes dragons.\n Libérez ces drakes et ils rejoindront nos forces dans la bataille contre les Nains !"
 END
 
 SCRIPT:MEWitheredHeath_MissionHint02
@@ -15712,6 +16022,73 @@ SCRIPT:MEWitheredHeath_MissionHint03
 "Utilisez les drakes pour combattre les nains."
 End
 
+SCRIPT:DIALOG_E06_01
+"Bâtissons cette forteresse !"
+END
+
+SCRIPT:DIALOG_E06_02
+"Évitez les dragons, nous ne devons pas les agacer."
+END
+
+SCRIPT:DIALOG_E06_03
+"Ah ! Nous avons énervé un dragon !"
+END
+
+SCRIPT:DIALOG_E06_04
+"Si nous voulons passer par le col, nous devons éliminer les Nains."
+END
+
+SCRIPT:DIALOG_E06_05
+"Bouche de Sauron : Le Seigneur Dragon, enfin ! Veuillez accepter ces trésors des Nains..."
+END
+
+SCRIPT:DIALOG_E06_06
+"Bouche de Sauron : Je suis porteur de bonnes nouvelles. J'ai un marché à vous proposer, au nom de Sauron le Grand."
+END
+
+SCRIPT:DIALOG_E06_07
+"Bouche de Sauron : Nous sommes en guerre contre les Nains. Seigneur Dragon, allions-nous et nous les éradiquerons du Mont Erebor !"
+END
+
+SCRIPT:DIALOG_E06_08
+"Nous devons obtenir les faveurs des dragons ! Détruisez tous les villages nains que vous rencontrerez !"
+END
+
+SCRIPT:DIALOG_E06_09
+"Défoncez la porte et les drakes seront libres !"
+END
+
+SCRIPT:DIALOG_E06_10
+"Quand nous aurons enfoncé cette porte, les drakes se battront pour nous !"
+END
+
+SCRIPT:DIALOG_E06_11
+"Défoncez cette porte ! Nous devons libérer les drakes !"
+END
+
+SCRIPT:DIALOG_E06_12
+"Enfoncez la porte ! Libérez les drakes !"
+END
+
+SCRIPT:DIALOG_E06_13
+"Ces drakes sont de puissants alliés. Envoyez-les anéantir les Nains."
+END
+
+SCRIPT:DIALOG_E06_14
+"Des drakes sont toujours prisonniers des Nains ! Allons les libérer !"
+END
+
+SCRIPT:DIALOG_E06_15
+"Vite ! Nous devons libérer les drakes avant qu'il ne soit trop tard !"
+END
+
+SCRIPT:DIALOG_E06_16
+"Tous les drakes sont libres ! Conduisez-les au Seigneur Dragon."
+END
+
+SCRIPT:DIALOG_E06_17
+"Les Nains capturent les jeunes dragons. Ces drakes peuvent être très puissants. Libérez tous les drakes qu'ils auraient pu capturer, et ils rejoindront nos forces dans la bataille contre les Nains !"
+END
 
 ////////////////////////// EVIL EREBOR MISSION TEXT ////////////////////////////
 ///////// A single line of text should be no longer than this one. /////////////
@@ -15766,22 +16143,6 @@ END
 
 SCRIPT:Complete_E07_05
 "Le trone d'Erebor a été réduit en poussières."
-END
-
-SCRIPT:MEEreborDwalin01
-"Cet imbécile de Dwalin attaque notre base ! Qu'il partage le sort de son frère !"
-END
-
-SCRIPT:MEEreborBofur
-"Tuez ces satanés Orientaux qui attaquent nos salles !"
-END
-
-SCRIPT:MEEreborKillBrand
-"Tuez ce petit roi de Dale !"
-END
-
-SCRIPT:MEEreborKillDain
-"Le roi Dain et son héritier doivent être annéantis. Tuez-les !"
 END
 
 
@@ -15883,6 +16244,78 @@ SCRIPT:Hint_E07_12
 "La Bouche de Sauron a trouvé bon de nous envoyer plus de bâtisseurs.\n Nous devons les protéger, car nous ne recevrons plus d'aide du Seigneur des Ténèbres."
 END
 
+SCRIPT:DIALOG_E07_01
+"Avant de prendre la montagne d'assaut, nous devons d'abord conquérir la ville de Dale et la vider de toutes les ressources qu'elle contient !"
+END
+
+SCRIPT:DIALOG_E07_02
+"Utilisez les engins de siège pour détruire les bâtiments de la ville."
+END
+
+SCRIPT:DIALOG_E07_03
+"Finissons-en ! À la salle du trône !"
+END
+
+SCRIPT:DIALOG_E07_04
+"Ha, le Roi Dáin est mort. Cette nouvelle va réjouir Sauron."
+END
+
+SCRIPT:DIALOG_E07_05
+"Non ! Non ! Non ! Roi Dáin ! Aaaah !"
+END
+
+SCRIPT:DIALOG_E07_06
+"Oh non ! Ils ont assassiné notre roi ! Qu'allons-nous faire ?!"
+END
+
+SCRIPT:DIALOG_E07_07
+"Attention ! Un détachement de Nains arrive du sud-ouest !"
+END
+
+SCRIPT:DIALOG_E07_08
+"Tuez ce gêneur de Dwalin, comme son frère dans la Moria."
+END
+
+SCRIPT:DIALOG_E07_09
+"Le Roi Dáin et son héritier doivent être anéantis. Tuez-les !"
+END
+
+SCRIPT:DIALOG_E07_10
+"Nains de la Montagne, n'oubliez jamais ce jour, car nous allons enfin triompher des démons du Mordor !"
+END
+
+SCRIPT:DIALOG_E07_11
+"Tuez ces maudits Orientaux qui assaillent nos salles !"
+END
+
+SCRIPT:DIALOG_E07_12
+"Je n'abandonnerai pas Dale !"
+END
+
+SCRIPT:DIALOG_E07_13
+"Tuez ce roitelet de Dale !"
+END
+
+SCRIPT:DIALOG_E07_14
+"Les maisons de la ville doivent être rasées."
+END
+
+SCRIPT:DIALOG_E07_15
+"Incendiez la ville de Dale !"
+END
+
+SCRIPT:DIALOG_E07_16
+"Il va nous falloir au moins 5 catapultes."
+END
+
+SCRIPT:DIALOG_E07_17
+"Enfoncez cette porte !"
+END
+
+SCRIPT:DIALOG_E07_18
+"Cette armée n'est pas digne du Mordor ! Faites pondre ces puits à Orques !"
+END
+
 //////////////////////// EVIL RIVENDELL MISSION TEXT ///////////////////////////
 ///////// A single line of text should be no longer than this one. /////////////
 
@@ -15923,7 +16356,7 @@ SCRIPT:Hint_E08_03
 END
 
 SCRIPT:Hint_E08_04
-"Le Roi-Sorcier a fait venir quelques ombres ailées pour combattre les aigles."
+"Le Roi-Sorcier a amené des Nazgûl pour éliminer les Aigles !"
 END 
 
 SCRIPT:Hint_E08_05
@@ -15935,7 +16368,7 @@ SCRIPT:Hint_E08_06
 END
 
 SCRIPT:Hint_E08_07
-"Les derniers des Dúnedains ont rejoint le combat. Détruisez les."
+"Oh, regardez ! Les derniers Dúnedain sont entrés dans la bataille ! Tuez-les !"
 END
 
 SCRIPT:Hint_E08_08
@@ -15950,12 +16383,108 @@ SCRIPT:Hint_E08_10
 "Quelques bâtisseurs viennent d'arriver avec de l'équipement du Mordor, nous pouvons maintenant construire des bâtimens du Mordor."
 END
 
-SCRIPT:Dialog_E08_01
-"ARWEN : Je protègerai Père et Fondcombe !"
+SCRIPT:DIALOG_E08_01
+"Frodon, le dernier espoir des peuples libres, est mort."
 END
 
-SCRIPT:Dialog_E08_02
-"ELROND : Fondcombe est notre dernier espoir. Il ne doit pas tomber !"
+SCRIPT:DIALOG_E08_02
+"Tout ce qu'il reste de ces peuples s'est rassemblé ici, dans la cité elfe de Fondcombe.\n Alors que nous entamons le siège final, le Seigneur des Ténèbres arrive vers l'ouest. Détruisez le dernier refuge des Elfes !"
+END
+
+SCRIPT:DIALOG_E08_03
+"La Maison d'Elrond est bien défendue. Détruisez-la ainsi que les forteresses qui l'entourent."
+END
+
+SCRIPT:DIALOG_E08_04
+"Installons le camp dans le ravin !"
+END
+
+SCRIPT:DIALOG_E08_05
+"Aragorn, combattons ensemble !"
+END
+
+SCRIPT:DIALOG_E08_06
+"Nous nous battrons ensemble !"
+END
+
+SCRIPT:DIALOG_E08_07
+"Gandalf a rameuté sa compagnie d'imbéciles. Allez, débarrassez-nous d'eux !"
+END
+
+SCRIPT:DIALOG_E08_08
+"Je déteste les Hobbits, laissez-MOI les tuer !"
+END
+
+SCRIPT:DIALOG_E08_09
+"C'est un piège !"
+END
+
+SCRIPT:DIALOG_E08_10
+"La reine des Elfes doit mourir !"
+END
+
+SCRIPT:DIALOG_E08_11
+"Noooon ! Aragorn !"
+END
+
+SCRIPT:DIALOG_E08_12
+"Noooon ! Arwen !"
+END
+
+SCRIPT:DIALOG_E08_13
+"Fondcombe est notre dernier espoir, elle ne doit pas tomber !"
+END
+
+SCRIPT:DIALOG_E08_14
+"Je vais vous aider à protéger Fondcombe, Père !"
+END
+
+SCRIPT:DIALOG_E08_15
+"Éradiquez ce fléau !"
+END
+
+SCRIPT:DIALOG_E08_16
+"Lève-toi, rivière Bruinen ! Lave la vallée de ce fléau !"
+END
+
+SCRIPT:DIALOG_E08_17
+"L'âge des Eldar est révolu."
+END
+
+SCRIPT:DIALOG_E08_18
+"Le Seigneur des Ténèbres ! Il est là !!"
+END
+
+SCRIPT:DIALOG_E08_19
+"Nous avons trouvé un quai à l'est !"
+END
+
+SCRIPT:DIALOG_E08_20
+"Nos alliés arriveront bientôt par l'est. Nous n'attendrons pas plus longtemps. À l'attaque !"
+END
+
+SCRIPT:DIALOG_E08_21
+"Votre heure est venue."
+END
+
+SCRIPT:DIALOG_E08_22
+"Vous allez mourir."
+END
+
+SCRIPT:DIALOG_E08_23
+"L'héritier du trône du Gondor ? Ha ha... TUEZ-LE !!"
+END
+
+SCRIPT:DIALOG_E08_24
+"La rivière sera rouge du sang des Eldar !"
+END
+
+SCRIPT:DIALOG_E08_25
+"La fureur de la Montagne du Destin s'est éveillée ! Le sort Pluie de Feu est disponible !"
+END
+
+SCRIPT:DIALOG_E08_26
+"Les renforts du Mordor sont là !"
 END
 
 ///////////////////////AotR CAMPAIGN OBJECTIVES///////////////////////////////////////////
@@ -18627,7 +19156,7 @@ SCRIPT:mgfotr_elfpoet008
 END
 
 SCRIPT:mgfotr_elfpoet009
-"Longues sont les vagues qui s'abattent sur le Dernier Rivage.."
+"Longues sont les vagues qui s'abattent sur le Dernier Rivage."
 END
 
 SCRIPT:mgfotr_elfpoet010
@@ -18758,7 +19287,7 @@ CONTROLBAR:ConstructMenPorterAIFake
 END
 
 CONTROLBAR:ToolTipConstructMenPorter
-"Train a Builder \n Builds structures"
+"Recrute un bâtisseur \n Construit des structures\n Temps de recrutement : 30 s"
 END
 
 CONTROLBAR:ToolTipConstructMenPorterWotR
@@ -18798,7 +19327,7 @@ CONTROLBAR:ConstructMenArcheryRange
 END
 
 CONTROLBAR:ToolTipMenArcheryRange
-"Entraîne et améliore les archers du Gondor"
+"Entraîne et améliore les archers du Gondor\n \n Temps de construction : 25 s"
 END
 
 CONTROLBAR:ToolTipRohanArcheryRange
@@ -18834,7 +19363,7 @@ CONTROLBAR:ConstructRohanWorkshopWotR
 END
 
 CONTROLBAR:ToolTipConstructMenWorkshop
-"Construit et améliore les trébuchets. \n Au niveau 2, répare les engins de siège proches."
+"Construit et améliore les trébuchets.\n Au niveau 2, répare les engins de siège proches.\n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ToolTipConstructMenWorkshopWotRRealTime
@@ -18862,11 +19391,11 @@ CONTROLBAR:ToolTipConstructMenSentryTower
 END
 
 CONTROLBAR:ToolTipConstructMenWallHub
-"Les assises servent à construire des murs."
+"Les assises servent à construire des murs. \n \n Temps de construction : 50 s"
 END
 
 CONTROLBAR:ToolTipConstructMenFortress
-"Recrute des héros et des bâtisseurs. \n Peut recevoir des améliorations et des extensions. \n Augmente la limite de points de commandement de 100."
+"Recrute des héros et des bâtisseurs. \n Peut recevoir des améliorations et des extensions. \n Augmente la limite de points de commandement de 100. \n \n Temps de construction : 2 min"
 END
 
 CONTROLBAR:ToolTipConstructMenFortressWOTR
@@ -18906,7 +19435,7 @@ CONTROLBAR:ConstructMenBlacksmith
 END
 
 CONTROLBAR:ToolTipConstructMenBlacksmith
-"Produit du métal travaillé comme ressource basée sur le terrain disponible. \n Permet de rechercher les amélioration d'armes et armures. \n\n Réduit le coût des améliorations. \n Augmente la limite de points de commandement de 50."
+"Produit du métal travaillé comme ressource basée sur le terrain disponible.\nPermet de rechercher les améliorations d'armes et d'armures.\n Réduit le coût des améliorations. \n Augmente la limite de points de commandement de 50. \n \n Temps de construction : 15 s"
 END
 
 CONTROLBAR:ConstructMenMarketPlace
@@ -18918,7 +19447,7 @@ CONTROLBAR:ConstructMenStoneMaker
 END
 
 CONTROLBAR:ToolTipConstructMenStoneMaker
-"Renforce les structures proches\nRéduit le coût des bâtiments\nGénère une petite quantité de ressources\nAugmente la limite de points de commandement de 10\nLimité à 5"
+"Renforce les structures proches \n Réduit le coût des bâtiments \n Génère une petite quantité de ressources \n Augmente la limite de points de commandement de 10\n Limité à 5 \n \n Temps de construction : 45 s"
 END
 
 CONTROLBAR:ConstructGoodPort
@@ -18966,7 +19495,7 @@ CONTROLBAR:ConstructMonumenttoElendil
 "Construire un monument à Elendil (&U)"
 END
 CONTROLBAR:MonumenttoElendilBuildTooltip
-"Confère un bonus de commandement aux unités proches\nSoigne les alliés à proximité et régénère les unités tombées\nDétecte les unités furtives\n\nLe Haut Roi du Gondor et d'Arnor fut toujours honoré dans le royaume du Sud, même durant ses jours de déclin."
+"Confère un bonus de commandement aux unités proches\nSoigne les alliés à proximité et régénère les unités tombées\n Détecte les unités furtives\n\n Le Haut Roi du Gondor et d'Arnor fut toujours honoré dans le royaume du Sud, même durant ses jours de déclin. \n \n Temps de construction : 45 s"
 END
 OBJECT:MonumenttoElendil
 "Monument à Elendil"
@@ -19368,7 +19897,7 @@ CONTROLBAR:ToolTipMordorMumakilPenPlot
 END
 
 CONTROLBAR:ToolTipConstructLumberMill
-"Récolte des ressources avec les arbres alentours. \n Réduit le coût des structures. \n Temps de construction : 30 s"
+"Récolte des ressources avec les arbres alentours. \n Réduit le coût des structures. \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ToolTipConstructGuldurLumberMill
@@ -19416,7 +19945,7 @@ CONTROLBAR:ConstructIsengardBattleTower
 "Construire une Tour d'observation [&Y]"
 END
 CONTROLBAR:ToolTipBuildIsengardBattleTower
-"Tour d'archers défensive. \n Peut être mis en garnison avec des archers pour infliger plus de dégâts. \n Temps de construction : 45 s"
+"Tour d'archers défensive. \n Peut être mise en garnison avec des archers pour infliger plus de dégâts. \n \n Temps de construction : 45 s"
 END
 CONTROLBAR:ToolTipIsengardUrukPit
 "Là où les Orques ordinaires sont voûtés et peureux, les Uruk-Haï de Saroumane sont des guerriers forts, droits et musculeux, d'un courage et d'aptitudes supérieurs. \n Ils ne se préoccupent nullement des terres ou des possessions, ils ne font que tuer tout ce qui se présente à eux, poursuivant ainsi leur guerre éternelle en assouvissant leur faim de chair humaine. \n\n Permet de recruter l'infanterie de l'Isengard."
@@ -19425,19 +19954,19 @@ CONTROLBAR:ToolTipIsengardUrukPit_EvilAmonHen
 "Permet de recruter les unités d'infanterie de l'Isengard."
 END
 CONTROLBAR:ToolTipIsengardWargPit
-"Permet de recruter les Chevaucheurs de Wargs. \n Temps de construction : 30 s"
+"Permet de recruter les Chevaucheurs de Wargs. \n \n Temps de construction : 30 s"
 END
 CONTROLBAR:ToolTipIsengardWargPitWotR
 "Baraquements Secondaires\nEntraîne les Cavaliers de Wargs\nLimité à 1"
 END
 CONTROLBAR:ToolTipIsengardSiegeWorks
-"Construit les engins de siège de l'Isengard.\n Au niveau 2, répare les engins de siège proches.  \n Temps de construction : 30 s"
+"Construit les engins de siège de l'Isengard.\n Au niveau 2, répare les engins de siège proches. \n \n Temps de construction : 30 s"
 END
 CONTROLBAR:ToolTipIsengardSiegeWorksWotR
 "Baraquements Tertiaires\nConstruit des Balistes\nLimité à 1"
 END
 CONTROLBAR:ToolTipIsengardArmory
-"Fournit des armures épaisses et de larges boucliers comme ressource selon le terrain disponible.\nPermet de rechercher les améliorations d'armes et d'armures.\n Réduit le coût des améliorations. \n Augmente la limite de points de commandement de 50. \n Temps de construction : 15 s"
+"Fournit des armures épaisses et de larges boucliers comme ressource selon le terrain disponible.\nPermet de rechercher les améliorations d'armes et d'armures.\n Réduit le coût des améliorations. \n Augmente la limite de points de commandement de 50. \n \n Temps de construction : 15 s"
 END
 
 
@@ -19829,7 +20358,7 @@ CONTROLBAR:SummonRohanAllies
 End
 
 CONTROLBAR:ToolTipSummonRohanAllies
-"Appelle trois Bataillons de Rohirrim pour venir en aide à Gondor\nCliquez sur l'icône, puis cliquez gauche sur un emplacement accessible"
+"Appelle trois Bataillons de Rohirrim améliorés pour venir en aide à Gondor \n \n Durée : 90 secondes \n Temps de recharge : 9 min \n Cliquez sur l'icône, puis cliquez gauche sur un emplacement accessible"
 END
 
 CONTROLBAR:CloudBreak
@@ -20121,7 +20650,7 @@ CONTROLBAR:ToolTipBuildBlackrootValeArcherHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorFighterHorde
-"Requiert : Caserne de niveau 2 \n Efficace contre les Piquiers\n Capable de changer de formation pour améliorer ses capacités défensives \n \n Même pendant son déclin à la fin du Troisième Âge, Minas Tirith a maintenu une garnison importante d'hommes d'armes."
+"Requiert : Caserne de niveau 2 \n Efficace contre les Piquiers\n Capable de changer de formation pour améliorer ses capacités défensives \n \n Temps de recrutement : 25 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Même pendant son déclin à la fin du Troisième Âge, Minas Tirith a maintenu une garnison importante d'hommes d'armes."
 END
 
 CONTROLBAR:ToolTipBuildGondorFighterHorde_Osgiliath
@@ -20134,7 +20663,7 @@ CONTROLBAR:ToolTipBuildGondorFighterHordeOld
 END
 
 CONTROLBAR:ToolTipBuildGondorArcherHorde
-"Requiert : Archerie niveau 2 \n Chaque guerrier de l'armée de Minas Tirith est entraîné à manier une grande variété d'armes, qu'il s'agisse d'un simple arc, d'une humble épée ou bien d'une redoutable lance. \n Equipés de grands arcs taillés dans le coeur du bois, les archers de l'Anórien jouent un rôle essentiel dans la défense de la Cité Blanche. \n\n Peuvent combiner les bataillons pour améliorer leurs défenses. \n\n Forts contre l'infanterie et les monstres."
+"Requiert : Archerie niveau 2 \n Fort contre l'infanterie et les monstres \n Peut changer de formation pour améliorer ses capacités offensives \n \n Temps de recrutement : 25 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \nÉquipés de grands arcs taillés dans le coeur du bois, les archers de l'Anórien jouent un rôle essentiel dans la défense de la Cité Blanche."
 END
 
 CONTROLBAR:ToolTipBuildGondorArcherHorde_Osgiliath
@@ -20146,7 +20675,7 @@ CONTROLBAR:ToolTipBuildGondorRangerSpearHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorRangerHorde
-"Requiert une Archery de niveau 3 et Faramir \n Efficace contre l'Infanterie et les Monstres \n Furtif près des arbres \n Peut tirer des volées de flèches Longshot\n \n Les Rôdeurs sont les descendants des personnes qui vivaient autrefois à Ithilien, avant que celle-ci ne perde le contrôle de Gondor."
+"Requiert : Archerie niveau 3 et Faramir \n \n Efficace contre l'Infanterie et les Monstres \n Furtif près des arbres \n Peut tirer des volées de flèches Longs Traits\n \n Temps de recrutement : 35 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Les Rôdeurs sont les descendants des personnes qui vivaient autrefois à Ithilien, avant que celle-ci ne perde le contrôle de Gondor."
 END
 
 CONTROLBAR:ToolTipBuildGondorRangerHorde_Osgiliath
@@ -20162,11 +20691,11 @@ CONTROLBAR:ToolTipBuildGondorShieldGuardHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorKnightHorde
-"Minas Tirith maintient une petite compagnie de cavalerie d'élite. Grands et altiers, montés sur de véloces coursiers, les Cavaliers de Minas Tirith sont la fine fleur du Gondor. Lorsque les armées de la Tour Blanche partent en guerre, ce sont eux qui se trouvent à la pointe des assauts, dispersent les formations ennemies et pourchassent les rares survivants. \n\n Peuvent changer de formation pour améliorer leurs défenses. \n\n Forts contre les épéistes et les archers."
+"Fort contre les épéistes et les archers \n Peut changer de formation pour améliorer ses capacités offensives \n \n Temps de recrutement : 25 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Minas Tirith maintenait une petite division de cavalerie d'élite pour mener des sorties et harceler l'Ennemi."
 END
 
 CONTROLBAR:ToolTipBuildGondorLancerHorde
-"Requiert : Ecurie niveau 2\n Minas Tirith maintient une petite compagnie de cavalerie d'élite. Grands et altiers, montés sur de véloces coursiers, les Cavaliers de Minas Tirith sont la fine fleur du Gondor. Lorsque les armées de la Tour Blanche partent en guerre, ce sont eux qui se trouvent à la pointe des assauts, dispersent les formations ennemies et pourchassent les rares survivants.\n\nPeuvent changer de formation pour améliorer leurs défenses.\n\nForts contre les épéistes et les archers"
+"Requiert : Écurie niveau 2 \n Fort contre les épéistes et les archers \n Peut changer de formation pour améliorer ses capacités offensives \n \n Temps de recrutement : 25 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Minas Tirith maintenait une petite division de cavalerie d'élite pour mener des sorties et harceler l'Ennemi."
 END
 
 CONTROLBAR:ToolTipBuildGondor
@@ -20206,7 +20735,7 @@ CONTROLBAR:ToolTipBuildIronOreUpgrade
 END
 
 CONTROLBAR:ToolTipBuildSiegeMaterialsUpgrade
-"Récupère 50% du coût des structures détruites. \n Le joueur doit contrôler un marché pour profiter de cette amélioration."
+"Récupère 50 % du coût des structures détruites. \n Le joueur doit contrôler un marché pour profiter de cette amélioration. \n \n Temps de recherche : 60 s"
 END
 
 CONTROLBAR:ToolTipBuildGondorForgedBladesPorter
@@ -20962,7 +21491,7 @@ CONTROLBAR:ToolTipBuildIsengardCrossbowmen
 "Requiert : Puits à Uruk niveau 2. \n Fort contre l'infanterie \n \n Temps de recrutement : 30 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n En les équipant d'arbalètes rudimentaires, Saroumane a réduit au minimum l'entraînement nécessaire pour que ses Uruks soient mortels à distance."
 END
 TOOLTIP:IsengardCrossbowmen
-"Dégâts à distance : 75 \n Dégâts à distance améliorés : 80 + 30 (feu) \n Portée d'attaque : 320 \n Vitesse de déplacement : 55"
+"Dégâts à distance : 85 \n Dégâts à distance améliorés : 90 + 30 (feu) \n Portée d'attaque : 320 \n Vitesse de déplacement : 55"
 END
 CONTROLBAR:ToolTipBuildIsengardPikemen
 "Requiert : Puits à Uruk niveau 2. \n Fort contre la cavalerie et les héros \n Peut changer de formation pour améliorer ses capacités défensives. \n \n Temps de recrutement : 30 s\n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n\n Se préparant à exterminer les Seigneurs des chevaux du Rohan, Saroumane a équipé un grand nombre de ses Uruks de longues piques."
@@ -20998,7 +21527,7 @@ CONTROLBAR:ToolTipBuildIsengardSiegeLadder
 "Requiert : Atelier de siège Niveau 2 \n Utilisée par les infanteries Uruk pour escalader les murs des châteaux."
 END
 CONTROLBAR:ToolTipBuildIsengardBerserker
-"Requiert : Puits à Uruk niveau 2. \n Fort contre les épéistes et les piquiers \n \n Temps de recrutement : 20 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts\n \n Plutôt que de se débarrasser des premiers spécimens d'Uruk, moins aboutis, Saroumane a fait de ces créatures démentes de redoutables troupes de choc."
+"Requiert : Puits à Uruk niveau 2. \n Fort contre les épéistes et les piquiers \n \n Temps de recrutement : 25 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts\n \n Plutôt que de se débarrasser des premiers spécimens d'Uruk, moins aboutis, Saroumane a fait de ces créatures démentes de redoutables troupes de choc."
 END
 TOOLTIP:IsengardBerserker
 "Dégâts de mêlée : 225 \n Rayon de zone : 10 \n Vitesse de déplacement : 55"
@@ -21602,7 +22131,7 @@ CONTROLBAR:ElessarAthelas
 END
 
 CONTROLBAR:TooltipElessarAthelas
-"Soigne les Héros alliés et leur fournit +33% d'armure pendant 30 secondes. \n\n Clic gauche pour l'activer."
+"Soigne les Héros alliés proches et leur fournit +33 % d'armure \n \n Durée : 30 s \n Temps de recharge : 4 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipElendil
@@ -21626,7 +22155,7 @@ CONTROLBAR:ElessarEstelActive
 END
 
 CONTROLBAR:ToolTipElessarEstelActive
-"Type de modification : Sort\nLorsqu'il est activé, les unités proches gagnent +33% de dégâts et +33% d'armure pendant 60 secondes\nCliquez avec le bouton gauche pour activer"
+"Type de modificateur : Sort\n Lorsqu'il est activé, les unités proches gagnent +33 % de dégâts et +33 % d'armure \n \n Durée : 60 s \n Temps de recharge : 6 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:ElessarOathbreaker
@@ -21638,7 +22167,7 @@ CONTROLBAR:ElessarOathbreakerRotK
 END
 
 CONTROLBAR:ToolTipElessarOathbreaker
-"Invoque une armée de Parjures qui tueront et terrifieront tout sur leur passage. \n\nElessar ne peut lancer ce sort que lorsqu'il est à pied\nClic gauche sur l'icône puis clic gauche sur la cible."
+"Invoque une armée de Parjures qui tueront et terrifieront tout sur leur passage. \nElessar ne peut lancer ce sort que lorsqu'il est à pied \n \n Temps de recharge : 4 min \n Clic gauche sur l'icône puis clic gauche sur la cible."
 END
 
 CONTROLBAR:ToolTipElessarOathbreakerRotK
@@ -22324,7 +22853,7 @@ CONTROLBAR:ToggleHaldirWeaponsLorien
 END
 
 CONTROLBAR:ToolTipToggleHaldirWeapons
-"Requiert : Niveau 3\nClic gauche pour changer d'armes"
+"Clic gauche pour changer d'armes."
 END
 
 CONTROLBAR:ToolTipToggleGaladhrimnWarriorWeapons
@@ -22395,7 +22924,7 @@ CONTROLBAR:WizardBlast
 END
 
 CONTROLBAR:ToolTipWizardBlast
-"A pied : Attaque à courte portée qui repousse les ennemis. \n Clic gauche sur l'icône puis clic gauche sur la cible. \n\n En monture : Le héros ciblé est immobilisé pendant 10 secondes et subit des dégâts. \n Clic gauche sur l'icône puis clic gauche sur la cible. \n\n Type d'Action : Charisme. \n Les alliés proches de Gandalf deviennt immunisés contre la magie et aux dégâts élémentaires, gagnent de l'expérience 50% plus rapidement et deviennent immunisés face à la peur et à la terreur (bonus cumulable). \n\n Capacité passive. \n\n Bouclier Mystique : Gandalf gagne occasionnellement +300% armure et une résistance au renversement s'il est attaqué. \nLa bulle dure 10 secondes et ne peut pas être réactivée avant 75 secondes \n\n Capacité passive mais peut être activée manuellement par le raccourci (U)."
+"À pied : Attaque à courte portée qui repousse les ennemis \n\n Temps de recharge : 60 s\n Clic gauche sur l'icône puis clic gauche sur la cible \n\n En monture : Le héros ennemi ciblé est étourdi et subit des dégâts \n \n Durée : 10 s\n Temps de recharge : 2 min\n Clic gauche sur l'icône puis clic gauche sur la cible \n\n Type de modificateur : Sort \n Les alliés proches de Gandalf gagnent 300 % d'armure contre les dégâts magiques et élémentaires, gagnent de l'expérience 50 % plus vite et deviennent immunisés contre la peur et la terreur \n Capacité passive \n \n Gandalf gagne occasionnellement +75 % d'armure et une résistance au renversement lorsqu'il est attaqué \n Durée de la bulle : 10 s \n Temps de recharge : 75 s \n Capacité passive, mais peut être activée manuellement avec le raccourci (U)"
 END
 
 CONTROLBAR:ToolTipWizardBlastCampaign
@@ -22407,7 +22936,7 @@ CONTROLBAR:WordofPower
 END
 
 CONTROLBAR:ToolTipWordofPower
-"Requiert le niveau 10 \n Repousse et inflige des dégâts aux unités et héros dans un large rayon autour de Gandalf \n Clic gauche pour activer"
+"Requiert le niveau 10 \n Repousse et inflige des dégâts aux unités et héros dans un large rayon autour de Gandalf \n \n Temps de recharge : 6 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:Shadowfax
@@ -22538,7 +23067,7 @@ CONTROLBAR:ElvenCloakToCU
 END
 
 CONTROLBAR:ToolTipElvenCloak
-"L'unité devient immobile et invisible. \n\n Clic gauche pour activer la cape elfique."
+"Devient invisible à l'arrêt \n Temps de recharge : 10 s\nClic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipElvenCloakCampaign
@@ -22566,7 +23095,7 @@ CONTROLBAR:ToolTipIstariLight
 END
 
 CONTROLBAR:ToolTipIstariLightTiered
-"Requiert le niveau 5\nUn faisceau de lumière qui inflige des dégâts aux ennemis\nBonus contre les Balrogs et les Nazgûl\nInflige des dégâts accrus au niveau 7\nInflige des dégâts dans un rayon accru et repousse les unités ennemies au niveau 9\nCliquez sur l'icône, puis cliquez gauche sur la cible."
+"Requiert le niveau 5 \n Un faisceau de lumière qui inflige des dégâts aux ennemis \n Bonus contre les Balrogs et les Nazgûl \nInflige des dégâts accrus au niveau 7\nInflige des dégâts dans un rayon accru et repousse les unités ennemies au niveau 9\n \n Temps de recharge : 2 min 30 s\n Cliquez sur l'icône, puis cliquez gauche sur la cible."
 END
 
 CONTROLBAR:ToolTipIstariLightMT
@@ -22643,7 +23172,7 @@ CONTROLBAR:GandalfPrepareForBattle
 END
 
 CONTROLBAR:ToolTipGandalfPrepareForBattle
-"Requiert le niveau 2\nType de modificateur : Sort\nGandalf gagne +25 % de dégâts et +50 % d'armure pendant 30 secondes\nLes unités alliées à proximité deviennent immunisées contre les affaiblissements et les repoussions pendant 30 secondes\nLes structures du Gondor à proximité recrutent des unités 50 % plus rapidement pendant 60 secondes\nCliquez gauche pour activer."
+"Requiert le niveau 2 \n Type de modificateur : Sort \n Gandalf gagne +25 % de dégâts et +25 % d'armure, tandis que les unités alliées proches deviennent immunisées contre les affaiblissements et les repoussements tant que la capacité est active \n\n Durée : 30 s \n \n  Les structures du Gondor proches recrutent les unités 50 % plus vite \n Durée : 60 s \n Temps de recharge : 3 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipGandalfPrepareForBattleCampaign
@@ -22716,7 +23245,7 @@ CONTROLBAR:FaramirSummonLeadershipDolAmroth
 END
 
 CONTROLBAR:ToolTipFaramirSummonLeadership
-"Requiert : Niveau 3 \n Faramir appelle un groupe de Rôdeurs pour défendre la zone. Ils sont immobiles mais restent furtifs et attaquent tout ennemi qui s'approche. \n\n Clic gauche sur l'icône puis clic gauche sur une zone praticable. \n\n Type d'Action : Charisme.\n Au niveau 7, invoque un petit bataillon de rangers \n Les Rangers Ithilien proches de Faramir gagnent +15% d'armure et de dégâts et gagnent de l'expérience 50% plus rapidement (bonus cumulable). \n\n Capacité passive."
+"Requiert le niveau 3 \n Faramir appelle un groupe de Rôdeurs et l'un de leurs lieutenants pour défendre la zone ciblée. Ils sont immobiles mais restent furtifs et attaquent tout ennemi qui s'approche.\n Au niveau 7, invoque un groupe de Rôdeurs plus important\n \n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur une zone praticable \n \n Type de modificateur : Leadership \n Les Rôdeurs de l'Ithilien proches de Faramir gagnent +15 % d'armure et de dégâts et gagnent de l'expérience 33 % plus vite\n Capacité passive"
 END
 
 CONTROLBAR:ToolTipCampaignFaramirSummonLeadership
@@ -22728,7 +23257,7 @@ CONTROLBAR:FaramirAmbushAbility
 END
 
 CONTROLBAR:ToolTipFaramirAmbushAbility
-"Faramir fait appel à ses Rôdeurs embusqués pour tirer une volée de flèches n'importe où. \n\n Au niveau 5, cette capacité gagne +50% dégâts et sa zone d'effet est augmentée. \n\n Clic gauche sur l'icône puis clic gauche sur la zone cible."
+"Faramir fait appel à ses Rôdeurs embusqués pour tirer une volée de flèches n'importe où dans un grand rayon \n Au niveau 5, gagne +50 % de dégâts et un rayon accru \n \n Temps de recharge : 2 min \n Clic gauche sur l'icône puis clic gauche sur la zone cible"
 END
 
 CONTROLBAR:FaramirDesperateCharge
@@ -22736,7 +23265,7 @@ CONTROLBAR:FaramirDesperateCharge
 END
 
 CONTROLBAR:ToolTipFaramirDesperateCharge
-"Requiert : Niveau 5 \n Faramir gagne +100% résistance aux attaques à distance et aux dégâts des piquiers pendant 20 secondes. \n\n Clic gauche pour l'activer."
+"Requiert le niveau 5\n Faramir gagne +100 % de résistance aux attaques à distance et aux dégâts des piquiers \n\n Durée : 20 s \n Temps de recharge : 3 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:FaramirWarSpeech
@@ -27284,7 +27813,7 @@ LWScenario:WOTRScenarioBFME2Good
 END
 
 LWScenario:WOTRScenarioBFME2GoodDescription
-"# de joueurs : 1\nIl s'agit d'une campagne scénarisée dans laquelle vous jouez à travers des missions pour défendre les régions nordiques de la Terre du Milieu contre les armées de Sauron.\n\nChoisissez Rivendell et remportez ce scénario en terminant chaque mission.\nPerdre n'importe quel héros dans chaque mission entraînera un échec."
+"# de joueurs : 1\nIl s'agit d'une campagne scénarisée dans laquelle vous jouez à travers des missions pour défendre les régions nordiques de la Terre du Milieu contre les armées de Sauron.\n\nChoisissez Fondcombe et remportez ce scénario en terminant chaque mission."
 END
 
 LWScenario:WOTRScenarioBFME2Evil
@@ -27292,7 +27821,7 @@ LWScenario:WOTRScenarioBFME2Evil
 END
 
 LWScenario:WOTRScenarioBFME2EvilDescription
-"# de joueurs : 1\nIl s'agit d'une campagne scénarisée dans laquelle vous jouez à travers des missions pour submerger les régions nordiques de la Terre du Milieu avec les armées de Sauron.\n\nChoisissez Mordor et remportez ce scénario en terminant chaque mission.\nPerdre n'importe quel héros dans chaque mission entraînera un échec."
+"# de joueurs : 1\nIl s'agit d'une campagne scénarisée dans laquelle vous jouez à travers des missions pour submerger les régions nordiques de la Terre du Milieu avec les armées de Sauron.\n\nChoisissez Mordor et remportez ce scénario en terminant chaque mission."
 END
 
 LWScenario:WOTRScenarioAngmarCampaign
@@ -32043,7 +32572,7 @@ CONTROLBAR:ConstructMenTrebuchetExpansion
 END
 
 CONTROLBAR:ToolTipConstructMenTrebuchetExpansion
-"Arme défensive à longue portée. Profite de l'amélioration Munitions incendiaires."
+"Arme défensive à longue portée. \n Profite de l'amélioration Munitions incendiaires.\n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ConstructMenArrowTowerExpansion
@@ -32055,7 +32584,7 @@ CONTROLBAR:ConstructMenSolemnStatueExpansion
 END
 
 CONTROLBAR:ToolTipConstructMenSolemnStatueExpansion
-"Les gardes de la fontaine défendront la statue et attaqueront les ennemis proches."
+"Les Gardes de la Fontaine défendront la statue et attaqueront les ennemis proches.\n \n Temps de construction : 10 s"
 END
 
 CONTROLBAR:ConstructMenDormitory
@@ -32063,7 +32592,7 @@ CONTROLBAR:ConstructMenDormitory
 END
 
 CONTROLBAR:ToolTipConstructMenArrowTowerExpansion
-"Tour défensive à courte portée \n Bénéficie de l'amélioration Munitions Enflammées"
+"Tour défensive à courte portée \n Bénéficie de l'amélioration Munitions incendiaires\n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:Command_ConstructMenWallHubExpansion
@@ -32071,7 +32600,7 @@ CONTROLBAR:Command_ConstructMenWallHubExpansion
 END
 
 CONTROLBAR:ToolTipCommand_ConstructMenWallHubExpansion
-"Permet la construction des murs."
+"Permet la construction des murs.\n \n Temps de construction : 50 s"
 END
 
 CONTROLBAR:PurchaseUpgradeMenFortressNumenorStonework
@@ -32079,7 +32608,7 @@ CONTROLBAR:PurchaseUpgradeMenFortressNumenorStonework
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeMenFortressNumenorStonework
-"Les architectes du Gondor ont conservé le savoir-faire des bâtisseurs du royaume de leurs ancêtres : améliore la résistance de la Forteresse et des murs de 65%.\n Requis pour la tour d'Ecthelion."
+"Augmente l'armure de la Forteresse et des murs de 65 % \n Requis pour la Tour d'Ecthelion\n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeMenFortressFlamingMunitions
@@ -32092,7 +32621,7 @@ END
 
 CONTROLBAR:ToolTipPurchaseUpgradeMenFortressFlamingMunitions
 //"Adds fire damage to all attached towers and trebuchets"
-"Ajoute des dégâts de feu à toutes les tours et engins de siège reliés."
+"Ajoute des dégâts de feu à toutes les tours et engins de siège reliés.\n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeRohanFortressFlamingMunitions
@@ -32114,7 +32643,7 @@ CONTROLBAR:PurchaseUpgradeMenFortressHouseOfHealing
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeMenFortressHouseOfHealing
-"Réduit le coût de réapparition du héros de 20%.\n Réduit le temps de réapparition du héros de 20%.\n Soigne les alliés proches et régénère les unités tombées."
+"Réduit le coût de réapparition du héros de 20 %. \n Réduit le temps de réapparition du héros de 20 %. \n Soigne les alliés proches et régénère les unités tombées.\n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeMenFortressIvoryTower
@@ -32122,7 +32651,7 @@ CONTROLBAR:PurchaseUpgradeMenFortressIvoryTower
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeMenFortressIvoryTower
-"Confère le pouvoir Vision du Palantír et permet le recrutement des Gardes de la Fontaine\nAugmente la portée de vision de la Forteresse"
+"Confère le pouvoir Vision du Palantír et permet le recrutement des Gardes de la Fontaine \n Augmente la portée de vision de la Forteresse\n \n Temps de recherche : 45 s"
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeMenFortressIvoryTower_GC
@@ -32146,7 +32675,7 @@ CONTROLBAR:PurchaseUpgradeMenFortressBoilingOil
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeMenFortressBoilingOil
-"Débloque la capacité Défense Inébranlable \n Peut être utilisée pour invoquer deux bataillons de Gardes de la Citadelle afin de défendre la forteresse"
+"Débloque la capacité Défense Inébranlable \n Peut être utilisée pour invoquer deux bataillons de Gardes de la Citadelle afin de défendre la forteresse\n \n Temps de recherche : 30 s"
 END
 
 
@@ -32167,7 +32696,7 @@ CONTROLBAR:Command_MenWallUpgradeToHub
 END
 
 CONTROLBAR:ToolTipCommand_MenWallUpgradeToHub
-"Permet la construction de murs supplémentaires."
+"Permet la construction de murs supplémentaires.\n \n Temps de recherche : 50 s"
 END
 
 CONTROLBAR:Command_MenWallUpgradeToRegularGate
@@ -32175,7 +32704,7 @@ CONTROLBAR:Command_MenWallUpgradeToRegularGate
 END
 
 CONTROLBAR:ToolTipCommand_MenWallUpgradeToRegularGate
-"Cette porte défensive principale peut être ouverte et fermée."
+"Cette porte défensive principale peut être ouverte et fermée.\n \n Temps de recherche : 25 s"
 END
 
 CONTROLBAR:Command_MenWallUpgradeToPosternGate
@@ -32183,7 +32712,7 @@ CONTROLBAR:Command_MenWallUpgradeToPosternGate
 END
 
 CONTROLBAR:ToolTipCommand_MenWallUpgradeToPosternGate
-"Permet aux unités alliées de passer à travers le mur.\n Invisible pour les ennemis."
+"Permet aux unités alliées de passer à travers le mur. \n Invisible pour les ennemis.\n \n Temps de recherche : 15 s"
 END
 
 CONTROLBAR:Command_MenWallUpgradeToTower
@@ -32191,7 +32720,7 @@ CONTROLBAR:Command_MenWallUpgradeToTower
 END
 
 CONTROLBAR:ToolTipCommand_MenWallUpgradeToTower
-"Tire des flèches sur les unités ennemies."
+"Tire des flèches sur les unités ennemies.\n \n Temps de recherche : 20 s"
 END
 
 CONTROLBAR:Command_MenWallUpgradeToTrebuchet
@@ -32199,7 +32728,7 @@ CONTROLBAR:Command_MenWallUpgradeToTrebuchet
 END
 
 CONTROLBAR:ToolTipCommand_MenWallUpgradeToTrebuchet
-"Arme défensive à longue portée."
+"Arme défensive à longue portée.\n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPorterExtinguishFire
@@ -37408,7 +37937,7 @@ CONTROLBAR:PurchaseUpgradeSentryTowerFireArrowsRuinousTower
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeSentryTowerFireArrows
-"Équipe cette tour de flèches enflammées.  \n Augmente les dégâts infligés par les flèches.  \n Temps de recherche : 30 s"
+"Équipe cette tour de flèches enflammées. \n Augmente les dégâts infligés par les flèches. \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeSentryTowerFireArrowsMorgul
@@ -37449,7 +37978,7 @@ CONTROLBAR:ConstructIsengardTowerExpansion
 END
 
 CONTROLBAR:ToolTipConstructIsengardTowerExpansion
-"Tour d'archers défensive qui tire sur les ennemis. \n Temps de construction : 30 s"
+"Tour d'archers défensive qui tire sur les ennemis. \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ConstructIsengardBallistaExpansion
@@ -37457,7 +37986,7 @@ CONTROLBAR:ConstructIsengardBallistaExpansion
 END
 
 CONTROLBAR:ToolTipConstructIsengardBallistaExpansion
-"Arme défensive à longue portée. \n Temps de construction : 30 s"
+"Arme défensive à longue portée. \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ConstructIsengardMineLauncherExpansion
@@ -37465,7 +37994,7 @@ CONTROLBAR:ConstructIsengardMineLauncherExpansion
 END
 
 CONTROLBAR:ToolTipConstructIsengardMineLauncherExpansion
-"Lance des mines explosives sur les ennemis proches. \n Temps de construction : 30 s"
+"Lance des mines explosives sur les ennemis proches. \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ConstructIsengardWallHubExpansion
@@ -37473,7 +38002,7 @@ CONTROLBAR:ConstructIsengardWallHubExpansion
 END
 
 CONTROLBAR:ToolTipConstructIsengardWallHubExpansion
-"Permet la construction des murs. \n Temps de construction : 50 s"
+"Permet la construction des murs. \n \n Temps de construction : 50 s"
 END
 
 CONTROLBAR:PurchaseUpgradeIsengardFortressOrcfireMunitions
@@ -37481,7 +38010,7 @@ CONTROLBAR:PurchaseUpgradeIsengardFortressOrcfireMunitions
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressOrcfireMunitions
-"Équipe les tours défensives de flèches enflammées. \n Temps de recherche : 30 s"
+"Équipe les tours défensives de flèches enflammées. \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeIsengardFortressIronPlating
@@ -37489,7 +38018,7 @@ CONTROLBAR:PurchaseUpgradeIsengardFortressIronPlating
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressIronPlating
-"Augmente l'armure de la Forteresse et des murs de 65 %.  \n Requis pour l'amélioration Sagesse de Curunír.  \n Temps de recherche : 30 s"
+"Augmente l'armure de la Forteresse et des murs de 65 %. \n Requis pour l'amélioration Sagesse de Curunír. \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeIsengardFortressBurningForges
@@ -37509,7 +38038,7 @@ CONTROLBAR:PurchaseUpgradeIsengardFortressEyesOfOrthanc
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressMurderOfCrows
-"Augmente le champ de vision de la Forteresse et permet de détecter les unités furtives.  \n Temps de recherche : 15 s"
+"Augmente le champ de vision de la Forteresse et permet de détecter les unités furtives. \n \n Temps de recherche : 15 s"
 END
 
 CONTROLBAR:SpecialAbilityMurderOfCrows
@@ -37529,7 +38058,7 @@ CONTROLBAR:Command_IsengardWallUpgradeToHub
 END
 
 CONTROLBAR:TooltipCommand_IsengardWallUpgradeToHub
-"Permet la construction des murs. \n Temps de construction : 50 s"
+"Permet la construction des murs. \n \n Temps de construction : 50 s"
 END
 
 CONTROLBAR:Command_IsengardWallUpgradeToRegularGate
@@ -37537,7 +38066,7 @@ CONTROLBAR:Command_IsengardWallUpgradeToRegularGate
 END
 
 CONTROLBAR:TooltipCommand_IsengardWallUpgradeToRegularGate
-"Cette porte défensive principale peut être ouverte et fermée. \n Temps de construction : 30 s"
+"Cette porte défensive principale peut être ouverte et fermée. \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:Command_IsengardCastleWallHub_BeginWallSpan
@@ -37553,7 +38082,7 @@ CONTROLBAR:Command_ConstructIsengardCastleWallHub
 END
 
 CONTROLBAR:ToolTipCommand_ConstructIsengardCastleWallHub
-"Permet la construction des murs. \n Temps de construction : 25 s"
+"Permet la construction des murs. \n \n Temps de construction : 50 s"
 END
 
 CONTROLBAR:SelectUpgradesIsengardFortress
@@ -37815,7 +38344,7 @@ CONTROLBAR:ConstructIsengardWargSentry
 END
 
 CONTROLBAR:ToolTipConstructIsengardWargSentry
-"Enclos défensif de Wargs qui attaquent les ennemis proches. \n Temps de construction : 30 s"
+"Enclos défensif de Wargs qui attaquent les ennemis proches. \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ConstructIsengardFortress
@@ -37823,7 +38352,7 @@ CONTROLBAR:ConstructIsengardFortress
 END
 
 CONTROLBAR:ToolTipConstructIsengardFortress
-"Recrute des héros et des bâtisseurs.  \n Peut recevoir diverses améliorations et extensions.  \n Augmente la limite de points de commandement de 100.  \n Temps de construction : 2 min"
+"Recrute des héros et des bâtisseurs. \n Peut recevoir diverses améliorations et extensions. \n Augmente la limite de points de commandement de 100. \n \n Temps de construction : 2 min"
 END
 
 CONTROLBAR:ConstructIsengardFortressWOTR
@@ -37981,7 +38510,7 @@ END
 
 CONTROLBAR:TooltipEscape
 //"Wormtongue becomes stealthed and can\n neither be attacked nor make an attack\nLeft click icon to activate"
-"Langue de Serpent devient furtif et ne peut ni être attaqué ni attaquer pendant 30 secondes  \n \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône pour activer"
+"Langue de Serpent devient furtif et ne peut ni être attaqué ni attaquer\n \n Durée : 30 s \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône pour activer"
 END
 
 CONTROLBAR:VenomousWords
@@ -38973,7 +39502,7 @@ CONTROLBAR:ToolTipConstructElvenWallHub
 End
 
 CONTROLBAR:ToolTipConstructIsengardPorter
-"Construit des bâtiments."
+"Construit des bâtiments. \n \n Temps de recrutement : 30 s"
 End
 
 CONTROLBAR:ToolTipConstructIsengardPorterWotR
@@ -38981,7 +39510,7 @@ CONTROLBAR:ToolTipConstructIsengardPorterWotR
 END
 
 CONTROLBAR:ToolTipConstructIsengardUrukPit
-"Élève les Uruk-haï de combat.\n Temps de construction : 30 s"
+"Élève les Uruk-haï de combat.\n \n Temps de construction : 30 s"
 End
 
 CONTROLBAR:ToolTipConstructMordorBattleTower
@@ -39136,7 +39665,7 @@ End
 
 CONTROLBAR:TooltipIvoryTowerVision
 //"Reveals the entire shroud for 30 seconds"
-"Requiert l'amélioration Tour d'Ecthelion. \n Révèle le brouillard en entier pendant 30 secondes. \n\n Détecte les unités furtives."
+"Requiert l'amélioration Tour d'Ecthelion \n Révèle le brouillard en entier\n Détecte les unités furtives \n \n Durée : 30 s \n Temps de recharge : 3 min\n Clic gauche pour activer"
 End
 
 CONTROLBAR:TooltipRoar
@@ -39152,15 +39681,15 @@ CONTROLBAR:TooltipSummonWildMenAllies
 End
 
 CONTROLBAR:TooltipUpgradeIsengardUrukPitLevel2
-"Permet de recruter les Uruk-haï en armure et les Berserkers uruks  \n Temps de recherche : 60 s \n +1500 de santé \n Vitesse de construction +10 %"
+"Permet de recruter les Uruk-haï en armure et les Berserkers uruks \n \n +10 % de vitesse de construction \n Temps de recherche : 35 s"
 End
 
 CONTROLBAR:TooltipUpgradeIsengardWargPitLevel2
-"Temps de recherche : 30 s \n +1500 de santé \n Vitesse de construction +10 %"
+"+10 % de vitesse de construction \n Temps de recherche : 30 s"
 End
 
 CONTROLBAR:TooltipUpgradeIsengardWargPitLevel3
-"Accorde un Warg supplémentaire à toutes les sentinelles de Wargs\nNe se cumule pas. \n Temps de recherche : 45 s \n +1500 de santé \n Vitesse de construction +25 %"
+"Accorde un Warg supplémentaire à toutes les sentinelles de Wargs\nNe se cumule pas. \n \n +25 % de vitesse de construction \n Temps de recherche : 45 s"
 End
 
 CONTROLBAR:TooltipUpgradeMordorMumakilPenLevel2
@@ -44394,7 +44923,7 @@ SCRIPT:Complete_MEMirkwood_Saenathra02
 END
 
 SCRIPT:MEOldForestRoad_Radagast
-"Ce sorcier insensé de Rhosgobel est ici, pensant qu'il peut sauver les Elfes de leur destin. Tuez-le !"
+"Ce magicien insensé de Rhosgobel est ici, pensant pouvoir sauver les Elfes de leur perte. Tuez-le !"
 END
 
 SCRIPT:MEOldForestRoad_KillRadagast
@@ -47835,7 +48364,7 @@ CONTROLBAR:PurchaseTechnologyGondorFireArrows_Ithilien
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyGondorFireArrows
-"Permet aux bataillons d'acheter l'amélioration des Flèches enflammées \n Lorsqu'elles sont équipées, augmente considérablement les dégâts \n\n Permet aux Rangers d'Ithilien d'acheter l'amélioration des Flèches Bodkin \n Lorsqu'elles sont équipées, réduit l'armure ennemie contre les projectiles de 25% lorsqu'elles touchent \n\n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée"
+"Permet aux bataillons d'acheter l'amélioration des Flèches enflammées \n Lorsqu'elles sont équipées, augmente considérablement les dégâts \n\n Permet aux Rôdeurs de l'Ithilien d'acheter l'amélioration des Flèches Alêne \n Lorsqu'elles sont équipées, réduit l'armure ennemie contre les projectiles de 25 % lorsqu'elles touchent \n\n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyGondorFireArrows_Ithilien
@@ -47847,11 +48376,11 @@ CONTROLBAR:ToolTipPurchaseTechnologyRohanFireArrows
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGondorFireArrows
-"Améliore ce bataillon avec les Flèches enflammées \n Augmente considérablement les dégâts infligés par les flèches"
+"Améliore ce bataillon avec les Flèches enflammées \n Augmente considérablement les dégâts infligés par les flèches \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGondorBodkinArrows
-"Améliore ce bataillon avec les Flèches Bodkin \n Réduit l'armure ennemie contre les projectiles de 25% lorsqu'elles touchent \n Ne s'accumule pas"
+"Améliore ce bataillon avec les Flèches Alêne \n Réduit l'armure ennemie contre les projectiles de 25 % lorsqu'elles touchent \n Ne s'accumule pas \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:PurchaseTechnologyGondorForgedBlades
@@ -47859,7 +48388,7 @@ CONTROLBAR:PurchaseTechnologyGondorForgedBlades
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyGondorForgedBlades
-"Permet aux bataillons d'acheter l'amélioration des Lames Trempées \n Lorsqu'elles sont équipées, augmente les dégâts infligés par les armes de mêlée \n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée"
+"Permet aux bataillons d'acheter l'amélioration des Lames Trempées \n Lorsqu'elles sont équipées, augmente les dégâts infligés par les armes de mêlée\n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyElvenForgedBlades
@@ -47883,7 +48412,7 @@ CONTROLBAR:PurchaseUpgradeRohanElvenWarriorForgedBlades
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGondorForgedBlades
-"Améliore ce bataillon avec des Lames Trempées \n Augmente les dégâts infligés par les armes de mêlée"
+"Améliore ce bataillon avec des Lames Trempées \n Augmente les dégâts infligés par les armes de mêlée \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:PurchaseTechnologyGondorHeavyArmor
@@ -47891,7 +48420,7 @@ CONTROLBAR:PurchaseTechnologyGondorHeavyArmor
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyGondorHeavyArmor
-"Permet aux bataillons d'acheter l'amélioration des Cuirasses en Acier \n Lorsqu'elles sont équipées, réduit considérablement les dégâts subis \n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée"
+"Permet aux bataillons d'acheter l'amélioration des Cuirasses en Acier \n Lorsqu'elles sont équipées, réduit considérablement les dégâts subis\n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeGondorHeavyArmor
@@ -47899,7 +48428,7 @@ CONTROLBAR:PurchaseUpgradeGondorHeavyArmor
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGondorHeavyArmor
-"Améliore ce bataillon avec des Cuirasses en Acier \n Réduit considérablement les dégâts subis"
+"Améliore ce bataillon avec des Cuirasses en Acier \n Réduit considérablement les dégâts subis \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:PurchaseUpgradeLADunedainHeavyArmor
@@ -47931,7 +48460,7 @@ CONTROLBAR:PurchaseTechnologyGondorFireStones
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyGondorFireStones
-"Permet aux Trébuchets d'acheter l'amélioration des Pierres de Feu \n Lorsqu'elles sont équipées, augmente considérablement les dégâts infligés par les Trébuchets"
+"Permet aux Trébuchets d'acheter l'amélioration des Pierres de Feu \n \n Lorsqu'elles sont équipées, augmente considérablement les dégâts infligés par les Trébuchets \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeGondorFireStones
@@ -47939,7 +48468,7 @@ CONTROLBAR:PurchaseUpgradeGondorFireStones
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGondorFireStones
-"Améliore ce Trébuchet avec des Pierres de Feu \n Augmente considérablement les dégâts infligés par le Trébuchet"
+"Améliore ce Trébuchet avec des Pierres de Feu \n \n Augmente considérablement les dégâts infligés par le Trébuchet \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseTechnologyRohanHorseShield
@@ -47968,7 +48497,7 @@ CONTROLBAR:PurchaseTechnologyIsengardFireArrows
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyIsengardFireArrows
-"Permet aux hordes d'acheter l'amélioration des Flèches enflammées \n Lorsqu'elles sont équipées, augmente considérablement les dégâts infligés par les flèches \n Mettra à niveau toutes les patrouilles et les archers de tour instantanément une fois l'amélioration achetée \n Temps de recherche : 30 s"
+"Permet aux hordes d'acheter l'amélioration des Flèches enflammées \n Lorsqu'elles sont équipées, augmente considérablement les dégâts infligés par les flèches\n Mettra à niveau toutes les patrouilles et les archers de tour instantanément une fois l'amélioration achetée \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardFireArrows
@@ -47980,7 +48509,7 @@ CONTROLBAR:PurchaseTechnologyIsengardForgedBlades
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyIsengardForgedBlades
-"Permet aux hordes d'acheter l'amélioration des Lames Cruelles \n Lorsqu'elles sont équipées, augmente les dégâts infligés par les armes de mêlée \n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée \n Temps de recherche : 30 s"
+"Permet aux hordes d'acheter l'amélioration des Lames Cruelles \n Lorsqu'elles sont équipées, augmente les dégâts infligés par les armes de mêlée\n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeIsengardForgedBlades
@@ -47988,7 +48517,7 @@ CONTROLBAR:PurchaseUpgradeIsengardForgedBlades
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardForgedBlades
-"Améliore cette horde avec des Lames Cruelles \n Augmente les dégâts infligés par les armes de mêlée \n Temps de recherche : 10 s"
+"Améliore cette horde avec des Lames Cruelles \n Augmente les dégâts infligés par les armes de mêlée \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:PurchaseTechnologyIsengardHeavyArmor
@@ -47996,7 +48525,7 @@ CONTROLBAR:PurchaseTechnologyIsengardHeavyArmor
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyIsengardHeavyArmor
-"Permet aux hordes d'acheter l'amélioration de la Plaque noircie \n Lorsqu'elle est équipée, réduit considérablement les dégâts subis \n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée \n Temps de recherche : 30 s"
+"Permet aux hordes d'acheter l'amélioration de la Plaque noircie \n Lorsqu'elle est équipée, réduit considérablement les dégâts subis\n Mettra à niveau toutes les patrouilles instantanément une fois l'amélioration achetée \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeIsengardHeavyArmor
@@ -48008,7 +48537,7 @@ CONTROLBAR:PurchaseUpgradeIsengardHeavyArmor_UrukLongbows
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardHeavyArmor
-"Améliore cette horde avec la Plaque noircie \n Réduit considérablement les dégâts subis \n Temps de recherche : 10 s"
+"Améliore cette horde avec la Plaque noircie \n Réduit considérablement les dégâts subis \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:PurchaseTechnologyGuldurFireArrows
@@ -48056,7 +48585,7 @@ CONTROLBAR:ToolTipPurchaseTechnologyRohanBasicTraining
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyGondorBasicTraining
-"Permet aux bataillons d'acheter l'amélioration des Bannières de l'Arbre Blanc \n Augmente un bataillon au Niveau 2"
+"Permet aux bataillons d'acheter l'amélioration des Bannières de l'Arbre Blanc \n Augmente un bataillon au Niveau 2 \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyGondorBasicTrainingArnor
@@ -48076,7 +48605,7 @@ CONTROLBAR:PurchaseUpgradeArthedainBasicTraining
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGondorBasicTraining
-"Augmente ce bataillon au Niveau 2 \n Ne peut être équipé qu'au Niveau 1"
+"Augmente ce bataillon au Niveau 2 \n Ne peut être équipé qu'au Niveau 1 \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:PurchaseTechnologyIsengardBasicTraining
@@ -48084,7 +48613,7 @@ CONTROLBAR:PurchaseTechnologyIsengardBasicTraining
 END
 
 CONTROLBAR:ToolTipPurchaseTechnologyIsengardBasicTraining
-"Permet aux hordes d'acheter l'amélioration des Bannières de la Main Blanche \n Augmente une horde au Niveau 2 \n Temps de recherche : 30 s"
+"Permet aux hordes d'acheter l'amélioration des Bannières de la Main Blanche \n Augmente une horde au Niveau 2 \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:PurchaseUpgradeIsengardBasicTraining
@@ -48104,7 +48633,7 @@ CONTROLBAR:PurchaseUpgradeIsengardBasicTrainingRuffian
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardBasicTraining
-"Augmente cette horde au Niveau 2 \n Ne peut être équipé qu'au Niveau 1 \n Temps de recherche : 10 s"
+"Augmente cette horde au Niveau 2 \n Ne peut être équipée qu'au Niveau 1 \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:PurchaseTechnologyMordorBasicTraining
@@ -48476,7 +49005,7 @@ CONTROLBAR:ToolTipPurchaseUpgradeElderRacesWarBarding
 End
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardTorches
-"Améliore cette horde avec des Torches \n Augmente les dégâts infligés par les attaques au corps à corps \n Temps de recherche : 10 s"
+"Améliore cette horde avec des Torches \n Augmente les dégâts infligés par les attaques au corps à corps \n \n Temps de recherche : 10 s"
 End
 
 CONTROLBAR:ToolTipPurchaseUpgradeShipArmor
@@ -52991,7 +53520,7 @@ SCRIPT:Shire_ExtraCampaignTextAgain
 END
 
 SCRIPT:Fornost_ExtraCampaignText
-"Les derniers Dúnedains de cette région ont obtenu l'aide des Nains des Montagnes Bleues. C'est dans l'ancienne forteresse de Fornost qu'ils vivront leurs derniers instants. Une fois que notre travail ici sera terminé, toutes les terres à l'ouest des Monts Brumeux seront à nous !"
+"Les derniers Dúnedain de cette région ont rallié l'aide des Nains des Montagnes Bleues. C'est dans l'ancienne forteresse de Fornost qu'ils vivront leurs derniers instants.\n Lorsque notre travail ici sera terminé, toutes les terres à l'ouest des Monts Brumeux seront à nous !"
 END
 
 SCRIPT:Mirkwood_ExtraCampaignText
@@ -58390,11 +58919,11 @@ CONTROLBAR:UpgradeIsengardTavernLevel3
 End
 
 CONTROLBAR:TooltipUpgradeIsengardTavernLevel2
-"Permet de recruter les Tirailleurs du Pays de Dun. \n Temps de recherche : 30 s \n +1500 de santé \n Vitesse de construction +10 %."
+"Permet de recruter les Tirailleurs du Pays de Dun. \n \n +10 % de vitesse de construction \n Temps de recherche : 25 s"
 End
 
 CONTROLBAR:TooltipIsengardTavern
-"Permet de recruter les Hommes sauvages du Pays de Dun. \n Temps de construction : 30 s"
+"Permet de recruter les Hommes sauvages du Pays de Dun. \n \n Temps de construction : 30 s"
 End
 
 CONTROLBAR:TooltipIsengardTavernWotR
@@ -58422,7 +58951,7 @@ CONTROLBAR:ConstructIsengardLonghouse
 END
 
 CONTROLBAR:ToolTipIsengardLonghouse
-"Requiert : Wulfgar. \n Recrute des unités dunlendings. \n Temps de construction : 45 s"
+"Requiert : Wulfgar.\nRecrute des unités dunlendings. \n \n Temps de construction : 35 s"
 End
 
 CONTROLBAR:UpgradeDunlendingLonghouseLevel2
@@ -58430,7 +58959,7 @@ CONTROLBAR:UpgradeDunlendingLonghouseLevel2
 End
 
 CONTROLBAR:TooltipUpgradeDunlendingLonghouseLevel2
-"Permet l'entraînement des Archers Dunlendings\n Temps de recherche : 60 s \n +1500 de santé \n +10 % de vitesse de construction"
+"Permet l'entraînement des Archers Dunlendings et des Éclaireurs dunnish \n \n +10 % de vitesse de construction \n Temps de recherche : 40 s"
 End
 
 CONTROLBAR:UpgradeDunlendingLonghouseLevel3
@@ -58438,7 +58967,7 @@ CONTROLBAR:UpgradeDunlendingLonghouseLevel3
 End
 
 CONTROLBAR:TooltipUpgradeDunlendingLonghouseLevel3
-"Permet l'entraînement des Éclaireurs dunnish et des Huskarls dunlending \n Ajoute une tour de flèches défensive \n Temps de recherche : 60 s \n +1500 de santé \n +25 % de vitesse de construction"
+"Permet l'entraînement des Huskarls dunlending \n Ajoute une tour de flèches défensive \n \n +25 % de vitesse de construction \n Temps de recherche : 45 s"
 End
 
 OBJECT:ValemenQuarters
@@ -58490,7 +59019,7 @@ CONTROLBAR:ToolTipBuildIsengardWildmanAxeHorde
 End
 
 TOOLTIP:IsengardWildmanAxe
-"Dégâts à distance : 38 \n Vitesse de déplacement : 55"
+"Dégâts à distance : 42 \n Vitesse de déplacement : 55"
 END
 
 CONTROLBAR:ToolTipBuildIsengardWildmanAxeHordeWotR
@@ -58651,7 +59180,7 @@ CONTROLBAR:ConstructGondorSpearmenHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorSpearmenHorde
-"Requiert une Caserne de niveau 2 \n Fort contre la cavalerie et les héros \n \n Maintenir un grand régiment de lanciers s'est révélé inestimable lors des guerres d'Anórien contre les Haradrims équestres."
+"Requiert une Caserne de niveau 2 \n Fort contre la cavalerie et les héros \n Peut changer de formation pour améliorer ses capacités défensives \n \n Temps de recrutement : 20 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Maintenir un grand régiment de lanciers s'est révélé inestimable lors des guerres d'Anórien contre les Haradrims équestres."
 END
 
 CONTROLBAR:ToolTipBuildGondorSpearmenHorde_NoRequirement
@@ -62947,12 +63476,12 @@ END
 
 CONTROLBAR:ToolTipHeal
 //"Heals units, replaces 1 dead man per battalion \n Left click icon then left click on target units"
-"Les blessures se referment, les fractures se réduisent et les guerriers harassés retrouvent la force de combattre : soigne partiellement les unités et remplace 1 mort par bataillon. \n\n Clic gauche sur l'icône puis clic gauche sur la cible."
+"Soigne partiellement les unités et remplace un mort par bataillon \n \n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur les unités ciblées"
 END
 
 CONTROLBAR:TooltipRebuild
 //"Heals structures \n Left click icon then left click on target structures"
-"Les architectes du royaume ont conservé le savoir-faire des grands bâtisseurs de Númenor : la structure ciblée est réparée immédiatement.\n\n Clic gauche sur l'icône puis clic gauche sur la structure ciblée."
+"Répare une structure \n \n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur la structure ciblée"
 End
 
 CONTROLBAR:TooltipCampaignRebuild
@@ -62973,7 +63502,7 @@ END
 CONTROLBAR:ToolTipWarChant
 //"Target allies gain +50% damage \n and +50% armour \n Left click icon then left click on target units \n Does not stack"
 //"Target allies gain\n+50% damage, +50% armour \n Left click icon then left click on target units"
-"Type de modificateur : Bonus. \n Les sinistres chants de guerre résonnent parmi les troupes : pour une courte durée, les alliés ciblés gagnent +25 % de dégâts et +25 % d'armure (bonus cumulable). \n\n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur les unités ciblées."
+"Type de modificateur : Buff \n Les alliés ciblés gagnent +25 % de dégâts et +25 % d'armure\n \n Durée : 60 s \n Temps de recharge : 3 min \nClic gauche sur l'icône puis clic gauche sur les unités ciblées"
 End
 
 CONTROLBAR:ToolTipTaint
@@ -62990,7 +63519,7 @@ END
 
 CONTROLBAR:ToolTipIndustry
 //"Selected structure's resource output is permanently raised to 300% \n Left click icon then left click on target resource structure"
-"L'industrie de guerre de Saroumane déploie des hordes d'ouvriers Gobelins et d'Orques snagas pour alimenter ses forges et ses fonderies souterraines. La production de ressources de la structure sélectionnée augmente de 200 % pendant 5 minutes. \n Affecte les fournaises et les armureries. \n \n Temps de recharge : 6 min \n Clic gauche sur l'icône puis clic gauche sur un bâtiment de production."
+"La production de ressources de la structure sélectionnée est portée à 200 %\n Affecte les fournaises et les armureries. \n \n Durée : 5 min \n Temps de recharge : 6 min \n Clic gauche sur l'icône puis clic gauche sur un bâtiment de production."
 End
 
 CONTROLBAR:ToolTipIndustry_WhiteHand
@@ -63132,7 +63661,7 @@ End
 CONTROLBAR:ToolTipMenLongShotAbility
 //"The rangers bombard anywhere on the map with a volley of arrows \n Left click icon then left click on target area\n Requires Level 2"
 //"Requires Level 2\nThe rangers bombard anywhere on the map with a volley of arrows \n Left click icon then left click on target area"
-"Requiert le niveau 3\nLes rangers bombardent n'importe où sur la carte avec une volée de flèches \n Cliquez sur l'icône puis cliquez sur la zone cible"
+"Requiert le niveau 3\nLes rôdeurs bombardent n'importe quel point dans un grand rayon avec une volée de flèches \n \n  Temps de recharge : 2 min \nClic gauche sur l'icône puis clic gauche sur la zone cible"
 End
 CONTROLBAR:ToolTipMirkwoodLongShotAbility
 "Requiert le niveau 5\nLes rangers bombardent n'importe où dans un grand rayon avec une volée de flèches \n Cliquez sur l'icône puis cliquez sur la zone cible"
@@ -63176,7 +63705,7 @@ END
 CONTROLBAR:ToolTipConstructMenFarmGranary
 //"Generates resources based on available terrain Increases command point limit by 50"
 //"Generates resources based on available terrain\n Reduces the cost of cavalry"
-"Fournit des réserves en fonction du terrain disponible\nRéduction du coût de la cavalerie\nAugmente la limite de points de commandement de 50"
+"Fournit des réserves en fonction du terrain disponible \nRéduction du coût de la cavalerie \n Augmente la limite de points de commandement de 50\n \n Temps de construction : 15 s"
 END
 
 CONTROLBAR:ToolTipDescriptionMenFarm
@@ -63186,7 +63715,7 @@ END
 
 CONTROLBAR:ToolTipConstructMenBarracks
 //"Trains Soldiers, Spearmen and Tower Guards"
-"Entraîne l'infanterie de mêlée de Gondor"
+"Entraîne l'infanterie de mêlée de Gondor \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ToolTipConstructMenBarracksWotRRealTime
@@ -63208,7 +63737,7 @@ CONTROLBAR:ToolTipBuildGondorBarracksLevel2Upgrade
 //"Allows training of Tower Guards \nLevel 2: +10% faster build speed"
 //"Allows training of Tower Guards and the purchase of Banner Carriers \nLevel 2: +10% faster build speed"
 //"Allows training of Tower Guards and the research of Banner Carriers \n+10% faster build speed"
-"Permet l'entraînement des soldats et des lanciers de Minas Tirith \n +10% de vitesse de construction supplémentaire"
+"Permet l'entraînement des soldats et des lanciers de Minas Tirith \n \n+10 % de vitesse de construction\n Temps de recherche : 40 s"
 END
 
 CONTROLBAR:ToolTipBuildGondorBarracksLevel2Upgrade_GC
@@ -63222,7 +63751,7 @@ END
 CONTROLBAR:ToolTipBuildGondorBarracksLevel3Upgrade
 //"Level 3: +25% faster build speed"
 //"+25% faster build speed"
-"+25% de vitesse de construction supplémentaire\nAjoute une tour de défense à flèches"
+"Ajoute une tour de défense à flèches\n \n +25 % de vitesse de construction\n Temps de recherche : 50 s"
 END
 
 CONTROLBAR:ToolTipBuildGondorBarracksLevel3Upgrade_GC
@@ -63231,11 +63760,11 @@ END
 
 CONTROLBAR:ToolTipBuildGondorArcheryRangeLevel2Upgrade
 //"Level 2: +10% faster build speed \n Allows training of Ithilien Rangers"
-"Permet l'entraînement des archers de Minas Tirith\n+10% de vitesse de construction supplémentaire"
+"Permet l'entraînement des archers de Minas Tirith \n \n+10 % de vitesse de construction\n Temps de recherche : 40 s"
 END
 CONTROLBAR:ToolTipBuildGondorArcheryRangeLevel3Upgrade
 //"Level 3: +25% faster build speed \n Allows purchase of the Fire Arrow Upgrade"
-"Permet l'entraînement des rôdeurs d'Ithilien\nPermet l'achat de l'amélioration des flèches enflammées\n+25% de vitesse de construction supplémentaire\nAjoute une tour de défense à flèches"
+"Permet l'entraînement des rôdeurs d'Ithilien\n Permet l'achat de l'amélioration des flèches enflammées\nAjoute une tour de défense à flèches \n \n +25 % de vitesse de construction\n Temps de recherche : 60 s"
 END
 
 CONTROLBAR:ToolTipBuildGondorArcheryRangeLevel2Upgrade_Osgiliath
@@ -63247,7 +63776,7 @@ END
 
 CONTROLBAR:ToolTipConstructMenStable
 //"Trains and upgrades Gondorian Cavalry"
-"Entraîne la cavalerie de Gondor"
+"Entraîne la cavalerie de Gondor \n \n Temps de construction : 30 s"
 END
 
 CONTROLBAR:ToolTipConstructMenStableWotRRealTime
@@ -63266,19 +63795,19 @@ END
 
 CONTROLBAR:ToolTipBuildGondorStableLevel2Upgrade
 //"Level 2: +10% faster build speed \n Allows training of Knights of Dol Amroth"
-"Permet l'entraînement des chevaliers de Minas Tirith\n+10% de vitesse de construction supplémentaire"
+"Permet l'entraînement des chevaliers de Minas Tirith \n \n+10 % de vitesse de construction\n Temps de recherche : 45 s"
 END
 CONTROLBAR:ToolTipBuildGondorStableLevel3Upgrade
 //"Level 3: +25% faster build speed \nAdds defensive arrow tower"
-"+25% de vitesse de construction\nAjoute une tour de défense à flèches"
+"Ajoute une tour de défense à flèches \n \n +25 % de vitesse de construction\n Temps de recherche : 50 s"
 END
 CONTROLBAR:ToolTipBuildGondorWorkshopLevel2Upgrade
 //"Level 2: +10% faster build speed \n Allows research of the Fire Stones upgrade"
-"Permet la recherche de l'amélioration des pierres de feu\nSoigne les machines de siège endommagées à proximité\n+10% de vitesse de construction"
+"Permet la recherche de l'amélioration des pierres de feu\nSoigne les machines de siège endommagées à proximité \n \n+10 % de vitesse de construction\n Temps de recherche : 30 s"
 END
 CONTROLBAR:ToolTipBuildGondorWorkshopLevel3Upgrade
 //"Level 3: +25% faster build speed"
-"+25% de vitesse de construction\nSoigne davantage les machines de siège endommagées à proximité\nAjoute une tour d'archers défensive"
+"Soigne davantage les machines de siège endommagées à proximité \n \n+25 % de vitesse de construction\n Temps de recherche : 50 s"
 END
 CONTROLBAR:ToolTipBuildRohanWorkshopLevel2Upgrade
 //"Level 2: +10% faster build speed \n Allows research of the Fire Stones upgrade"
@@ -63311,7 +63840,7 @@ CONTROLBAR:ToolTipPurchaseUpgradeMenFortressBanners
 //"Allies near the Fortress gain\n+33% damage, +33% armour,\nand earn experience twice as fast.\nReduces Hero cost by 10% \n Reduces Hero recruit time by 10% \n Reduces the cost of builders by 20%"
 //"Allies near the Fortress gain\n+33% damage, +33% armour,\nand earn experience twice as fast.\n\nReduces Hero cost by 10% \n Reduces Hero recruit time by 10% \n Reduces the cost of builders by 20%"
 //"Allies near the Fortress gain\n+33% damage, +33% armour,\nand earn experience 50% faster.\n\nReduces Hero cost by 10% \n Reduces Hero recruit time by 10% \n Reduces the cost of builders by 20%"
-"Type de modification : Leadership\nLes alliés près de la forteresse bénéficient de +33% de dégâts, +33% d'armure et gagnent de l'expérience 50% plus rapidement\n\nRéduit le coût des héros de 10%\nRéduit le temps de recrutement des héros de 10%\nRéduit le coût des bâtisseurs de 20%"
+"Type de modificateur : Leadership \n Les alliés proches de la forteresse bénéficient de +33 % de dégâts, +33 % d'armure et gagnent de l'expérience 50 % plus rapidement\n\nRéduit le coût des héros de 10 % \n Réduit le temps de recrutement des héros de 10 % \n Réduit le coût des bâtisseurs de 20 % \n \n Temps de recherche : 15 s"
 END
 
 // Men Heroes
@@ -63322,7 +63851,7 @@ OBJECT:HordeGondorKnightsofDol
 END
 CONTROLBAR:ToolTipBuildGondorKnightsofDolHorde
 //"Strong vs. All Normal Troops \n Requires Level 2 Stables."
-"Les grands Chevaliers au Cygne Argenté de Dol Amroth sont la noblesse du Belfalas et les plus fameux des guerriers du Gondor.\n Les compagnies de chevaliers montent de puissants chevaux de guerre caparaçonnés et portent des armures plus lourdes que les autres combattants du grand fief du sud. \n\n Forts contre l'infanterie et les archers.\n Limité à 3"
+"Fort contre les épéistes et les archers\nLimité à 2\n\n Temps de recrutement : 45 s \n Niveaux 2-4 : +5 % de santé, +5 % de dégâts \n Niveaux 5-9 : +4 % de santé, +4 % de dégâts \n Niveau 10 : +3 % de santé, +3 % de dégâts \n \n Les Chevaliers au Cygne Argenté de Dol Amroth étaient réputés comme l'un des plus grands régiments de cavalerie de la Terre du Milieu."
 END
 CONTROLBAR:ToolTipBuildGondorKnightsofDolHorde_WOTR
 //"Strong vs. All Normal Troops \n Requires Level 2 Stables."
@@ -63396,11 +63925,11 @@ CONTROLBAR:ToolTipFaramirLeadership
 END
 CONTROLBAR:ToolTipCaptainofGondor
 //"Requires Level 7 \n Give targeted units experience \n Left click icon then left click on target units"
-"Requiert : niveau 8\n Donne de l'expérience aux unités alliées ciblées.\n\nClic gauche sur l'icône puis clic gauche sur la cible"
+"Requiert : niveau 8 \n Donne de l'expérience aux unités alliées ciblées \n \n Temps de recharge : 2 min 30 s\n Clic gauche sur l'icône puis clic gauche sur les unités ciblées"
 END
 
 CONTROLBAR:ToolTipHornofGondor
-"Requiert le niveau 4 \n Étourdit les ennemis par la peur pendant 15 secondes \n Clic gauche pour activer"
+"Requiert le niveau 4 \n Étourdit les ennemis par la peur \n \n Durée : 15 s \n Temps de recharge : 1 min 45 s\n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipFellowshipHornofGondor
@@ -63423,7 +63952,7 @@ END
 
 CONTROLBAR:ToolTipCaptainofGondorBoromir
 //"Requires Level 7 \n Give targeted units experience\n Left click icon then left click on target units"
-"Requiert Niveau 7\nConfère une expérience supérieure aux unités ciblées\nCliquez gauche sur l'icône puis cliquez gauche sur les unités ciblées\n\nType de modification : Sort\nLorsque Boromir atteint 25% de sa santé,\nil bénéficie de +200% d'armure pendant 15 secondes\nNe peut pas être déclenché de nouveau pendant 60 secondes\nCapacité passive"
+"Requiert le niveau 7 \nConfère une expérience supérieure aux unités ciblées \n \n Temps de recharge : 2 min 30 s\n Clic gauche sur l'icône puis clic gauche sur les unités ciblées \n \n Type de modificateur : Sort \n Lorsque Boromir atteint 25 % de sa santé, il gagne +200 % d'armure pendant 15 secondes\nNe peut pas être déclenché de nouveau pendant 60 secondes\n Capacité passive"
 END
 
 CONTROLBAR:TooltipBladeMaster
@@ -63435,7 +63964,7 @@ END
 CONTROLBAR:TooltipElessarBladeMaster
 //"Requires Level 2 \n Aragorn temporarily gains +100% damage and +100% armour \n Left click to activate"
 //"Requires Level 3 \n Aragorn temporarily gains +100% damage and +100% armour \n Left click to activate"
-"Aragorn inflige des dégâts magiques et des dégâts de zone\nLorsqu'activée, confère +50% de dégâts supplémentaires de feu, ralentit les ennemis de 10% et réduit leur armure de 5% pendant 5 secondes\nLe désavantage ne s'accumule pas\nCliquez gauche pour activer"
+"Aragorn inflige des dégâts magiques et des dégâts de zone \n Lorsqu'elle est activée, cette capacité confère +50 % de dégâts de feu supplémentaires, ralentit les ennemis de 10 % et réduit leur armure de 5 % à chaque coup\nLe désavantage ne se cumule pas avec lui-même\n \n Durée : 30 s \n Durée du désavantage : 5 s \n Temps de recharge : 3 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipAragornLeadership
@@ -63652,7 +64181,7 @@ CONTROLBAR:TreebeardRoar
 END
 
 CONTROLBAR:ToolTipTreebeardRoar
-"Sylvebarbe pousse un puissant rugissement \n Sylvebarbe, les Ents et les Huorns à proximité deviennent enragés et gagnent +50% de vitesse et +33% d'armure contre les piquiers pendant 30 secondes \n\n Effet des Dons de Lorien : \n Fait fuir en terror les ennemis à proximité \n Clic gauche pour activer"
+"Sylvebarbe pousse un puissant rugissement \n Sylvebarbe, les Ents et les Huorns à proximité deviennent enragés et gagnent +50 % de vitesse et +33 % d'armure contre les piquiers pendant 30 secondes \n\n Effet des Dons de Lorien : \n Étourdit de peur les ennemis à proximité pendant 15 secondes \n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipPersonalFlood
@@ -64042,7 +64571,7 @@ CONTROLBAR:TooltipWargRiderHowl
 END
 
 CONTROLBAR:TooltipIsengardWargRiderHowl
-"Type de modificateur : Bonus. \n Les Ouargues gagnent +50 % de dégâts et +20 % de vitesse pendant 20 secondes (bonus cumulable). \n\n Temps de recharge : 3 min \n Clic gauche pour l'activer."
+"Type de modificateur : Buff \n Les Wargs gagnent +50 % de dégâts et +20 % de vitesse\n \n Durée : 20 s \n Temps de recharge : 3 min \n Clic gauche pour activer"
 END
 
 CONTROLBAR:TooltipWhiteWolvesHowl
@@ -64054,7 +64583,7 @@ END
 
 CONTROLBAR:ToolTipFurnace
 //"Generates resources based on available terrain Increases command point limit by 50"
-"Produit du métal travaillé comme ressource basée sur le terrain disponible. \n Réduit le coût de recrutement des Uruks. \n Augmente la limite de points de commandement de 50. \n Temps de construction : 15 s"
+"Produit du métal travaillé comme ressource basée sur le terrain disponible. \n Réduit le coût de recrutement des Uruks. \n Augmente la limite de points de commandement de 50. \n \n Temps de construction : 15 s"
 END
 OBJECT:FurnaceDescription
 //"Generates resources based on available terrain Increases command point limit by 50"
@@ -64084,16 +64613,16 @@ END
 
 CONTROLBAR:TooltipUpgradeIsengardTavernLevel3
 //"+25% faster build speed"
-"Ajoute une tour d'archers défensive. \n Temps de recherche : 60 s \n +1500 de santé \n Vitesse de construction +25 %."
+"Ajoute une tour d'archers défensive. \n \n +25 % de vitesse de construction \n Temps de recherche : 45 s"
 End
 
 CONTROLBAR:TooltipUpgradeIsengardSiegeWorksLevel2
 //"Allows the construction of Siege Ballistas \n +10% faster build speed"
-"Permet la construction des balistes de siège. \n Répare les machines de siège endommagées proches. \n Temps de recherche : 30 s \n +1500 de santé \n Vitesse de construction +10 %."
+"Permet la construction des balistes de siège.\n Répare les machines de siège endommagées proches. \n \n +10 % de vitesse de construction \n Temps de recherche : 40 s"
 End
 CONTROLBAR:TooltipUpgradeIsengardSiegeWorksLevel3
 //"Allows the construction of the Explosive Mine \n +25% faster build speed"
-"Permet la construction de Mines explosives. \n Réparation améliorée des machines de siège endommagées proches. \n Ajoute une tour d'archers défensive. \n Temps de recherche : 45 s \n +1500 de santé \n Vitesse de construction +25 %."
+"Permet la construction de Mines explosives\nRéparation améliorée des machines de siège endommagées proches \n Ajoute une tour d'archers défensive \n \n +25 % de vitesse de construction \n Temps de recherche : 45 s"
 End
 
 OBJECT:IsengardArmoryDescription
@@ -64110,7 +64639,7 @@ CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressExcavations
 //"Reduces the cost of Isengard structures and walls \n 1 Fortress with Excavations = 10% cheaper \n 2 Fortresses with Excavations = 20% cheaper \n 3 Fortresses with Excavations = 25% cheaper \n 4 Fortresses with Excavations = 30% cheaper \n 5 Fortresses with Excavations = 35% cheaper"
 //"Reduces the cost of Isengard structures and walls \n 1 Fortress with Excavations = 33% cheaper \n 2 Fortresses with Excavations = 41% cheaper \n 3 Fortresses with Excavations = 49% cheaper \n 4 Fortresses with Excavations = 58% cheaper \n 5 Fortresses with Excavations = 65% cheaper"
 //"Reduces cost of Isengard structures and walls \n 1 Fortress with Excavations = 17% cheaper \n 2 Fortresses with Excavations = 21% cheaper \n 3 Fortresses with Excavations = 25% cheaper \n 4 Fortresses with Excavations = 29% cheaper \n 5 Fortresses with Excavations = 33% cheaper"
-"Toutes les structures à proximité de la Forteresse gagnent +25 % d'armure. \n Temps de recherche : 15 s"
+"Toutes les structures à proximité de la Forteresse gagnent +25 % d'armure. \n \n Temps de recherche : 15 s"
 END
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressExcavations_WhiteHand
 "Les structures proches de la forteresse et des Tours de Surveillance invoquées gagnent +25% d'armure"
@@ -64126,7 +64655,7 @@ END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressBurningForges
 //"Reduces the cost of Isengard unit Upgrades \n 1 Fortress with Burning Forges = 10% cheaper \n 2 Fortresses with Burning Forges = 20% cheaper \n 3 Fortresses with Burning Forges = 25% cheaper \n 4 Fortresses with Burning Forges = 30% cheaper \n 5 Fortresses with Burning Forges = 35% cheaper"
-"Réduit le coût des améliorations des unités d'Isengard \n 1 Forteresse avec Forges brûlantes : -20 % \n 2 Forteresses avec Forges brûlantes : -35 % \n 3 Forteresses avec Forges brûlantes : -40 % \n 4 Forteresses avec Forges brûlantes : -45 % \n 5 Forteresses avec Forges brûlantes : -50 % \n Temps de recherche : 30 s"
+"Réduit le coût des améliorations des unités d'Isengard \n 1 Forteresse avec Forges brûlantes : -20 % \n 2 Forteresses avec Forges brûlantes : -35 % \n 3 Forteresses avec Forges brûlantes : -40 % \n 4 Forteresses avec Forges brûlantes : -45 % \n 5 Forteresses avec Forges brûlantes : -50 % \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressBurningForgesWhiteHand
@@ -64137,7 +64666,7 @@ CONTROLBAR:ToolTipPurchaseUpgradeIsengardFortressWizardsTower
 //"The Wizard's Tower can shoot several bolts of lightning at an area surrounding the Fortress"
 //"Shoots several bolts of lightning that hit near the Fortress"
 //"Cast down several bolts of lightning onto an area near the Fortress"
-"Requiert l'amélioration du blindage en fer \n Donne accès à la Ruse de Curunír \n Temps de recherche : 45 s"
+"Requiert l'amélioration du blindage en fer \n Donne accès à la Ruse de Curunír \n \n Temps de recherche : 45 s"
 END
 ToolTip:LackIronPlating
 //"Requires the Iron Plating upgrade \n The Wizard's Tower can shoot several lightning bolts at an area surrounding the Fortress"
@@ -64157,24 +64686,24 @@ End
 CONTROLBAR:ToolTipVenomousWords
 //"Requires Level 3 \n Significantly reduces enemy armour and damage \n Left click icon then left click on target units"
 //"Requires Level 3 \n Reduces enemy armour and damage\nNullifies enemy leadership\n Left click icon then left click on target units"
-"Requiert Niveau 3 \n Type de modificateur : Affaiblissement actif \nLes unités ennemies ciblées subissent -25 % de dégâts et -20 % d'armure pendant 30 secondes\nAnnule le leadership ennemi\n \n Temps de recharge : 60 s \nClic gauche sur l'icône puis clic gauche sur les unités ciblées"
+"Requiert Niveau 3 \n Type de modificateur : Affaiblissement actif \nLes unités ennemies ciblées subissent -25 % de dégâts et -20 % d'armure, et leur leadership est annulé \n\n Durée : 30 s \n Temps de recharge : 60 s \nClic gauche sur l'icône puis clic gauche sur les unités ciblées"
 END
 CONTROLBAR:ToolTipBackstab
 //"Requires Level 6 \n High damage melee attack that also poisons targeted enemy \n Left click icon then left click on target"
 //"Requires Level 4 \n High damage melee attack that also poisons targeted enemy \n At rank 10, targeted enemy hero cannot gain experience,\n has its damage output reduced by 50%, and loses 25% movement speed for 30 seconds \n Left click icon then left click on target"
-"Requiert : Niveau 4 \n Inflige 500 dégâts instantanés et 800 dégâts de poison sur 10 secondes à l'ennemi ciblé. \n \nAu niveau 10, le héros ennemi ciblé ne peut pas acquérir d'expérience,\n voit ses dégâts infligés réduits de 50 % et perd 25 % de sa vitesse de déplacement pendant 30 secondes \n \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône puis clic gauche sur la cible"
+"Requiert : Niveau 4 \n Inflige de lourds dégâts et empoisonne la cible. \n \nAu niveau 10, le héros ennemi ciblé ne peut pas acquérir d'expérience,\n voit ses dégâts infligés réduits de 50 % et perd 25 % de sa vitesse de déplacement pendant 30 secondes \n \n Dégâts de base : 500 (héros) \n Dégâts de poison : 80 par seconde (poison) \n Durée : 10 s \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône puis clic gauche sur la cible"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityLurtzCarnage
 //"Requires Level 3 \n Lurtz gains +100% damage and +50% armour \n Can only use with sword equipped \n Left click to activate"
 //"Requires Level 3 \n Lurtz gains +300% damage and +25% armour\nCan only use with sword equipped \n Left click to activate"
 //"Requires Level 2 \n Lurtz gains +300% damage and +25% armour\nCan only use with sword equipped \n Left click to activate"
-"Requiert le niveau 3 \n Lurtz gagne +50 % de dégâts, +25 % d'armure et inflige des dégâts de zone dans un rayon de 10 pendant 20 secondes\n \nÀ chaque niveau gagné, les dégâts augmentent de 25 %, jusqu'à un maximum de +150 % au niveau 7 \n Utilisable uniquement avec une épée équipée \n \n Temps de recharge : 2 min \n Clic gauche pour activer"
+"Requiert le niveau 3 \n Lurtz gagne +50 % de dégâts, +25 % d'armure et inflige des dégâts de zone dans un rayon de 10\n \nÀ chaque niveau gagné, les dégâts augmentent de 25 %, jusqu'à un maximum de +150 % au niveau 7 \n Utilisable uniquement avec une épée équipée \n \n Durée : 20 s \n Temps de recharge : 2 min \n Clic gauche pour activer"
 END
 CONTROLBAR:ToolTipSpecialAbilityLurtzCripple
 //"Pins enemy Hero in place \n Can only use with bow equipped \n Left click icon then left click on target"
 //"Requires Level 2 \n Pins enemy Hero in place \n Can only use with bow equipped \n Left click icon then left click on target"
-"Requiert : Niveau 5 \n Lurtz décoche une flèche puissante sur un héros ennemi et l'immobilise pendant 15 secondes. \n \n Au niveau 8, instaure la peur chez les ennemis proches. \n Utilisable seulement avec l'arc. \n \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône puis clic gauche sur la cible."
+"Requiert : Niveau 5 \n Immobilise le héros ennemi sur place\n \n Au niveau 8, instaure la peur chez les ennemis proches \n Utilisable uniquement avec un arc équipé \n \n Durée : 15 s \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône puis clic gauche sur la cible"
 END
 CONTROLBAR:LurtzLeadership
 "Leader de la chasse"
@@ -64207,7 +64736,7 @@ END
 CONTROLBAR:ToolTipSharkuManEater
 //"Requires Level 10 \n Kill target enemy which restores Sharku's health and temporarily grants +50% damage and +50% armour \n Left click icon then left click on target enemy \n Does not stack"
 //"Requires Level 5 \n Kill target enemy infantry unit to restore 50% of Sharku's health and grant\n+25% damage and armour for 20 seconds\n Left click icon then left click on target enemy infantry unit" 
-"Requiert le niveau 5 \n Tuez une unité d'infanterie ennemie ciblée pour restaurer 30 % de la santé de Sharku et lui accorder +25 % de dégâts et d'armure pendant 20 secondes\n \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône puis clic gauche sur l'unité d'infanterie ennemie ciblée"
+"Requiert le niveau 5 \n Tuez une unité d'infanterie ennemie ciblée pour restaurer 30 % de la santé de Sharku et lui accorder +25 % de dégâts et d'armure\n \n Durée : 20 s \n Temps de recharge : 1 min 30 s \n Clic gauche sur l'icône puis clic gauche sur l'unité d'infanterie ennemie ciblée"
 END
 
 CONTROLBAR:ToolTipSharkuManEaterWH
@@ -64246,7 +64775,7 @@ CONTROLBAR:ToolTipDominate
 //"Requires Level 4 \n Temporarily gain control of targeted enemies \n Left click icon then left click on target enemies"
 //"Requires Level 10 \n Temporarily gain control of targeted enemies \n Left click icon then left click on target enemies"
 //"Requires Level 5 \n Temporarily gain control of targeted enemies \n Left click icon then left click on target enemies"
-"Requiert : Niveau 10 \n La voix de Saroumane est une arme redoutable : il prend le contrôle des ennemis ciblés pendant 30 secondes. \n \n Temps de recharge : 6 min \n Clic gauche sur l'icône puis clic gauche sur les unités ennemies ciblées."
+"Requiert : Niveau 10 \n Prend le contrôle des ennemis ciblés \n \n Durée : 30 s \n Temps de recharge : 6 min \n Clic gauche sur l'icône puis clic gauche sur les unités ennemies ciblées"
 END
 
 CONTROLBAR:ToolTipDominateRing
@@ -64258,12 +64787,12 @@ END
 CONTROLBAR:TooltipCrebain
 //"Reveals the shroud and detects stealthed units \n Significantly reduces enemy armour and damage \n Left click icon then left click on target area"
 //"Reveals the shroud and detects stealthed units\nReduces enemy armour and damage\nNullifies enemy leadership\nLeft click icon then left click on target area"
-"Invoque les corbeaux noirs de Saroumane qui révèlent le brouillard et détectent les unités furtives. \n Type de modificateur : Affaiblissement actif. \n Les ennemis proches perdent tout bonus de leadership et subissent -15 % de dégâts et -15 % d'armure (pénalité non cumulable). \n\n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur la zone cible."
+"Révèle le brouillard et détecte les unités furtives \n Type de modificateur : Affaiblissement actif \n Les unités ennemies proches subissent -15 % de dégâts et -15 % d'armure\n \n Durée : 60 s \n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur la zone cible."
 END
 
 CONTROLBAR:ToolTipTaintIsengard
 //"Taints an area of terrain \n All ally units gain\n+50% damage, +50% armour\nand earn resources for kills \n Left click icon then left click on target area"
-"Souille une zone du terrain pendant 5 minutes en le recouvrant de terres stériles, de fragments osseux et de miasmes méphitiques \n Type de modificateur : Bonus \n Tous les alliés gagnent +50 % de dégâts, +50 % d'armure et gagnent des ressources pour chaque ennemi tué (bonus cumulable). \n \n Temps de recharge : 6 min \n Clic gauche sur l'icône puis clic gauche sur la zone cible."
+"Souille une zone du terrain\n Type de modificateur : Buff \n Tous les alliés gagnent +50 % de dégâts, +50 % d'armure et des ressources pour chaque ennemi tué \n \n Pillage : 30 % \n Durée : 5 min \n Temps de recharge : 6 min \nClic gauche sur l'icône puis clic gauche sur la zone cible."
 END
 
 
@@ -64895,7 +65424,7 @@ End
 
 CONTROLBAR:ToolTipBuildWildSnowTrollHorde
 //"Requires Level 2 Troll and Wolf Den \nStrong vs. Swordsmen and Archers\n"
-"Requiert un Repaire de Trolls de Niveau 2\n\nFort contre l'infanterie d'élite et les monstres\n\nLes Trolls des Neiges sont souvent considérés comme des créatures de contes de fées dans les régions plus civilisées de la Terre du Milieu, mais ceux qui vivent dans le climat rude des Montagnes Brumeuses du nord et au-delà en savent plus. Ces trolls maléfiques sont agiles, déceptivement puissants et possèdent un grand talent pour la cruauté."
+"Requiert un Repaire de Trolls de Niveau 2 \n \nUnité spécialisée : fort contre les archers, les unités en fuite et les héros\n\n Les Trolls des Neiges sont souvent considérés comme des créatures de contes de fées dans les régions plus civilisées de la Terre du Milieu, mais ceux qui vivent dans le climat rude des Montagnes Brumeuses du nord et au-delà en savent plus. Ces trolls maléfiques sont agiles, étonnamment puissants et possèdent un grand talent pour la cruauté. \n\n Limité à 5"
 End
 
 CONTROLBAR:ToolTipBuildAngmarSnowTrollHorde
@@ -66382,7 +66911,7 @@ CONTROLBAR:ToolTipWoundingArrow
 //"Requires Level 2 \n Single ranged attack that causes target to flee \n Left click icon then left click on target"
 //"Requires Level 2 \n Single ranged attack that causes enemies to flee\nLeft click icon then left click on target"
 //"Requires Level 2 \n Single ranged attack that causes enemies to flee\nCan only use with bow equipped\nLeft click icon then left click on target"
-"Niveau 6 requis \n Attaque à distance unique\nFait fuir le monstre ciblé\nNe peut être utilisé qu'avec un arc équipé\nClic gauche sur l'icône puis clic gauche sur la cible"
+"Requiert : niveau 6 \n Attaque à distance unique\nFait fuir le monstre ciblé\nUtilisable seulement avec l'arc \n \n Temps de recharge : 1 min 20 s\n Clic gauche sur l'icône puis clic gauche sur la cible"
 END
 CONTROLBAR:TooltipNecroFellStrength
 //"Drains Enemy units of Strength \n +25% damage, +25% attack speed bonus to friendly non-siege units \n Left click icon then left click on target area"
@@ -66506,7 +67035,7 @@ CONTROLBAR:ToolTipCampaignSlayer
 END
 
 CONTROLBAR:ToolTipEreborSlayer
-"Niveau 6 requis \n Gimli gagne +50 % de dégâts et +33 % de vitesse pendant 30 secondes\n Clic gauche pour l'activer"
+"Niveau 6 requis \n Gimli inflige le double de dégâts à sa cible principale, gagne +25 % de vitesse et inflige des dégâts de zone et de repoussement dans un rayon plus large.\n Clic gauche pour l'activer"
 END
 
 CONTROLBAR:FellowshipLegolasSlayer
@@ -66535,7 +67064,7 @@ CONTROLBAR:ToolTipMightyRage
 END
 
 CONTROLBAR:ToolTipDainOldRedAxe
-"Niveau 3 requis \n Type de modificateur : Sort et affaiblissement actif \n Les unités amies ciblées gagnent +33 % de dégâts et d'armure pendant 30 secondes\n Les unités ennemies ciblées subissent -25 % de dégâts et -20 % d'armure pendant 30 secondes\n\nAt Niveau 6, les unités amies ciblées gagnent +50 % de dégâts et d'armure pendant 30 secondes\nClic gauche sur l'icône puis clic gauche sur les unités ciblées"
+"Niveau 3 requis \n Type de modificateur : Sort et affaiblissement actif \n Les unités amies ciblées gagnent +33 % de dégâts et d'armure pendant 30 secondes\n Les unités ennemies ciblées subissent -25 % de dégâts et -20 % d'armure pendant 30 secondes\n\nAu niveau 6, les unités amies ciblées gagnent +40 % de dégâts et d'armure pendant 30 secondes\nClic gauche sur l'icône puis clic gauche sur les unités ciblées"
 END
 
 CONTROLBAR:ToolTipDainOldRedAxeBODE
@@ -66671,7 +67200,7 @@ END
 
 CONTROLBAR:ToolTipBuildIsengardWildmanHorde
 //"Strong vs. Pikemen and Structures"
-"Fort contre les Piquiers et les Structures\nPeuvent se camoufler près des arbres \n \n Temps de recrutement : 20 s\n Niveau 2 : +10 % de santé, +10 % de dégâts \n Niveau 3-4 : +9 % de santé, +9 % de dégâts \n Niveau 5 : +8 % de santé, +8 % de dégâts \n \n Chassés de leurs terres ancestrales par les Rohirrim, les Hommes sauvages du Pays de Dun croient maintenant qu'ils peuvent se venger grâce au soutien de Saroumane."
+"Fort contre les Piquiers et les Structures\nPeuvent se camoufler près des arbres \n \n Temps de recrutement : 22 s\n Niveau 2 : +10 % de santé, +10 % de dégâts \n Niveaux 3-4 : +9 % de santé, +9 % de dégâts \n Niveau 5 : +8 % de santé, +8 % de dégâts \n \n Chassés de leurs terres ancestrales par les Rohirrim, les Hommes sauvages du Pays de Dun croient maintenant qu'ils peuvent se venger grâce au soutien de Saroumane."
 END
 
 TOOLTIP:IsengardWildman
@@ -66764,7 +67293,7 @@ END
 CONTROLBAR:TooltipUpgradeIsengardUrukPitLevel3
 //"Allows training of Uruk Deathbringer Hordes \n +25% faster build speed"
 //"Allows training of Uruk Deathbringers \n Adds defensive arrow tower \n +25% faster build speed"
-"Permet l'entraînement des Tueurs d'hommes Uruk-hai \n Temps de recherche : 45 s \n +1500 de santé \n +25 % de vitesse de construction"
+"Permet l'entraînement des Tueurs d'hommes Uruk-hai \n \n +25 % de vitesse de construction \n Temps de recherche : 45 s"
 End
 
 CONTROLBAR:TooltipUpgradeIsengardUrukPitLevel3_WOTR
@@ -66869,7 +67398,7 @@ End
 CONTROLBAR:TooltipKnightsofDolChargeofGlory
 //"Requires Level 7 \n Knights of Dol Amroth gain +50% damage and +50% armour\n Click to Activate"
 //"Requires Level 7 \n Knights of Dol Amroth gain\n+50% damage, +100% armour \n No force can slow this charge \n Left click to Activate"
-"Niveau 5 requis \n Les chevaliers du cygne gagnent +33 % de dégâts, +33 % d'armure et -50 % de décélération d'écrasement pendant 20 secondes \n Aucune force ne peut ralentir cette charge \n Cliquez avec le bouton gauche pour l'activer"
+"Niveau 5 requis \n Les chevaliers du cygne gagnent +33 % de dégâts, +33 % d'armure et -50 % de décélération d'écrasement \n Aucune force ne peut ralentir cette charge \n\n Durée : 20 s \n Temps de recharge : 6 min \n Cliquez avec le bouton gauche pour l'activer"
 END
 
 CONTROLBAR:ToolTipNoldorWeaponSong
@@ -66926,7 +67455,7 @@ End
 
 CONTROLBAR:ToolTipBuildGrandHarvestUpgrade
 //"+10% resources from farms \n Player must maintain a Marketplace to benefit from this upgrade"
-"+12 % de ressources provenant des fermes \n Le joueur doit maintenir un marché pour bénéficier de cette mise à niveau"
+"+12 % de ressources provenant des fermes \n Le joueur doit maintenir un marché pour bénéficier de cette mise à niveau \n \n Temps de recherche : 60 s"
 END
 
 OBJECT:GondorMarketPlaceDescription
@@ -66942,7 +67471,7 @@ CONTROLBAR:ToolTipConstructMenMarketPlace
 //"Increases resources from Farms by 15%"
 //"Increases resources from Farms by 12%"
 //"Increases resources from Farms by 15%"
-"Le marché crée des améliorations économiques\n Limité à 1"
+"Le marché crée des améliorations économiques\n Limité à 1 \n \n Temps de construction : 45 s"
 END
 
 CONTROLBAR:ToolTipConstructMenMarketPlace_Disabled
@@ -67036,7 +67565,7 @@ END
 
 CONTROLBAR:TooltipLoneTowerGondor
 //"Summons a defensive tower \n Left click icon then left click on pathable location"
-"Invoque une tour défensive garnie d'archers \n Les archers reçoivent des flèches de feu une fois l'amélioration achetée au stand de tir à l'arc \n \n Toutes les unités alliées à proximité gagnent + 25 % d'armure \n Cliquez sur l'icône puis cliquez sur l'emplacement pathable"
+"Invoque une tour défensive garnie d'archers \n Les archers reçoivent des flèches de feu une fois l'amélioration achetée au stand de tir à l'arc \n \n Type de modificateur : Leadership \n Toutes les unités alliées à proximité gagnent +25 % d'armure \n Temps de recharge : 6 min \n Cliquez sur l'icône puis cliquez sur un emplacement accessible"
 END
 
 CONTROLBAR:TooltipLoneTowerGondorGC
@@ -67123,7 +67652,7 @@ END
 CONTROLBAR:ToolTipCloudBreakGondor
 //"Cancels Freezing Rain or Darkness \n Stuns enemy units \n Left click to activate"
 //"Cancels Freezing Rain or Darkness\nStuns enemy units\n Left click to activate"
-"Annule la pluie glaciale, la bénédiction d'Ulmo, les lumières s'éteignent, l'hiver blanc et les ténèbres\nétourdit les unités ennemies pendant 15 secondes\n accorde +33 % de bonus de vitesse aux unités alliées sur la carte pendant 15 secondes\n clic gauche pour activer"
+"Annule la pluie glaciale, la bénédiction d'Ulmo, les lumières s'éteignent, l'hiver blanc et les ténèbres\n Étourdit les unités ennemies \n Type de modificateur : Buff (vitesse alliée) \n Accorde +33 % de bonus de vitesse aux unités alliées sur la carte \n \n Durée : 15 secondes \n Temps de recharge : 9 min \n Clic gauche pour activer"
 END
 
 CONTROLBAR:SpecialAbilityHumanHeads
@@ -67152,7 +67681,7 @@ CONTROLBAR:TooltipSpecialAbilityDwarvenVigilance
 END
 
 CONTROLBAR:ToolTipSpecialAbilityWingBlastGwaihir
-"Requiert : Niveau 5 \n Envoie une onde de choc sous Gwaihir qui blesse les ennemis proches. \n\n Clic gauche sur l'icône puis clic gauche sur la zone cible."
+"Envoie une onde de choc sous Gwaihir qui blesse les ennemis proches. \n Clic gauche sur l'icône puis clic gauche sur la zone cible. \n \n Durée : 20 s\n Temps de recharge : 1 min 30 s"
 END
 
 CONTROLBAR:TooltipUndermine
@@ -67325,6 +67854,10 @@ OBJECT:DwarvenCaptainofDaleOld
 "Roi Brand"
 END
 
+OBJECT:DwarvenGirion
+"Girion, Seigneur de Dale"
+END
+
 CONTROLBAR:ToolTipGoblinKingMount
 "Niveau 3 requis \n Clic gauche pour basculer entre \n monté et à pied"
 End
@@ -67381,7 +67914,7 @@ Version:Format2
 //"Age of the Ring Version 6.1"
 //"Age of the Ring Version 7.0"
 //"Age of the Ring Version 7.1"
-"Age of the Ring Version 10.0.2"
+"Age of the Ring Version 10.1.0"
 END
 
 Version:Format3
@@ -67409,7 +67942,7 @@ CONTROLBAR:ToolTipWarCry
 END
 
 CONTROLBAR:ToolTipWarCryBoromir
-"Requiert niveau 5\n Type de modificateur : Sort \n Les unités alliées à proximité gagnent +33 % de dégâts, +20 % de vitesse, et une résistance à la peur et à la terreur pendant 30 secondes\nClique gauche pour activer"
+"Requiert niveau 5\n Type de modificateur : Sort \n Les unités alliées à proximité gagnent +33 % de dégâts, +20 % de vitesse, et une résistance à la peur et à la terreur \n \n Durée : 30 s \n Temps de recharge : 3 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:AnarionForGondor_LAS
@@ -67457,7 +67990,7 @@ CONTROLBAR:ShatteringStrike
 END
 
 CONTROLBAR:ToolTipShatteringStrike
-"Berethor effectue une frappe puissante qui inflige de lourds dégâts dans un large rayon\n Cliquez sur l'icône puis cliquez sur la cible"
+"Berethor effectue une frappe puissante qui inflige de lourds dégâts dans un large rayon \n \n Temps de recharge : 60 s \n \n Cliquez sur l'icône puis cliquez sur la cible"
 END
 
 CONTROLBAR:StandFast
@@ -67489,7 +68022,7 @@ CONTROLBAR:ChallengeofGondor
 END
 
 CONTROLBAR:ToolTipChallengeofGondor
-"Type d'Action : Pénalité active\n Les ennemis ciblés perdent leur bonus de Charisme et subissent -25% dégâts et -25% armure (Pénalité non cumulable).\n\nClic gauche sur l'icône puis clic gauche sur les unités ciblées"
+"Type de modificateur : Affaiblissement actif \n Les unités ennemies ciblées subissent -25 % de dégâts et -25 % d'armure \n \n Durée : 30 s\n Temps de recharge : 60 s \n\n Clic gauche sur l'icône puis clic gauche sur les unités ciblées"
 END
 
 OBJECT:DwarvenThror
@@ -67670,7 +68203,7 @@ END
 CONTROLBAR:TooltipRallyingCallGondor
 //"Targeted allies gain +50% damage and +50% armour \n Left click icon then left click on target units \n Does not stack"
 //"Targeted allies gain\n+50% damage, +50% armour \n Left click icon then left click on target units"
-"Type de modificateur : Buff \n Les alliés ciblés gagnent +25 % de dégâts et +25 % d'armure pendant 60 secondes \n Icône de clic gauche puis clic gauche sur les unités ciblées"
+"Type de modificateur : Buff \n Les alliés ciblés gagnent +25 % de dégâts et +25 % d'armure \n \n Durée : 60 secondes \n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur les unités ciblées"
 END
 
 CONTROLBAR:ToolTipArmorofOld
@@ -68587,7 +69120,7 @@ CONTROLBAR:LW_ToolTip_GondorLinhirPikeHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorLinhirPikeHorde
-"Fort contre la Cavalerie et les Héros. \n Capable de changer de formation pour de meilleures capacités défensives. \n Ils se sont équipés des armements de la Cité Blanche. \n\n Pendant les derniers jours de la Guerre de l'Anneau, les Hommes de Linhir ont vaillamment résisté à l'assaut combiné des Corsaires et du Haradrim."
+"Fort contre la cavalerie et les héros \n Capable de changer de formation pour de meilleures capacités défensives \n \n Temps de recrutement : 20 s \n Niveau 2 : +10 % de santé, +10 % de dégâts \n Niveaux 3-4 : +9 % de santé, +9 % de dégâts \n Niveau 5 : +8 % de santé, +8 % de dégâts \n \n Pendant les derniers jours de la Guerre de l'Anneau, les Hommes de Linhir ont vaillamment résisté à l'assaut combiné des Corsaires et des Haradrim."
 END
 
 CONTROLBAR:ToolTipBuildGondorLinhirPikeHorde_SwornAllegiance
@@ -68645,7 +69178,7 @@ CONTROLBAR:LW_ToolTip_GondorLamedonFighterHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorLamedonFighterHorde
-"Les gens des clans de Lamedon habitent les pentes sauvages des Montagnes Blanches. Indisciplinée et barbare, leur manière de combattre est peu adaptée aux lignes ordonnées des armées du Gondor, mais ils font d'excellents tirailleurs. \n\n Forts contre les piquiers."
+"Fort contre les piquiers \n \n Temps de recrutement : 25 s \n Niveau 2 : +10 % de santé, +10 % de dégâts \n Niveaux 3-4 : +9 % de santé, +9 % de dégâts \n Niveau 5 : +8 % de santé, +8 % de dégâts \n \n Originaires des hautes terres boisées de Lamedon, ces hommes ont longtemps défendu leurs terres contre les incursions suderonnes."
 END
 
 CONTROLBAR:ToolTipBuildGondorLamedonFighterHorde_SwornAllegiance
@@ -68659,7 +69192,7 @@ END
 
 // ------------- Loss additions ----------
 CONTROLBAR:ToolTipBuildLossarnachAxeMenHorde
-"Requiert : Forlong. \n Fort contre les piquiers et les bâtiments. \n\n Les terres de Lossarnach étaient réputées pour leur beauté naturelle, et ses soldats pour leur férocité et leur loyauté envers leur intendant."
+"Requiert : Forlong. \n Fort contre les piquiers et les structures. \n\n Temps de recrutement : 25 s \n Niveau 2 : +10 % de santé, +10 % de dégâts \n Niveaux 3-4 : +9 % de santé, +9 % de dégâts \n Niveau 5 : +8 % de santé, +8 % de dégâts \n \n Les terres de Lossarnach étaient réputées pour leur beauté naturelle, et ses soldats pour leur férocité et leur loyauté envers leur intendant."
 END
 
 CONTROLBAR:ToolTipBuildLossarnachAxeMenHorde_SwornAllegiance
@@ -68708,7 +69241,7 @@ CONTROLBAR:LW_ToolTip_GondorBlackrootArcherHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorBlackrootArcherHorde
-"Type d'unité : Archer standard. \n Forts contre l'infanterie et les monstres."
+"Fort contre l'infanterie et les monstres \n \n Temps de recrutement : 25 s \n Niveau 2 : +10 % de santé, +10 % de dégâts \n Niveaux 3-4 : +9 % de santé, +9 % de dégâts \n Niveau 5 : +8 % de santé, +8 % de dégâts \n \n Les habitants du Val de la Racine Noire étaient connus au Gondor pour leur adresse à l'arc, et leur seigneur Duinhir mena cinq cents archers à la bataille des champs du Pelennor."
 END
 
 CONTROLBAR:ToolTipBuildGondorBlackrootArcherHorde_SwornAllegiance
@@ -68766,7 +69299,7 @@ CONTROLBAR:LW_Unit_GondorDolMAArmsHorde
 END
 
 CONTROLBAR:ToolTipConstructGondorDolMAArmsHorde
-"La défense de Dol Amroth repose également sur ses hommes d'armes, une force armée d'élite permanente au service du prince. \n Leurs compagnies sont souvent formées d'hommes moins riches que les Chevaliers, mais ils sont assez fortunés toutefois pour se procurer une armure telles qu'en portent leurs compagnons montés. \n\n Forts contre les piquiers."
+"Fort contre les piquiers \n \n Temps de recrutement : 30 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts\n Niveaux 4-5 : +6 % de santé, +6 % de dégâts\n \n Ayant choisi de combattre à pied plutôt qu'à cheval, ces soldats lourdement armurés n'en sont pas moins d'élite que leurs homologues cavaliers."
 END
 
 CONTROLBAR:ToolTipConstructGondorDolMAArmsHorde_WOTR
@@ -68803,7 +69336,7 @@ CONTROLBAR:LW_ToolTip_GondorPinnathGelinHorde
 END
 
 CONTROLBAR:ToolTipBuildGondorPinnathGelinHorde
-"Fort contre les épéistes et les archers \n \n Comme Pinnath Gelin était une province loyale du Gondor, Hirluin a fait marcher quelque trois cents soldats bien armés à l'aide de Minas Tirith pendant la bataille des champs du Pelennor."
+"Fort contre les épéistes et les archers \n \n Temps de recrutement : 30 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Comme Pinnath Gelin était une province loyale du Gondor, Hirluin a fait marcher quelque trois cents soldats bien armés à l'aide de Minas Tirith pendant la bataille des champs du Pelennor."
 END
 
 CONTROLBAR:ToolTipBuildGondorPinnathGelinHorde_SwornAllegiance
@@ -68865,7 +69398,7 @@ CONTROLBAR:LW_ToolTip_GondorFountainGuardHorde_WOTR
 END
 
 CONTROLBAR:ToolTipBuildGondorFountainGuardHorde
-"Requiert l'amélioration Tour d'Ecthelion. \n\n Lanciers d'élite. Limités à 2 bataillons seulement. \n Forts contre la cavalerie. \n\n Capable de changer de formation pour améliorer leurs capacités défensives. \n\n Ces hommes sont les gardes silencieux de l'arbre blanc et sont recrutés parmi les vétérans les plus disciplinés de tout le Gondor. Leurs armes et armures, incrustées de mithril, invoquent le souvenir perdu du Númenor."
+"Requiert l'amélioration Tour d'Ecthelion\n Unité héroïque. Limité à 2. \nFort contre la cavalerie \n Capable de changer de formation pour de meilleures capacités défensives \n \n Temps de recrutement : 60 s \n Niveaux 2-4 : +5 % de santé, +5 % de dégâts \n Niveaux 5-9 : +4 % de santé, +4 % de dégâts \n Niveau 10 : +3 % de santé, +3 % de dégâts \n \n Ces hommes sont les gardes silencieux de l'Arbre Blanc. Leurs armes et armures, incrustées de mithril, invoquent le souvenir perdu du Númenor."
 END
 
 CONTROLBAR:ToolTipBuildGondorFountainGuardHorde_WOTR
@@ -68914,7 +69447,7 @@ CONTROLBAR:SpecialPowerImrahilUnscathed
 END
 
 CONTROLBAR:ToolTipSpecialPowerImrahilUnscathed
-"Requiert : Niveau 3 \n Imrahil devient immunisé à tous les dégâts et résiste au renversement pendant 20 secondes. \n\n Clic gauche pour l'activer."
+"Requiert : Niveau 3\n Imrahil devient immunisé aux dégâts à distance, gagne +100 % de dégâts et +10 % de vitesse, et résiste au repoussement \n \n Durée : 20 s \n Temps de recharge : 3 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:ImrahilCounsel
@@ -68924,7 +69457,7 @@ END
 
 CONTROLBAR:ToolTipImrahilCounsel
 //"Required: Rank 7 \n Units gain experience \n left click then right click on target"
-"Requis : Rang 5 \n Toutes les troupes alliées près d'Imrahil gagnent le double d'expérience pendant 60 secondes \n Clic gauche pour activer"
+"Requiert : Niveau 5 \n Toutes les troupes alliées près d'Imrahil gagnent le double d'expérience\n \n Durée : 60 s \n Temps de recharge : 4 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:ImrahilAmroth
@@ -68932,7 +69465,7 @@ CONTROLBAR:ImrahilAmroth
 END
 
 CONTROLBAR:ToolTipImrahilAmroth
-"Requiert : Niveau 7 \n Type d'Action : Sort. \n Imrahil et les cavaliers proches gagnent +50% d'armure et -50% de décélération au piétinement pendant 20 secondes (bonus cumulable). \n Imrahil doit être à cheval pour utiliser cette compétence. \n\n Clic gauche pour l'activer."
+"Requiert : Niveau 7 \n Type de modificateur : Sort \n Imrahil et la cavalerie proche, dont les Chevaliers du Cygne, gagnent +50 % d'armure et -50 % de décélération d'écrasement\n Imrahil doit être à cheval pour utiliser cette capacité \n \n Durée : 20 s \n Temps de recharge : 4 min\n Clic gauche pour activer"
 END
 
 CONTROLBAR:PrincelyStrike
@@ -69145,7 +69678,7 @@ END
 
 CONTROLBAR:ToolTipSpecialAbilityGondorChargeAttack
 //"Requires Level 2 \n Order Gondorians to charge the enemy \n Gondorians gain \n+50% damage, +50% armour and cause meta impact \n Cannot use in shield wall \n Left click icon then left click on target"
-"Requiert : Niveau 2 \n Type d'Action : Bonus. \n\n Donne l'ordre aux soldats de charger l'ennemi : ils gagnent +50% dégâts et +50% armure, et causent un meta impact pendant 20 secondes (bonus cumulable). \n\n Clic gauche sur l'icône puis clic gauche sur la cible."
+"Requiert : Niveau 2 \n Donne l'ordre aux soldats de charger l'ennemi \n Type de modificateur : Buff \n Les soldats gagnent +50 % de dégâts et +50 % d'armure \n \n Projette les ennemis percutés \n \n Durée : 20 s \n Temps de recharge : 2 min\n Clic gauche sur l'icône puis clic gauche sur la cible"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityLADunedainChargeAttack
@@ -69162,11 +69695,11 @@ CONTROLBAR:ToolTipGondorArmaments
 END
 
 CONTROLBAR:ToolTipGondorArmamentsNew
-"Requiert : Niveau 4 \n Type d'Action : Niveau. \n Bien organisés et équipés, menés par les vétérans de guerre contre le Harad et le Mordor, les unités gagnent de façon permanente +20% armure (bonus cumulable)."
+"Requiert : Niveau 4\n Type de modificateur : Niveau\n Les unités gagnent 33 % d'armure de façon permanente"
 END
 
 CONTROLBAR:ToolTipGondorArmaments_SwornAllegiance
-"Type d'action : Niveau. \n Les unités gagnent +20% d'armure de façon permanente. \n Bonus cumulable."
+"Type de modificateur : Niveau\n Les unités gagnent 33 % d'armure de façon permanente"
 END
 
 CONTROLBAR:RohanArmaments
@@ -69305,7 +69838,7 @@ CONTROLBAR:RohanBattleTowerGarrison
 END
 
 CONTROLBAR:ToolTipGondorBattleTowerGarrison
-"Positionne de façon permanente une sentinelle devant la tour. \n\n Clic gauche pour acheter."
+"Positionne de façon permanente une sentinelle à l'intérieur de la tour. \n \n Temps de recherche : 30 s"
 END
 
 CONTROLBAR:RumilLeadership
@@ -69816,7 +70349,7 @@ CONTROLBAR:ToolTipBuildIsengardScoutHorde
 END
 
 TOOLTIP:IsenScouts
-"Dégâts de mêlée : 60 \n Dégâts à distance : 55 \n Portée d'attaque : 320\n Vitesse de déplacement : 55"
+"Dégâts de mêlée : 60 \n Dégâts à distance : 50 \n Portée d'attaque : 320\n Vitesse de déplacement : 55"
 END
 
 CONTROLBAR:LW_ToolTipBuild_IsengardScoutHorde
@@ -69849,7 +70382,7 @@ CONTROLBAR:LW_ToolTip_IsengardManSlayerHorde_WOTR
 END
 
 CONTROLBAR:ToolTipBuildIsengardManSlayerHorde
-"Requiert Niveau 3 Puits à Uruk \n Unité héroïque. Limité à 2 \n Fort contre tous les types d'unités \n \n Temps de recrutement : 70 s\n Niveaux 2-5 : +5 % de santé, +5 % de dégâts \n Niveaux 6-9 : +4 % de santé, +4 % de dégâts \n Niveau 10 : +3 % de santé, +3 % de dégâts \n \n Rendues folles par l'odeur de la chair humaine, ces créatures dérangées sont capables de trancher à travers les armures et de supporter des blessures qui tueraient les orcs et les uruks ordinaires."
+"Requiert Niveau 3 Puits à Uruk \n Unité héroïque. Limité à 2 \n Fort contre tous les types d'unités \n \n Temps de recrutement : 60 s\n Niveaux 2-5 : +5 % de santé, +5 % de dégâts \n Niveaux 6-9 : +4 % de santé, +4 % de dégâts \n Niveau 10 : +3 % de santé, +3 % de dégâts \n \n Rendues folles par l'odeur de la chair humaine, ces créatures dérangées sont capables de trancher à travers les armures et de supporter des blessures qui tueraient les orcs et les uruks ordinaires."
 END
 
 TOOLTIP:ManSlayerHorde
@@ -69867,7 +70400,7 @@ END
 CONTROLBAR:ToolTipFanaticDeathWish
 //"Requires Level 7 \n Deathbringers Cause 250% damage but lose 25% of their health for 20 seconds. \n Left click to activate"
 //"Requires Level 7 \n Deathbringers temporarily gain\n+150% damage, -33% armour\n Left click to activate"
-"Requiert niveau 3 \n Les Tueurs d'Hommes gagnent +150 % de dégâts au prix de -33 % d'armure pendant 20 secondes\n \n Temps de recharge : 2 min \n Clic gauche pour activer"
+"Requiert niveau 3 \n Les Tueurs d'Hommes gagnent +150 % de dégâts au prix de -33 % d'armure\n \n Durée : 20 s \n Temps de recharge : 2 min \n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipFanaticDeathWishWhiteHand
@@ -69888,7 +70421,7 @@ CONTROLBAR:ScourgeofMan
 END
 
 CONTROLBAR:ToolTipScourgeofMan
-"Requiert niveau 5 \n Les Tueurs d'Hommes regagnent de la vie à chaque coup \nCapacité passive \n\n Lorsqu'elle est activée, les Tueurs d'Hommes gagnent +33 % de vitesse de déplacement pendant 20 secondes\n \n Temps de recharge : 3 min \n Clic gauche pour activer"
+"Requiert niveau 5 \n Les Tueurs d'Hommes regagnent de la vie à chaque coup \nCapacité passive \n\n Lorsqu'elle est activée, les Tueurs d'Hommes gagnent +33 % de vitesse de déplacement\n \n Durée : 20 s \n Temps de recharge : 3 min \n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipScourgeofManWhiteHand
@@ -69904,11 +70437,11 @@ CONTROLBAR:ConstructIsengardMineBerserker
 END
 
 CONTROLBAR:ToolTipBuildIsengardMineBerserker
-"Requiert : Puits à Uruk Niveau 2 et Atelier de siège Niveau 3. \n \n Temps de recrutement : 20 s \n \n Ces Berserkers Uruk portent une petite charge de Feu d'Orthanc sur leur dos et sont destinés à se faire exploser au milieu des ennemis pour faire le maximum de dégâts."
+"Requiert : Puits à Uruk Niveau 2 et Atelier de siège Niveau 3. \n \n Temps de recrutement : 25 s \n \n Ces Berserkers Uruk portent une petite charge de Feu d'Orthanc sur leur dos et sont destinés à se faire exploser au milieu des ennemis pour faire le maximum de dégâts."
 END
 
 TOOLTIP:IsengardMineBeserker
-"Dégâts d'explosion : 150 (siège) + 150 (feu) \n Rayon d'explosion : 60 \n Vitesse de déplacement : 60"
+"Dégâts d'explosion : 200 (siège) + 150 (feu) \n Rayon d'explosion : 80 \n Vitesse de déplacement : 60"
 END
 
 //---------------- Mordor Orc Summon -----------------
@@ -69918,7 +70451,7 @@ CONTROLBAR:MordorAllies
 END
 
 CONTROLBAR:TooltipMordorAllies
-"Invoque deux hordes de Guerriers Orcs, une horde de Piquiers Orques, une horde d'Archers Orcs équipés de flèches enflammées ainsi que Grishnákh pour combattre à vos côtés pendant 60 secondes \n \n Temps de recharge : 6 min \nClic gauche sur l'icône puis clic gauche sur un emplacement accessible"
+"Invoque deux hordes de Guerriers Orcs, une horde de Piquiers Orques, une horde d'Archers Orcs équipés de flèches enflammées ainsi que Grishnákh pour combattre à vos côtés\n \n Durée : 60 s \n Temps de recharge : 6 min \nClic gauche sur l'icône puis clic gauche sur un emplacement accessible"
 END
 
 CONTROLBAR:TooltipSummonMordorAllies
@@ -70011,7 +70544,7 @@ CONTROLBAR:IsengardUglukHuntfortheRing
 END
 
 CONTROLBAR:TooltipIsengardUglukHuntfortheRing
-"Requiert : Niveau 3 \n Type de modificateur : Sort. \n En chasse pour récupérer l'Anneau, Uglúk et l'infanterie et les héros proches gagnent +15 % de vitesse, +50 % d'expérience et une résistance à la peur et à la terreur pendant 20 secondes (bonus cumulable). \n\n Temps de recharge : 4 min \n Clic gauche pour l'activer."
+"Requiert : Niveau 3 \n Type de modificateur : Sort \n Uglúk, l'infanterie et les héros proches gagnent +15 % de vitesse, +50 % d'expérience et une résistance à la peur et à la terreur\n \n Durée : 20 s \n Temps de recharge : 4 min \n Clic gauche pour l'activer"
 END
 
 CONTROLBAR:IsengardUglukHeadhunter
@@ -70019,7 +70552,7 @@ CONTROLBAR:IsengardUglukHeadhunter
 END
 
 CONTROLBAR:ToolTipIsengardUglukHeadhunter
-"Requiert : Niveau 5 \n Type de modificateur : Sort. \n Uglúk se régale du sang de ses victimes : pendant 20 secondes il regagne de la santé à chaque attaque et les Uruk-hai proches de lui, exaltés par l'odeur du sang, gagnent +75 % de dégâts (bonus cumulable). \n\n Temps de recharge : 4 min \nClic gauche pour l'activer."
+"Requiert : Niveau 5 \n Type de modificateur : Sort \n Les Uruk-hai proches gagnent +50 % de dégâts et Uglúk regagne de la santé à chaque attaque\n \n Durée : 20 s \n Temps de recharge : 4 min \nClic gauche sur l'icône pour activer"
 END
 
 CONTROLBAR:IsengardUglukReinforcements
@@ -70027,7 +70560,7 @@ CONTROLBAR:IsengardUglukReinforcements
 END
 
 CONTROLBAR:ToolTipIsengardUglukReinforcements
-"Requiert : Niveau 8 \n Uglúk appelle deux hordes de traqueurs Uruk infatigables, capables de couvrir rapidement de vastes distances. Une fois leur proie repérée, elle n'a aucun espoir de leur échapper, à moins de remporter une ultime et sanglante bataille. Ils combattent pendant 60 secondes.\n \nAu niveau 10, invoque également Mauhúr \n \n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur une zone praticable."
+"Requiert : Niveau 8 \n Uglúk appelle deux hordes de traqueurs Uruk infatigables, capables de couvrir rapidement de vastes distances. Une fois leur proie repérée, elle n'a aucun espoir de leur échapper, à moins de remporter une ultime et sanglante bataille.\n \nAu niveau 10, invoque également Mauhúr \n \n Durée : 60 s \n Temps de recharge : 3 min \n Clic gauche sur l'icône puis clic gauche sur une zone praticable."
 END
 
 OBJECT:IsengardMauhur
@@ -70705,7 +71238,7 @@ CONTROLBAR:LW_ToolTipBuild_MordorVariagHorde
 END
 //--------------------------------------------------------------------------------
 CONTROLBAR:TooltipDenethorPalantir
-"Peut être lancé pour révéler la brume pendant 2 minutes\n \n Type de modification : Débuff actif \n Les unités ciblées, alliées et ennemies, perdent tout leadership pendant 30 secondes\n \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
+"Peut être lancé pour révéler la brume pendant 2 minutes\n \n Type de modificateur : Affaiblissement actif \n Les unités ciblées, alliées et ennemies, perdent tout leadership pendant 30 secondes \n \n Temps de recharge : 2 min\n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
 END
 
 CONTROLBAR:DenethorPalantir
@@ -70717,7 +71250,7 @@ CONTROLBAR:DenethorSummon
 END
 
 CONTROLBAR:ToolTipDenethorSummon
-"Requiert le niveau 6 \n Invoque temporairement un bataillon de Gardes de la Citadelle \n Au niveau 10, invoque également temporairement Berethor \n Cliquez gauche sur l'icône pour activer"
+"Requiert le niveau 6 \n Invoque temporairement un bataillon de Gardes de la Citadelle \n Au niveau 10, invoque également temporairement Berethor \n \n Durée : 90 s\n Temps de recharge : 5 min\n Cliquez gauche sur l'icône pour activer"
 END
 
 CONTROLBAR:ToolTipDenethorFailingRule
@@ -70729,7 +71262,7 @@ CONTROLBAR:DenethorFailingRule
 END
 
 CONTROLBAR:ToolTipDenethorFavor
-"Requiert l'amélioration Rempart de l'Ouest \n Invoque deux bataillons de Gardes de la Citadelle \n \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
+"Requiert l'amélioration Rempart de l'Ouest \n Invoque deux bataillons de Gardes de la Citadelle \n \n Durée : 60 s \n Temps de recharge : 3 min\n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
 END
 
 CONTROLBAR:DenethorFavor
@@ -70753,7 +71286,7 @@ CONTROLBAR:DenethorHighAuthority
 END
 
 CONTROLBAR:ToolTipDenethorHighAuthority
-"Requiert le niveau 3 \n Ordonne aux unités ennemies ciblées à fuir de terreur \n Cliquez gauche sur l'icône puis cliquez gauche sur les unités cibles"
+"Requiert le niveau 3 \n Ordonne aux unités ennemies ciblées de fuir de terreur \n \n Temps de recharge : 2 min\n Cliquez gauche sur l'icône puis cliquez gauche sur les unités cibles"
 END
 
 CONTROLBAR:DenethorContest
@@ -70761,7 +71294,7 @@ CONTROLBAR:DenethorContest
 END
 
 CONTROLBAR:ToolTipDenethorContest
-"Requiert le niveau 9 \n Lorsqu'il est lancé sur un héros allié, augmente les dégâts de +100% au prix de -50% d'armure pendant 15 secondes \n Lorsqu'il est lancé sur un héros ennemi, fait perdre au héros -33% d'armure et de vitesse pendant 15 secondes \n Cliquez gauche sur l'icône puis cliquez gauche sur le héros cible"
+"Requiert le niveau 9 \n Lorsqu'il est lancé sur un héros allié, augmente les dégâts de +100 % au prix de -50 % d'armure\n Lorsqu'il est lancé sur un héros ennemi, fait perdre au héros -33 % d'armure et de vitesse\n\n Durée : 15 s\n Temps de recharge : 2 min\n Cliquez gauche sur l'icône puis cliquez gauche sur le héros cible"
 END
 
 CONTROLBAR:AnarionLordofAnor_LAS
@@ -70833,7 +71366,7 @@ CONTROLBAR:SummonElessar
 END
 
 CONTROLBAR:TooltipSummonElessar
-"Invoque le Roi Elessar accompagné de sa Garde Royale. Ses gardes sont temporaires, mais le Roi persiste jusqu'à sa mort. Type d'Action : Bonus. \n\n Les unités proches sont immunisés face à la peur et la terreur \n\n Clic gauche sur l'icône puis clic gauche sur la zone cible."
+"Invoque le Roi Elessar accompagné de sa Garde Royale \n Type de modificateur : Buff \n Les unités proches sont immunisées contre la peur et la terreur \n \n Durée : Gardes : 2 min \n Temps de recharge : 12 min \n Clic gauche sur l'icône puis clic gauche sur la zone cible."
 END
 
 CONTROLBAR:SummonSpawnDenethor
@@ -70857,11 +71390,11 @@ CONTROLBAR:SwornAllegiance
 END
 
 CONTROLBAR:TooltipSwornAllegiance
-"Toutes les Casernes, Archeries, Écuries et Citadelles de Dol Amroth du Gondor voient leur temps de recrutement des troupes des Fiefs réduit de 33% \n Les troupes arrivent équipées des Armements de la Cité Blanche \n Effet pendant 60 secondes \n N'affecte pas les Chevaliers du Cygne \n Clic gauche pour activer"
+"Type de modificateur : Buff \n Toutes les Casernes, Archeries, Écuries et Citadelles de Dol Amroth du Gondor voient leur temps de recrutement des troupes des Fiefs réduit de 33 %, mais les Chevaliers du Cygne sont exclus \n Les troupes arrivent équipées des Armements de la Cité Blanche \n \n Durée : 60 secondes \n Temps de recharge : 6 min \n Clic gauche pour activer"
 END
 
 CONTROLBAR:TooltipSummonDolAmrothAllies
-"Convoque une Citadelle de Dol Amroth \n Limité à 2 \n Recrute le Prince Imrahil, des Hommes d'Armes et des Chevaliers du Cygne \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
+"Convoque une Citadelle de Dol Amroth \n Limité à 2 \n Recrute le Prince Imrahil, des Hommes d'Armes et des Chevaliers du Cygne \n \n Temps de recharge : 9 min \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
 END
 
 CONTROLBAR:TooltipSummonDolAmrothAllies_WOTR
@@ -70869,7 +71402,7 @@ CONTROLBAR:TooltipSummonDolAmrothAllies_WOTR
 END
 
 CONTROLBAR:TooltipSummonEagleAlliesGondor
-"Convoque Gwaihir le Seigneur du Vent et 3 aigles. \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
+"Convoque Gwaihir le Seigneur du Vent et 3 aigles \n \n Durée : 90 secondes \n Temps de recharge : 12 min \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
 END
 
 CONTROLBAR:TooltipSummonSpawnDenethor
@@ -70877,7 +71410,7 @@ CONTROLBAR:TooltipSummonSpawnDenethor
 END
 
 CONTROLBAR:TooltipSummonSpawnTrebuchet
-"Convoque une catapulte stationnaire sur le champ de bataille \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
+"Convoque un trébuchet stationnaire sur le champ de bataille \n \n Durée : 70 secondes \n Temps de recharge : 6 min \n Cliquez gauche sur l'icône puis cliquez gauche sur la zone cible"
 END
 
 CONTROLBAR:TooltipSummonSpawnDaleWindlancePlatform
@@ -71332,7 +71865,7 @@ CONTROLBAR:FaithfulGuardianSlayer
 END
 
 CONTROLBAR:TooltipFaithfulGuardianSlayer
-"Requiert le niveau 3\nLes Gardes de la Fontaine infligent +33% de dégâts et repoussent les unités ennemies pendant 30 secondes\nCliquez gauche pour activer"
+"Requiert le niveau 3 \n Les Gardes de la Fontaine infligent +33 % de dégâts et repoussent les unités ennemies \n \n Durée : 30 s \n Temps de recharge : 2 min\n Cliquez gauche pour activer"
 END
 
 CONTROLBAR:FountainGuardTwo
@@ -71340,7 +71873,7 @@ CONTROLBAR:FountainGuardTwo
 END
 
 CONTROLBAR:TooltipFountainGuardTwo
-"Requiert le niveau 7\nLes Gardes de la Fontaine sont entourés d'une aura qui affaiblit les ennemis et renforce les alliés pendant 30 secondes\nLes unités ennemies subissent -25% de dégâts et d'armure\nLes structures alliées gagnent +100% d'armure\nLes héros alliés bénéficient d'une recharge de pouvoir +50% plus rapide\nLes bataillons amis à proximité sont régénérés avec le temps\nCliquez gauche pour activer"
+"Requiert le niveau 7 \n Les Gardes de la Fontaine sont entourés d'une aura qui affaiblit les ennemis et renforce les alliés\n Les unités ennemies subissent -25 % de dégâts et d'armure \n Les structures alliées gagnent +100 % d'armure \n Les héros alliés bénéficient d'une recharge de pouvoir +50 % plus rapide \n Les bataillons amis à proximité sont régénérés avec le temps \n \n Durée : 30 s \n Temps de recharge : 3 min 20 s\n Cliquez gauche pour activer"
 END
 
 CONTROLBAR:FountainSwordArdentDefenders
@@ -71542,7 +72075,7 @@ CONTROLBAR:PurchaseUpgradeDolFortressBanners
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeDolFortressBanners
-"Type d'Action : Charisme. \n Les alliés proches de la forteresse gagnent +33% de dégâts, +33% d'armure, et gagnent de l'expérience 50% plus rapidement (bonus cumulable)."
+"Type de modificateur : Leadership \n Les alliés proches de la forteresse gagnent +33 % de dégâts, +33 % d'armure, et acquièrent de l'expérience 50 % plus vite \n \n Temps de recherche : 15 s"
 END
 
 CONTROLBAR:PurchaseUpgradeDolFortressMoat
@@ -71550,7 +72083,7 @@ CONTROLBAR:PurchaseUpgradeDolFortressMoat
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeDolFortressMoat
-"Augmente la résistance et les points de vie de la citadelle."
+"Augmente l'armure de la Citadelle de 33 % et ses points de vie de 1 000 \n \n Temps de recherche : 30 s"
 END
 
 Upgrade:FortressCitadelMoat
@@ -71623,7 +72156,7 @@ CONTROLBAR:VanguardWitchKingCommand
 END
 
 CONTROLBAR:TooltipVanguardWitchKingCommand
-"L'Avant-garde du Roi-Sorcier fend les lignes ennemies comme le vent et devient immunisée aux renversements pendant 30 secondes\n\nUtilisable uniquement monté\nClic gauche pour activer"
+"L'Avant-garde du Roi-Sorcier fend les lignes ennemies comme le vent, inflige des dégâts supplémentaires aux héros et devient immunisée aux renversements pendant 30 secondes\nUtilisable uniquement monté\nClic gauche pour activer"
 END
 
 CONTROLBAR:VanguardRanksOfIron
@@ -71631,7 +72164,7 @@ CONTROLBAR:VanguardRanksOfIron
 END
 
 CONTROLBAR:ToolTipVanguardRanksOfIron
-"Requiert niveau 5\nL'Avant-garde du Roi-Sorcier gagne +33% d'armure et repousse les ennemis à chaque attaque, au prix de -50% de vitesse de déplacement pendant 30 secondes\nClic gauche pour activer"
+"Requiert niveau 5\nL'Avant-garde du Roi-Sorcier gagne +50 % d'armure et repousse les ennemis à chaque attaque pendant 30 secondes\nClic gauche pour activer"
 END
 
 //------------- Dismounted Vanguard-----------
@@ -71783,7 +72316,7 @@ CONTROLBAR:Trollbane
 END
 
 CONTROLBAR:TooltipTrollbane
-"Requiert : Niveau 10 \n Pippin gagne +150% armure et +250% dégâts contre les monstres pendant 20 secondes. \n\n Clic gauche pour l'activer."
+"Requiert : Niveau 10 \n Pippin gagne +150 % d'armure, une résistance au repoussement et inflige +250 % de dégâts aux monstres \n \n Durée : 20 s \n Temps de recharge : 2 min \n Clic gauche pour l'activer"
 END
 
 CONTROLBAR:FriendOfTheKing
@@ -71880,11 +72413,11 @@ CONTROLBAR:DefenderoftheWhiteCityS
 END
 
 CONTROLBAR:ToolTipDefenderoftheWhiteCityB
-"Requiert : Niveau 2 \n Tire une flèche qui inflige d'importants dégâts à la cible et la renverse. \n\n Clic gauche sur l'icône puis clic gauche sur la cible."
+"Requiert : Niveau 2 \n Tire une flèche qui inflige des dégâts modérés à la cible et la renverse \n \n Temps de recharge : 50 s\n Clic gauche sur l'icône puis clic gauche sur la cible"
 End
 
 CONTROLBAR:ToolTipDefenderoftheWhiteCityS
-"Requiert : Niveau 2 \n Une puissante attaque de mêlée qui inflige d'importants dégâts à la cible et la renverse. \n\n Clic gauche sur l'icône puis clic gauche sur la cible."
+"Requiert : Niveau 2 \n Attaque de mêlée qui inflige des dégâts modérés à la cible et la renverse \n \n Temps de recharge : 60 s\n Clic gauche sur l'icône puis clic gauche sur la cible"
 End
 
 CONTROLBAR:BeregondSacrifice
@@ -71892,7 +72425,7 @@ CONTROLBAR:BeregondSacrifice
 END
 
 CONTROLBAR:ToolTipBeregondSacrifice
-"Requiert : Niveau 8 \n Type d'Action : Sort. \n Beregond désigne un héros allié qui devient insensible aux dégâts, tandis que lui subit d'importants dégâts pendant 10 secondes. \n\n Clic gauche sur l'icône puis clic gauche sur un héros allié."
+"Requiert : Niveau 8 \n Type de modificateur : Sort \n Beregond désigne un héros allié qui devient insensible aux dégâts, tandis que lui subit d'importants dégâts. \n \n Durée : 10 s \n Temps de recharge : 2 min\n Clic gauche sur l'icône puis clic gauche sur un héros allié"
 END
 
 CONTROLBAR:LW_Unit_MordorEasterlingEasterlingHorde
@@ -72147,7 +72680,7 @@ End
 
 CONTROLBAR:ToolTipAmrothKnights
 //"Enables the recruitment of Amroth-na-Erphin from the Pasture\n Passive power"
-"Les héros ciblés de Lothlórien obtiennent des bonus pour l'une de leurs compétences :\n Galadriel : La Lumière de Valinor inflige des dégâts aux ennemis\n Celeborn : Seigneur des Galadhrim accorde aux unités une armure +33%\n Idrial : Purification des Ombres ravive les unités tombées dans une grande zone\n Haldir : Capitaine des Galadhrim confère une résistance aux repoussages et aux piétinements\n Rumil : Cúthalion ralentie l'ennemi héros ciblé pendant 10 secondes\n Orophin : Megilherdir repousse les ennemis dans un large rayon\n Sylvebarbe : Rugissement fait fuir les ennemis proches dans la terreur\n Cliquez sur l'icône avec le bouton gauche de la souris, puis cliquez sur la cible"
+"Les héros ciblés de Lothlórien obtiennent des bonus pour l'une de leurs compétences :\n Galadriel : La Lumière de Valinor inflige des dégâts aux ennemis\n Celeborn : Seigneur des Galadhrim accorde aux unités une armure +33 %\n Idrial : Purification des Ombres ravive les unités tombées dans une grande zone\n Haldir : Capitaine des Galadhrim confère une résistance aux repoussages et aux piétinements\n Rumil : Cúthalion ralentit le héros ennemi ciblé pendant 10 secondes\n Orophin : Megilherdir repousse les ennemis dans un large rayon\n Sylvebarbe : Rugissement étourdit de peur les ennemis pendant 15 secondes\n Cliquez sur l'icône avec le bouton gauche de la souris, puis cliquez sur la cible"
 END
 
 UPGRADE:GiftsofLorien
@@ -72191,7 +72724,7 @@ CONTROLBAR:IthilienGarden
 END
 
 CONTROLBAR:TooltipIthilienGarden
-"Invoque un Jardin luxuriant sur le champ de bataille pendant 5 minutes. Type d'Action : Bonus. \n\n Tous les alliés gagnent +50% de dégâts et deviennent immunisés contre la peur et la terreur. \n Le Jardin est habité par un certain nombre de Rôdeurs Ithilien. \n\n Clic gauche sur l'icône puis clic gauche sur une zone ciblé."
+"Invoque un Jardin luxuriant sur le champ de bataille \n Type de modificateur : Buff \n Tous les alliés gagnent +50 % de dégâts et deviennent immunisés contre la peur et la terreur \n Le Jardin est habité par un certain nombre de Rôdeurs de l'Ithilien \n \n Durée : 5 min \n Temps de recharge : 6 min \n Clic gauche sur l'icône puis clic gauche sur la zone cible"
 END
 
 CONTROLBAR:SummonRadagast
@@ -72723,7 +73256,7 @@ CONTROLBAR:Buildmeanarmy
 END
 
 CONTROLBAR:TooltipBuildmeanarmy
-"Invoque un Camp de Guerre d'Isengard pendant 5 minutes\n Toutes les 45 secondes, une horde d'Uruk-hai d'élite en armure lourde est engendrée\n Respecte la limite de points de commandement \n Limité à 1 \n \nTemps de recharge : 9 min\nClic gauche sur l'icône puis clic gauche sur la position cible"
+"Invoque un Camp de Guerre d'Isengard\n Toutes les 45 secondes, une horde d'Uruk-hai d'élite en armure lourde est engendrée\n Respecte la limite de points de commandement \n Limité à 1 \n \n Durée : 5 min \n Temps de recharge : 9 min\nClic gauche sur l'icône puis clic gauche sur la position cible"
 END
 
 CONTROLBAR:BuildmeanarmyActivate
@@ -72819,7 +73352,7 @@ CONTROLBAR:KingoftheHills
 END
 
 CONTROLBAR:ToolTipKingoftheHills
-"Requiert le niveau 10\nRassemble les Dunlendings et Hommes Sauvages à proximité, augmentant leur armure de 200 % pendant 20 secondes\n \n Temps de recharge : 4 min \n Clic gauche pour activer"
+"Requiert le niveau 10\nRassemble les Dunlendings et Hommes Sauvages à proximité, augmentant leur armure de 200 %\n \n Durée : 20 s \n Temps de recharge : 4 min \n Clic gauche pour activer"
 END
 
 CONTROLBAR:WulfgarCrebainSummon
@@ -72827,7 +73360,7 @@ CONTROLBAR:WulfgarCrebainSummon
 END
 
 CONTROLBAR:TooltipWulfgarCrebainSummon
-"Requiert le niveau 3\nInvoque deux Crébains, Huginn et Muninn, pendant 90 secondes\nIls peuvent explorer et infliger de lourds dégâts aux héros et aux monstres\n \n Temps de recharge : 3 min \n Clic gauche pour activer"
+"Requiert le niveau 3\nInvoque deux Crébains, Huginn et Muninn\nIls peuvent explorer et infliger de lourds dégâts aux héros et aux monstres\n \n Durée : 90 s \n Temps de recharge : 3 min \n Clic gauche pour activer"
 END
 
 OBJECT:IsengardWulfgarCrebain
@@ -72855,7 +73388,7 @@ CONTROLBAR:CrowBanner
 END
 
 CONTROLBAR:ToolTipCrowBanner
-"Requiert le niveau 5 \n Wulfgar invoque une Bannière des Corbeaux pendant 90 secondes\n Les ennemis proches de la Bannière des Corbeaux perdent -33 % d'armure et -33 % de dégâts\n \n Au niveau 8, invoque également un bataillon temporaire de Huskarls dunlending\n \n Temps de recharge : 5 min \n Clic gauche pour activer"
+"Requiert le niveau 5 \n Wulfgar invoque une Bannière des Corbeaux\n Les ennemis proches de la Bannière des Corbeaux perdent -33 % d'armure et -33 % de dégâts\n \n Au niveau 8, invoque également un bataillon temporaire de Huskarls dunlending\n \n Durée : 90 s \n Temps de recharge : 5 min \n Clic gauche pour activer"
 END
 
 OBJECT:BuildmeanArmyStructure
@@ -72961,7 +73494,7 @@ CONTROLBAR:DunlendingRallyingCry
 END
 
 CONTROLBAR:ToolTipDunlendingRallyingCry
-"Type de modification : Sort \n Requiert le rang 3 \n Les Hommes Sauvages et les Dunlendings à proximité gagnent une résistance au piétinement et +15 % de vitesse de déplacement pendant 30 secondes\n \n Temps de recharge : 6 min \n Clic gauche pour activer"
+"Type de modificateur : Sort \n Requiert le rang 3 \n Les Hommes Sauvages et les Dunlendings à proximité gagnent une résistance au piétinement et +15 % de vitesse de déplacement pendant 30 secondes\n \n Temps de recharge : 3 min \n Clic gauche pour activer"
 END
 //------------ Dunland Archers ---------------
 OBJECT:IsengardDunlandArcher
@@ -72993,7 +73526,7 @@ CONTROLBAR:LW_ToolTip_IsengardDunlandArcherHorde
 END
 
 CONTROLBAR:ToolTipBuildIsengardDunlandArcherHorde
-"Requiert une Maison longue dunlending de niveau 2 \n Archers d'élite \nEfficaces contre l'infanterie \n \n Temps de recherche : 45 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n 'Les collines rocailleuses du Pays de Dun sont difficiles à cultiver, ce qui a fait naître une culture de chasseurs fondée sur la légende du Corbeau Blanc.'"
+"Requiert une Maison longue dunlending de niveau 2 \n Archers d'élite \nEfficaces contre l'infanterie \n \n Temps de recherche : 30 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n 'Les collines rocailleuses du Pays de Dun sont difficiles à cultiver, ce qui a fait naître une culture de chasseurs fondée sur la légende du Corbeau Blanc.'"
 END
 
 TOOLTIP:IsengardDunlandArcher
@@ -73031,7 +73564,7 @@ CONTROLBAR:LW_ToolTip_IsengardDunlandRiderHorde
 END
 
 CONTROLBAR:ToolTipBuildIsengardDunlandRiderHorde
-"Requiert une Maison longue dunlending de niveau 3 \n Cavalerie d'élite \n Efficace contre les archers \n \n Temps de recrutement : 45 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n 'Les Hommes du Pays de Dun n'apprécient guère l'idée d'une supériorité équestre des Rohirrim et prétendent que leurs Éclaireurs égalent n'importe quel Cavalier du Rohan.'"
+"Requiert une Maison longue dunlending de niveau 2 \n Cavalerie d'élite \n Efficace contre les archers \n \n Temps de recrutement : 40 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n 'Les Hommes du Pays de Dun n'apprécient guère l'idée d'une supériorité équestre des Rohirrim et prétendent que leurs Éclaireurs égalent n'importe quel Cavalier du Rohan.'"
 END
 
 TOOLTIP:IsengardDunlandRider
@@ -73092,7 +73625,7 @@ CONTROLBAR:DunlandMordhauGrip
 END
 
 CONTROLBAR:ToolTipDunlandMordhauGrip
-"Les Huskarls dunlending utilisent la prise Mordhau pendant 20 secondes\n Pendant l'activation, les Huskarls ignorent l'armure des unités et infligent des dégâts bonus aux héros, mais n'infligent pas de dégâts de zone \n Faible contre les structures et les unités en nombre \n \n Temps de recharge : 1 min 30 s \n Clic gauche pour activer"
+"Les Huskarls dunlending utilisent la prise Mordhau\n Pendant l'activation, les Huskarls ignorent l'armure des unités et infligent des dégâts bonus aux héros, mais n'infligent pas de dégâts de zone \n Faible contre les structures et les unités en nombre \n \n Durée : 20 s \n Temps de recharge : 1 min 30 s \n Clic gauche pour activer"
 END
 
 CONTROLBAR:DunlandNobleLineage
@@ -73321,7 +73854,7 @@ CONTROLBAR:ConstructIsengardDunlandAxemenHordeWotrInn
 END
 
 CONTROLBAR:ToolTipBuildIsengardDunlandAxemenHorde
-"Infanterie d'élite \nEfficace contre les piquiers \n \n Temps de recrutement : 30 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Une hache, un bouclier et un casque. Ce sont les possessions les plus précieuses de tout guerrier dunlending."
+"Infanterie d'élite \nEfficace contre les piquiers \n \n Temps de recrutement : 25 s \n Niveaux 2-3 : +7 % de santé, +7 % de dégâts \n  Niveaux 4-5 : +6 % de santé, +6 % de dégâts \n \n Une hache, un bouclier et un casque. Ce sont les possessions les plus précieuses de tout guerrier dunlending."
 END
 
 TOOLTIP:IsengardDunlandAxeman
@@ -73469,7 +74002,7 @@ CONTROLBAR:ColdDrakeScreech
 END
 
 CONTROLBAR:TooltipColdDrakeScreech
-"Requiert le niveau 2\nStunne les ennemis par la peur pendant 15 secondes\nCliquez gauche pour activer"
+"Stunne les ennemis par la peur pendant 15 secondes \n Cliquez gauche pour activer"
 END
 
 CONTROLBAR:LW_Unit_WildColdDrake
@@ -73573,7 +74106,7 @@ CONTROLBAR:TooltipSummonBigWarg
 END
 
 CONTROLBAR:ToolTipBuildGondorTrebuchet
-"Efficace contre les structures\n\nUn trébuchet lance un énorme rocher avec une vitesse terrifiante, brisant les défenses et écrasant les guerriers."
+"Efficace contre les structures \n \n Temps de recrutement : 30 s \n \n Un trébuchet lance un énorme rocher avec une vitesse terrifiante, brisant les défenses et écrasant les guerriers."
 END
 
 CONTROLBAR:HornoftheGate
@@ -73756,7 +74289,7 @@ CONTROLBAR:BlessingofUlmo
 End
 
 CONTROLBAR:ToolTipBlessingofUlmo
-"Couvre temporairement la carte de pluie\nAnnule Pluie Gelée, Bénédiction d'Ulmo, Extinction des Lumières, Hiver Blanc et Obscurité\nToutes les unités amies sont lentement soignées pendant 30 secondes\nLes vergers gagnent +25% d'armure pendant 3 minutes\nRéduit le temps de recharge du Chant de Finwë pour tous les Elfes de Fondcombe de 75% pendant 3 minutes\nÉteint tous les incendies\n\nClique gauche pour activer"
+"Couvre temporairement la carte de pluie\nAnnule Pluie Verglaçante, Bénédiction d'Ulmo, Extinction des Lumières, Hiver Blanc et Obscurité\n Toutes les unités amies sont lentement soignées et les unités tombées sont reconstituées pendant 35 secondes\n Les vergers gagnent +25 % d'armure pendant 3 minutes\nRéduit le temps de recharge du Chant de Finwë pour tous les Elfes de Fondcombe de 90 % pendant 3 minutes\nÉteint tous les incendies \n\n Clic gauche pour activer"
 END
 
 CONTROLBAR:Relics
@@ -74563,25 +75096,25 @@ CONTROLBAR:ConstructEredLuinRangerHorde_Adventure
 "Hu&ruz-Khagal-zirak"
 END
 CONTROLBAR:ToolTipBuildEredLuinRangerHorde
-"Patrouilleurs de l'Ered Luin \n Requiert Niveau Assemblée d'Erebor \n Une infanterie qui se déplace vite et qui frappe fort \nForts contre les archers\n Peuvent se camoufler près des arbres\n \n Les forêts tentaculaires qui couvraient les longs contreforts des Montagnes Bleues étaient protégées par des patrouilleurs nains aux yeux perçants."
+"Patrouilleurs de l'Ered Luin \n Requiert l'Assemblée d'Erebor de niveau 2 \n Une infanterie qui se déplace vite et qui frappe fort \nForts contre les archers et les piquiers\n Peuvent se camoufler près des arbres\n \n Les forêts tentaculaires qui couvraient les longs contreforts des Montagnes Bleues étaient protégées par des patrouilleurs nains aux yeux perçants."
 END
 CONTROLBAR:ConstructEredLuinRangerHordeWotr
 "Huruz-Khagal-zirak [&E]"
 END
 CONTROLBAR:ToolTipBuildEredLuinRangerHordeWotr
-"Patrouilleurs de l'Ered Luin \n Une infanterie qui se déplace vite et qui frappe fort \nPeuvent se camoufler près des arbres \n \n Les forêts tentaculaires qui couvraient les longs contreforts des Montagnes Bleues étaient protégées par des patrouilleurs nains aux yeux perçants."
+"Patrouilleurs de l'Ered Luin \n Une infanterie qui se déplace vite et qui frappe fort \nForts contre les archers et les piquiers\n Peuvent se camoufler près des arbres \n \n Les forêts tentaculaires qui couvraient les longs contreforts des Montagnes Bleues étaient protégées par des patrouilleurs nains aux yeux perçants."
 END
 CONTROLBAR:SecretWays
 "Chemins sec&rets"
 END
 CONTROLBAR:TooltipSecretWays
-"Les patrouilleurs de l'Ered Luin se camouflent près des arbres\nIls infligent le double de dégâts lorsqu'ils flanquent et attaquent par derrière\nCapacité passive\n\nLorsqu'elle est activé, les patrouilleurs de l'Ered Luin se téléportent vers l'emplacement ciblé\nClic gauche sur l'icône puis clic gauche sur l'emplacement accessible"
+"Les patrouilleurs de l'Ered Luin se camouflent près des arbres\nIls infligent le double de dégâts lorsqu'ils flanquent et attaquent par derrière, et de faibles dégâts de zone contre les archers ennemis\nCapacité passive\n\nLorsqu'elle est activée, les patrouilleurs de l'Ered Luin gagnent +50 % d'armure contre les flèches et +10 % de vitesse\nClic gauche sur l'icône pour activer"
 END
 CONTROLBAR:DwarvenWile
 "Nains rusés [&T]"
 END
 CONTROLBAR:ToolTipDwarvenWile
-"Requiert Niveau 3 \n Les patrouilleurs de l'Ered Luin installent un assortiment de fils de détente, de chausses-trappes et de pièges.\n Les ennemies qui marchent dessus sont instantanément paralysés pour 5 secondes\n N'affecte pas les antres\n\n Clic gauche puis clic gauche sur la zone cible"
+"Requiert le niveau 2 \n Les patrouilleurs de l'Ered Luin installent un assortiment de fils de détente, de chausses-trappes et de pièges.\n Les ennemis qui marchent dessus sont paralysés pendant 5 secondes\n N'affecte pas les antres\n\n Clic gauche puis clic gauche sur la zone cible"
 END
 //------------ Ered Luin Troll Slayers ---------------
 CONTROLBAR:ConstructEredLuinTrollSlayerHorde
@@ -74665,14 +75198,14 @@ CONTROLBAR:ToolTipBuildEredLuinTraderHordeInn
 END
 
 CONTROLBAR:TraderEredLuinCram
-"Pain de Voyage"
+"Acheter le Pain de Voyage (&Z)"
 END
 
 CONTROLBAR:ToolTipTraderEredLuinCram
 //"Requires Level 2 \n Nearby allies earn resources per kill \n Passive ability"
 //"Requires Level 2 \n Nearby cavalry earn resources per kill \n Passive ability"
 //"Requires Level 5 \n Nearby allies earn resources per kill \n Passive ability"
-"Les Marchands se soignent passivement hors combat.\n\nCapacité passive"
+"Les Marchands et les alliés proches se soignent passivement hors combat \n Capacité passive"
 END
 
 CONTROLBAR:ToolTipTraderEredLuinRangerCram
@@ -74687,7 +75220,7 @@ CONTROLBAR:ToolTipTraderEredLuinGuardsCram
 END
 
 CONTROLBAR:EredLuinBodyguard
-"Ga&rdes du corps"
+"Gardes du corps (T)"
 END
 
 CONTROLBAR:ToolTipEredLuinBodyguard
@@ -74695,7 +75228,7 @@ CONTROLBAR:ToolTipEredLuinBodyguard
 END
 
 CONTROLBAR:EredLuinCrossfire
-"Ti&rs croisés"
+"&Tirs croisés"
 END
 
 CONTROLBAR:ToolTipEredLuinCrossfire
@@ -75200,7 +75733,7 @@ END
 
 CONTROLBAR:TooltipSendInTheGoats
 //"Summons a powerful Flood to crush enemy units \n Left click icon then left click on target area"
-"Invoque une puissante ruée de chèvres pour écraser les unités ennemies\nCliquez gauche sur l'icône, puis cliquez gauche sur la zone cible"
+"Invoque une puissante ruée de chèvres pour écraser les unités ennemies \n Les unités ennemies prises dans le rayon sont ralenties de 50 % pendant 10 secondes \n Cliquez gauche sur l'icône, puis cliquez gauche sur la zone cible"
 END
 
 CONTROLBAR:CloudBreakErebor
@@ -75927,33 +76460,33 @@ CONTROLBAR:DwarvenTenacityIHPhalanx
 END
 
 CONTROLBAR:ToolTipDwarvenTenacity
-"Requiert Niveau 2 \n Type de modificateur : Buff \n Les guerriers d'Erebor gagnent +15 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes guerriers gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
+"Requiert le niveau 2 \n Type de modificateur : Buff \n Les guerriers d'Erebor gagnent +40 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes guerriers gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipDwarvenTenacityIH
 //"Requires Level 2 \n Erebor Warriors' regular attacks deal minor splash damage \n Passive ability"
-//"Requires Level 2 \n For 20 seconds, Erebor Warriors gain +10% armour and +15% movement speed\nLeft click to activate"
-"Requiert Niveau 2 \n Les guerriers des Monts de Fer gagnent +15 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes guerriers gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
+//"Requires Level 2 \n For 20 seconds, Erebor Warriors gain +10% armour and +40% movement speed\nLeft click to activate"
+"Requiert le niveau 2 \n Les guerriers des Monts de Fer gagnent +40 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes guerriers gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipDwarvenTenacityLastAlliance
 //"Requires Level 3 \n Erebor Warriors' regular attacks deal minor splash damage \n Passive ability"
 //"Requires Level 3 \n For 20 seconds, Erebor Warriors gain +10% armour and +15% movement speed\nLeft click to activate"
-"Requiert Niveau 2 \n Les guerriers de Khazad-dûm gagnent +15 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes guerriers gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
+"Requiert le niveau 2 \n Les guerriers de Khazad-dûm gagnent +40 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes guerriers gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
 END
 
 CONTROLBAR:ToolTipDwarvenTenacityIHPhalanx
 //"Requires Level 2 \n Erebor Warriors' regular attacks deal minor splash damage \n Passive ability"
 //"Requires Level 2 \n For 20 seconds, Erebor Warriors gain +10% armour and +15% movement speed\nLeft click to activate"
-"Requiert Niveau 2 \n La phalange des Monts de Fer gagne +15 % de vitesse de déplacement et peut écraser les unités ennemies pendant 5 secondes\nLa phalange gagne aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
+"Requiert le niveau 2 \n La phalange des Monts de Fer gagne +40 % de vitesse de déplacement et peut écraser les unités ennemies pendant 5 secondes\nLa phalange gagne aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 4, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
 END
 
 
 CONTROLBAR:ToolTipDwarvenTenacityPhalanx
 //"Requires Level 2 \n Erebor Warriors' regular attacks deal minor splash damage \n Passive ability"
 //"Requires Level 2 \n For 20 seconds, Erebor Pikemen gain +10% armour and +15% movement speed\nLeft click to activate"
-//"Requires Level 2 \n Erebor Pikemen gain +15% movement speed and can crush enemy units for 5 seconds\nPikemen also gain +15% damage and +15% armour for 10 seconds\nAt Level 4, deals increased damage when crushing enemies \n Left click to activate"
-"Requiert Niveau 3 \n Les piqueurs d'Erebor gagnent +15 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes piqueurs gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 5, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
+//"Requires Level 2 \n Erebor Pikemen gain +40% movement speed and can crush enemy units for 5 seconds\nPikemen also gain +15% damage and +15% armour for 10 seconds\nAt Level 4, deals increased damage when crushing enemies \n Left click to activate"
+"Requiert le niveau 3 \n Les piqueurs d'Erebor gagnent +40 % de vitesse de déplacement et peuvent écraser les unités ennemies pendant 5 secondes\nLes piqueurs gagnent aussi +15 % de dégâts et +15 % d'armure pendant 10 secondes\nAu niveau 5, inflige des dégâts accrus en écrasant les ennemis \n Clic gauche pour activer"
 END
 
 OBJECT:EreborRoac
@@ -77384,7 +77917,7 @@ CONTROLBAR:WannaBoroMiKnifeDolAmroth
 END
 
 CONTROLBAR:TooltipWannaBoroMiKnife
-"Requiert Niveau 2\n Boromir lance son couteau sur une unité ennemie, la repoussant et réduisant son armure de 25% pendant 10 secondes \n Cliquez gauche sur l'icône puis cliquez gauche sur la cible"
+"Requiert le niveau 2\n Boromir lance son couteau sur une unité ennemie, la repoussant et réduisant son armure de 25 % \n \n Durée : 10 s \n Temps de recharge : 50 s\n Cliquez gauche sur l'icône puis cliquez gauche sur la cible"
 END
 
 CONTROLBAR:TooltipFellowshipWannaBoroMiKnife
@@ -81930,11 +82463,11 @@ CONTROLBAR:LW_Unit_EredLuinRangerHordePlural
 END
 
 CONTROLBAR:LW_ToolTip_EredLuinRangerHorde
-"Rôdeurs d'Ered Luin \nType d'unité : Infanterie d'élite\nFort contre les archers"
+"Patrouilleurs de l'Ered Luin \n Type d'unité : Infanterie d'élite\nFort contre les archers et les piquiers"
 END
 
 CONTROLBAR:LW_ToolTipBuild_EredLuinRangerHorde
-"Rôdeurs d'Ered Luin \nType d'unité : Infanterie d'élite\nFort contre les archers\n"
+"Patrouilleurs de l'Ered Luin \n Type d'unité : Infanterie d'élite\nFort contre les archers et les piquiers\n"
 END
 
 CONTROLBAR:LW_Unit_GrimHammerHorde
@@ -83361,7 +83894,7 @@ CONTROLBAR:ForlongVitality
 END
 
 CONTROLBAR:TooltipForlongVitality
-"Requiert le niveau 3 \n Forlong repousse les ennemis et bénéficie de\n+50% de dégâts et de +25% de vitesse pendant 30 secondes\n Cliquez gauche pour activer"
+"Requiert le niveau 3 \n Forlong bénéficie de +50 % de dégâts et de +25 % de vitesse, et repousse les ennemis.\n \n Durée : 30 s \n Temps de recharge : 3 min \n Cliquez gauche pour activer"
 END
 
 CONTROLBAR:ForlongTrueHeartTrueFriend
@@ -83369,7 +83902,7 @@ CONTROLBAR:ForlongTrueHeartTrueFriend
 END
 
 CONTROLBAR:ToolTipForlongTrueHeartTrueFriend
-"Requiert le niveau 7 \n Type de modification : Sort \n Forlong renforce un héros allié, lui accordant 50% d'armure, 50% de gain d'expérience plus rapide et des temps de recharge de pouvoir 75% plus rapides pendant 30 secondes\nCliquez sur l'icône, puis cliquez sur le héros cible"
+"Requiert le niveau 7 \n Type de modificateur : Sort \n Forlong renforce un héros allié, lui accordant 50 % d'armure, 50 % de gain d'expérience plus rapide et des temps de recharge de pouvoir 75 % plus rapides \n\n Durée : 30 s \n Temps de recharge : 2 min\n Cliquez sur l'icône, puis cliquez sur le héros cible"
 END
 
 UPGRADE:DreadHelmet
@@ -83401,7 +83934,7 @@ CONTROLBAR:PurchaseUpgradeSerratedArmor
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeSerratedArmor
-"Améliore ce troll avec une armure dentelée \n Augmente considérablement les points de vie du troll et réduit la décélération des écrasements \n Diminue la vitesse du Troll de pierre de 7%"
+"Améliore ce troll avec une armure dentelée \n Augmente les points de vie du troll de 650 et réduit la décélération des écrasements de 50 % \n Diminue la vitesse du Troll de pierre de 7 %"
 END
 
 UPGRADE:ScytheGauntlets
@@ -83885,7 +84418,7 @@ CONTROLBAR:EyesoftheCrow
 END
 
 CONTROLBAR:ToolTipEyesoftheCrow
-"Requiert : Niveau 2\nLes Archers Longs bénéficient de +25 % de portée et de +25 % de dégâts, au prix de -25 % de vitesse de déplacement pendant 20 secondes\n\nTemps de récupération : 3 min\nCliquez gauche pour activer"
+"Requiert le niveau 2 \n Les Archers Longs bénéficient de +25 % de portée et de +25 % de dégâts, au prix de -25 % de vitesse de déplacement\n \n Durée : 20 s \n Temps de recharge : 3 min \n Cliquez gauche pour activer"
 END
 
 CONTROLBAR:WildCharge
@@ -83893,7 +84426,7 @@ CONTROLBAR:WildCharge
 END
 
 CONTROLBAR:ToolTipWildCharge
-"Requiert : Niveau 2\nLes Éclaireurs bénéficient de +15 % de vitesse et de piétinement accru, au prix de -25 % d'armure pendant 20 secondes\n\nTemps de récupération : 3 min\nCliquez gauche pour activer"
+"Requiert le niveau 2 \n Les Éclaireurs bénéficient de +15 % de vitesse et de piétinement accru, au prix de -25 % d'armure\n \n Durée : 20 s \n Temps de recharge : 3 min \n Cliquez gauche pour activer"
 END
 
 CONTROLBAR:ThickSkull
@@ -84045,7 +84578,7 @@ CONTROLBAR:SpecialAbilityIsengardFocusInfantry
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusInfantry
-"Sélectionnez pour activer\nFournit des bonus aux Uruk-hai combattants, aux Uruk-hai Pikemen et aux Porteurs de bouclier Uruk-hai +30 % de dégâts, +70 % d'expérience de combat\nDiminue le prix de 20 %\nTemps de recherche : 45 s"
+"Sélectionnez pour activer \n Fournit des bonus aux Uruk-hai combattants, aux Uruk-hai Pikemen et aux Porteurs de bouclier Uruk-hai +30 % de dégâts, +70 % d'expérience de combat \n Diminue le prix de 20 % \n \n Temps de recherche : 45 s"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusInfantry_WhiteHand
@@ -84057,7 +84590,7 @@ CONTROLBAR:SpecialAbilityIsengardFocusDunland
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusDunland
-"Sélectionnez pour activer\nFournit des bonus aux hommes sauvages et aux Dunlendings\n+15 % d'armure, +70 % d'expérience de combat\nDiminue le prix de 10 %\nTemps de recherche : 45 s"
+"Sélectionnez pour activer \n Fournit des bonus aux hommes sauvages et aux Dunlendings \n +15 % d'armure, +70 % d'expérience de combat \n Diminue le prix de 10 % \n \n Temps de recherche : 45 s"
 END
 
 CONTROLBAR:SpecialAbilityIsengardFocusOrcs
@@ -84073,7 +84606,7 @@ CONTROLBAR:SpecialAbilityIsengardFocusArcher
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusArcher
-"Sélectionnez pour activer\nFournit des bonus aux Éclaireurs et aux Arbalétriers Uruk-hai\n+35 % de dégâts, +25 % de portée, +80 % d'expérience de combat\nTemps de recherche : 45 s"
+"Sélectionnez pour activer \n Fournit des bonus aux Éclaireurs et aux Arbalétriers Uruk-hai \n +35 % de dégâts, +25 % de portée, +80 % d'expérience de combat \n \n Temps de recherche : 45 s"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusArcher_WhiteHand
@@ -84085,7 +84618,7 @@ CONTROLBAR:SpecialAbilityIsengardFocusWarg
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusWarg
-"Sélectionnez pour activer\nOffre des bonus aux Chevaucheurs de Wargs\n+30 % de dégâts, +20 % d'armure, +100 % d'expérience de combat\nRéduit le coût de 25 %\nTemps de recherche : 45 s"
+"Sélectionnez pour activer \n Offre des bonus aux Chevaucheurs de Wargs \n +30 % de dégâts, +20 % d'armure, +100 % d'expérience de combat \n Réduit le coût de 25 % \n \n Temps de recherche : 45 s"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusWarg_WhiteHand
@@ -84097,7 +84630,7 @@ CONTROLBAR:SpecialAbilityIsengardFocusSiege
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusSiege
-"Sélectionnez pour activer\nFournit des bonus à l'équipement de siège\n+30 % de dégâts, +5 % de vitesse\nDiminue le prix de 15 %\nTemps de recherche : 45 s"
+"Sélectionnez pour activer \n Fournit des bonus à l'équipement de siège \n +30 % de dégâts, +5 % de vitesse \n Diminue le prix de 15 % \n \n Temps de recherche : 45 s"
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusSiege_WhiteHand
@@ -84109,7 +84642,7 @@ CONTROLBAR:SpecialAbilityIsengardFocusForge
 END
 
 CONTROLBAR:ToolTipSpecialAbilityIsengardFocusForge
-"Sélectionnez pour activer\nDiminue le coût des améliorations\nAugmente également l'armure globale de 3 % et les dégâts de 4 %\nDiminue le prix des améliorations de 20 %\nTemps de recherche : 45 s"
+"Sélectionnez pour activer \n Diminue le coût des améliorations \n Augmente également l'armure globale de 3 % et les dégâts de 4 % \n Diminue le prix des améliorations de 20 % \n \n Temps de recherche : 45 s"
 END
 
 CONTROLBAR:ConstructRohanMangonelExpansion
@@ -84120,12 +84653,20 @@ CONTROLBAR:ToolTipConstructRohanMangonelExpansion
 "Arme défensive à longue portée"
 END
 
+CONTROLBAR:HuntingSpears
+"Lancer de lances (&Z)"
+END
+
+CONTROLBAR:ToolTipThrowHuntingSpears
+"Les trolls des neiges lancent leurs lances avec une force redoutable, infligeant des dégâts modérés et renversant les unités d'infanterie dans un large rayon\n Clic gauche sur l'icône puis clic gauche sur la cible"
+END
+
 CONTROLBAR:TrollishRage
-"Rage des &Trolls"
+"&Rage des Trolls"
 END
 
 CONTROLBAR:ToolTipTrollishRage
-"Requiert le niveau 2\nLes trolls des neiges lancent leurs lances avec une force redoutable, infligeant des dégâts accrus et renversant les unités dans un large rayon\n Clic gauche sur l'icône puis clic gauche sur la cible"
+"Requiert le niveau 2 \n Les trolls des neiges gagnent temporairement +50 % de dégâts, +40 % de vitesse et -20 % de décélération des écrasements pendant 20 secondes \n Clic gauche sur l'icône pour activer"
 END
 
 CONTROLBAR:MerryBlade
@@ -84183,6 +84724,22 @@ CONTROLBAR:ToolTipBuildWildMountainOrcBruteHorde
 "Fort contre la cavalerie et les héros \n Capables de changer de formation pour améliorer leurs capacités défensives\n \n Chargés de garder les vallées froides et les contreforts du territoire contrôlé par les Orcs, ces piquiers sont connus pour tendre des embuscades aux éclaireurs elfes."
 END
 
+OBJECT:WildWargArcher
+"Chasseur Orque des Montagnes"
+END
+
+OBJECT:WildWargArcherHorde
+"Chasseurs Orques des Montagnes"
+END
+
+CONTROLBAR:ConstructWildWargArcher
+"Chasseurs Orques des Montagnes (&Z)"
+END
+
+CONTROLBAR:ToolTipBuildWildWargArcher
+"Fort contre les épéistes et les archers \n \n Bien que peu doués pour le tir à l'arc, certains orques traquent leur proie à dos de warg et choisissent de l'abattre à distance respectueuse."
+End
+
 OBJECT:WildMountainOrcScout
 "Éclaireur orc des montagnes"
 END
@@ -84200,7 +84757,7 @@ CONTROLBAR:ToolTipBuildWildMountainOrcScoutHorde
 END
 
 CONTROLBAR:ToolTipConstructGenericSentryTower
-"Tour défensive qui tire des flèches sur les ennemis proches.\nPeut être mise en garnison avec des archers pour augmenter les dégâts\nTemps de construction : 45 s"
+"Tour défensive qui tire des flèches sur les ennemis proches \n Peut être mise en garnison avec des archers pour augmenter les dégâts \n \n Temps de construction : 45 s"
 END
 
 CONTROLBAR:ToolTipConstructTalan
@@ -84244,7 +84801,7 @@ CONTROLBAR:PurchaseUpgradeMansblood
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeMansblood
-"Type de modificateur : Sort\nImprègne ce Berserker du sang de ses ennemis\nLe rayon des dégâts de zone des attaques du Berserker est définitivement porté à 15\nChaque attaque consécutive augmente les dégâts du Berserker de 10 % pendant 5 secondes\nTemps de recherche : 10 s"
+"Type de modificateur : Sort \n Imprègne ce Berserker du sang de ses ennemis \n Le rayon des dégâts de zone des attaques du Berserker est définitivement porté à 15\nChaque attaque consécutive augmente les dégâts du Berserker de 10 % pendant 5 secondes \n \n Temps de recherche : 10 s"
 END
 
 TOOLTIP:ThickSkin
@@ -84260,7 +84817,7 @@ CONTROLBAR:PurchaseUpgradeThickSkin
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeThickSkin
-"Une longue exposition aux coups forge une peau épaisse \n Le Berserker gagne en permanence +33 % d'armure contre toutes les sources de dégâts et une meilleure résistance aux dégâts d'écrasement \n Temps de recherche : 10 s"
+"Une longue exposition aux coups forge une peau épaisse \n Le Berserker gagne en permanence +33 % d'armure contre toutes les sources de dégâts et une meilleure résistance aux dégâts d'écrasement \n \n Temps de recherche : 10 s"
 END
 
 TOOLTIP:IronFist
@@ -84276,7 +84833,7 @@ CONTROLBAR:PurchaseUpgradeIronFist
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeIronFist
-"Type de modificateur : Commandement \n Confère à ce Berserker le rang de Capitaine \n Le Berserker gagne en permanence +10 % de vitesse de déplacement\nLes Uruks proches gagnent +15 % de dégâts et +15 % de vitesse de déplacement \n Temps de recherche : 10 s"
+"Type de modificateur : Commandement \n Confère à ce Berserker le rang de Capitaine \n Le Berserker gagne en permanence +10 % de vitesse de déplacement\nLes Uruks proches gagnent +15 % de dégâts et +15 % de vitesse de déplacement \n \n Temps de recherche : 10 s"
 END
 
 CONTROLBAR:LW_Unit_MordorGreatBeast
@@ -85300,7 +85857,7 @@ CONTROLBAR:PurchaseUpgradeGuldurFortressBlight
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGuldurFortressBlight
-"Condition préalable Colline de la Sorcellerie.\nLes unités ennemies entourant la forteresse subissent des dégâts\net se transforment en Wraiths lorsqu'elles meurent"
+"Condition préalable à la Colline de sorcellerie \n Augmente l'armure de la forteresse de 33 % \n Les unités ennemies entourant la forteresse subissent des dégâts \n et se transforment en Wraiths lorsqu'elles meurent"
 END
 
 UPGRADE:FortressGuldurBlight
@@ -85360,7 +85917,7 @@ CONTROLBAR:PurchaseUpgradeGuldurFortressSorcery
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeGuldurFortressSorcery
-"Requiert l'amélioration Peste\nAugmente l'armure de la forteresse de 65%\nPermet d'utiliser la capacité Ensnare\nEnsnare prend le contrôle des unités ennemies dans le rayon pendant 30 secondes\nLorsque l'effet d'Ensnare se termine, les ennemis enchevêtrés subissent des dégâts"
+"Requiert l'amélioration Peste \n Augmente l'armure de la forteresse de 35 % \n Permet d'utiliser la capacité Ensnare \n Ensnare prend le contrôle des unités ennemies dans le rayon pendant 30 secondes\n Lorsque l'effet d'Ensnare se termine, les ennemis enchevêtrés subissent des dégâts"
 END
 
 UPGRADE:FortressGuldurSorcery
@@ -85808,7 +86365,7 @@ CONTROLBAR:GuldurConcealment
 END
 
 CONTROLBAR:TooltipGuldurConcealment
-"Les unités et structures alliées dans la zone deviennent camouflées. \n Type d'Action : Malus actif. \n Les unités ennemies proches souffrent de -25% de dégâts et -25% d'armure durant 60 secondes. \n Annule le Charisme ennemi. \n Ne peut pas se cumuler avec les autres Malus. \n\n Clic gauche sur l'icône puis clic gauche sur la zone cible."
+"Les unités et structures alliées dans la zone deviennent camouflées \n Type de modificateur : Malus actif \n Les unités ennemies proches subissent -33 % de dégâts et -25 % d'armure\nAnnule le Charisme ennemi\n Dure 60 secondes \n Clic gauche sur l'icône puis clic gauche sur la zone cible"
 END
 
 CONTROLBAR:GuldurDarkHysteria
@@ -85892,7 +86449,7 @@ CONTROLBAR:GuldurWither
 END
 
 CONTROLBAR:TooltipGuldurWither
-"Endommage et désactive les structures dans la zone durant 30 secondes. \n\n Clic gauche sur l'icône puis clic gauche sur la cible."
+"Endommage les structures dans la zone et les désactive pendant 45 secondes \nLes unités ennemies prises dans le rayon initial du sort sont empoisonnées pendant 45 secondes \n Clic gauche sur l'icône puis clic gauche sur la cible"
 End
 
 CONTROLBAR:GuldurGreenMist
@@ -85932,7 +86489,7 @@ CONTROLBAR:ConstructGuldurPorter
 END
 
 CONTROLBAR:ToolTipConstructGuldurPorter
-"Cet esprit elfe désincarné peut invoquer une structure avant de disparaître\n Limité à 5"
+"Cet esprit elfe désincarné peut invoquer une structure avant de disparaître\nLimité à 7"
 End
 
 CONTROLBAR:ToolTipConstructGuldurPorterWotR
@@ -85944,7 +86501,7 @@ CONTROLBAR:GuldurShade
 END
 
 CONTROLBAR:ToolTipGuldurShade
-"L'Ombre disparaîtra après avoir invoqué une structure. \n Type d'Action : Malus Passif. \n Les unités ennemies proches souffrent de -15% de vitesse, -10% de dégâts et -10% d'armure. \n Ne peut pas se cumuler avec d'autres Malus. \n\n Capacité Passive"
+"Les unités de Dol Guldur proches affectées par Slow Decay ne sont plus drainées au fil du temps \n\nL'Ombre disparaîtra après avoir invoqué une structure \n Type de modificateur : Malus passif \n Les unités ennemies proches subissent -15 % de vitesse, -10 % de dégâts et -10 % d'armure \n Capacité passive"
 End
 
 CONTROLBAR:GuldurShadeDecoy
@@ -86793,7 +87350,7 @@ CONTROLBAR:SallyForth
 END
 
 CONTROLBAR:TooltipSallyForth
-"Requiert le niveau 2\nLes Hommes d'Armes et les troupes des Fiefs à proximité gagnent\n+33% de dégâts et une résistance aux repoussages pendant 15 secondes\nCliquez gauche pour activer"
+"Requiert le niveau 2 \n Les Hommes d'Armes et les troupes des Fiefs à proximité gagnent +33 % de dégâts et une résistance aux repoussages \n\n Durée : 15 s \n Temps de recharge : 4 min\n Cliquez gauche pour activer"
 END
 
 CONTROLBAR:BlackUrukDespoiler
@@ -87093,7 +87650,7 @@ CONTROLBAR:TaurielSummon
 END
 
 CONTROLBAR:ToolTipTaurielSummon
-"Requiert le niveau 3\nTauriel appelle un groupe de Rangers Sylvains stationnaires pour défendre l'emplacement ciblé\nIls sont immobiles, mais restent furtifs lorsqu'ils n'attaquent pas\nCliquez gauche sur l'icône, puis cliquez gauche sur l'emplacement accessible"
+"Requiert le niveau 4 \n Tauriel appelle un groupe de Rangers Sylvains stationnaires pour défendre l'emplacement ciblé\nIls sont immobiles, mais restent furtifs lorsqu'ils n'attaquent pas\n Cliquez gauche sur l'icône, puis cliquez gauche sur l'emplacement accessible"
 END
 
 CONTROLBAR:TaurielDecisiveStrike
@@ -87105,11 +87662,11 @@ CONTROLBAR:TaurielEscape
 END
 
 CONTROLBAR:TooltipTaurielEscape
-"Requiert le niveau 8\nTauriel est capable de disparaître dans les arbres à sa guise\nTauriel se téléporte vers la zone ciblée\nCliquez gauche sur l'icône, puis cliquez gauche sur l'emplacement accessible"
+"Requiert le niveau 10 \n Tauriel est capable de disparaître dans les arbres à sa guise \nTauriel se téléporte vers la zone ciblée \nCliquez gauche sur l'icône, puis cliquez gauche sur l'emplacement accessible"
 END
 
 CONTROLBAR:ToolTipTaurielDecisiveStrike
-"Requiert le niveau 5\nTauriel utilise ses deux dagues pendant 30 secondes\nAugmente les dégâts d'attaque de +33 % et inflige des dégâts en zone\nCliquez gauche pour activer"
+"Requiert le niveau 8\nTauriel utilise ses deux dagues pendant 30 secondes\nAugmente les dégâts d'attaque de +33 % et inflige des dégâts en zone\nCliquez gauche pour activer"
 END
 
 CONTROLBAR:TaurielFleetFooted
@@ -87117,7 +87674,7 @@ CONTROLBAR:TaurielFleetFooted
 END
 
 CONTROLBAR:ToolTipTaurielFleetFooted
-"Requiert le niveau 4\nType de modification : Sort\nL'infanterie à proximité gagne +20 % de vitesse de déplacement pendant 30 secondes\nCliquez gauche pour activer"
+"Requiert le niveau 6 \n Type de modificateur : Sort \n L'infanterie à proximité gagne +20 % de vitesse de déplacement pendant 30 secondes\nCliquez gauche pour activer"
 END
 
 //------------ Legolas ---------------
@@ -88899,7 +89456,7 @@ CONTROLBAR:CurseWindDemon
 "Malédiction du Démon du Vent"
 End
 CONTROLBAR:TooltipCurseWindDemon
-"Toutes les unités dans le rayon sont dispersées et subissent des dégâts \n Clic gauche sur l'icône puis clic gauche sur la zone cible"
+"Toutes les unités dans le rayon sont dispersées et subissent des dégâts \n Les unités ennemies prises dans le rayon sont ralenties de 33 % pendant 10 secondes \n Clic gauche sur l'icône puis clic gauche sur la zone cible"
 End
 CONTROLBAR:ThreatofMordor
 //"Threat of Mordor"
@@ -88924,7 +89481,7 @@ CONTROLBAR:UnrelentingSun
 "Soleil Implacable"
 End
 CONTROLBAR:TooltipUnrelentingSun
-"Annule Pluie Verglaçante, Bénédiction d'Ulmo, Lumière Crépusculaire, Hiver Blanc et Ténèbres.\n Les unités ennemies sur la carte sont ralenties de -33% et subissent des dégâts sur la durée pendant 15 secondes.\n Modifier Type : Buff \n Les unités Haradwaith gagnent +20% de vitesse de déplacement pendant 15 secondes.\n\nClic gauche pour activer"
+"Annule Pluie Verglaçante, Bénédiction d'Ulmo, Extinction des Lumières, Hiver Blanc et Ténèbres\n Les unités ennemies sur la carte sont ralenties de -25 % pendant 20 secondes et subissent des dégâts sur la durée pendant 20 secondes\n Type de modificateur : Buff \n Les unités Haradwaith gagnent +20 % de vitesse de déplacement pendant 20 secondes\n\nClic gauche pour activer"
 End
 OBJECT:HaradOasis
 "Oasis"
@@ -90887,7 +91444,7 @@ CONTROLBAR:PurchaseUpgradeHaradFortressNafarat
 END
 
 CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressNafarat
-"Soigne les troupes à proximité"
+"Soigne les troupes à proximité et reconstitue les unités tombées \n Ajoute 1500 points de vie supplémentaires à la forteresse"
 END
 
 CONTROLBAR:PurchaseUpgradeHaradFortressMahud
@@ -91350,7 +91907,7 @@ CONTROLBAR:ArmorofDoriath
 END
 
 CONTROLBAR:ToolTipArmorofDoriath
-"Nécessite Sanctuaire Caché Niveau 2\nLes unités ciblées sont améliorées en permanence avec des armures usées par le temps.\n Les unités ciblées s'autosoignent 50% plus rapidement, gagnent +60 points de vie et reflètent les dégâts subis mais perdent -10% de vitesse de déplacement \n Clic gauche sur l'icône, puis clic gauche sur les unités ciblées."
+"Requiert le Sanctuaire caché de niveau 2\nLes unités ciblées sont améliorées en permanence avec des armures usées par le temps\n Les unités ciblées s'autosoignent 50 % plus rapidement, gagnent +75 points de vie et reflètent les dégâts subis mais perdent -5 % de vitesse de déplacement \n Clic gauche sur l'icône, puis clic gauche sur les unités ciblées"
 END
 
 CONTROLBAR:StatueOfAmroth
@@ -92639,7 +93196,7 @@ CONTROLBAR:ToolTipBuildAngmarTombGuardHorde
 "Requiert le niveau 3 Tour d'Angmar\nFort contre la cavalerie\n\nDe nombreux tunnels sombres et tombes furent creusés dans Carn Dûm pour abriter les sujets du Roi-Sorcier et les tenir cachés aux yeux curieux des rois d'Arnor. Ils étaient gardés par d'anciens orcs à l'esprit unique, pourris et en décomposition."
 END
 CONTROLBAR:ToolTipConstructGuldurPorter_Angmar
-"Cet esprit Dúnadan désincarné peut invoquer une structure avant de disparaître\nLimité à 5"
+"Cet esprit Dúnadan désincarné peut invoquer une structure avant de disparaître\nLimité à 7"
 End
 CONTROLBAR:ConstructAngmarBastion2Upgrade
 "Améliorer la Tour d'Angmar au niveau 2 (&U)"
@@ -93785,10 +94342,10 @@ CONTROLBAR:BalrogHotkey
 "Fléau de Durin [&T]"
 END
 CONTROLBAR:ToolTipDurinsBane
-"Détruit un héros nain ennemi ciblé\nCliquez gauche puis cliquez gauche sur le héros ciblé"
+"Le Fléau de Durin saisit et incinère un héros nain ennemi proche\nCliquez gauche pour activer"
 END
 CONTROLBAR:ToolTipDurinsBaneRing
-"Le Fléau de Durin est enflammé en permanence et les unités ennemies à proximité subissent des dégâts de feu\nCapacité passive\nLorsqu'elle est activée, détruit le héros ennemi ciblé\n(n'inflige que 50 % des dégâts totaux à Gandalf, Elessar, Saroumane, Roi-Sorcier, Bolg, Galadriel, Elrond, Glorfindel, Thranduil, Théoden, Nécromancien, Roi Doré)\nClique gauche puis clique gauche sur le héros ciblé"
+"Le Fléau de Durin est enflammé en permanence, annule le Charisme ennemi proche et les unités ennemies à proximité subissent des dégâts de feu\nCapacité passive\nLorsqu'elle est activée, le Fléau de Durin saisit et incinère un héros nain ennemi proche\nCliquez gauche pour activer"
 END
 CONTROLBAR:SpecialAbilityDurinsBaneIgnite
 "Enflamme&r"
@@ -99209,7 +99766,7 @@ CONTROLBAR:EreborGreatDeeds
 END
 
 CONTROLBAR:ToolTipEreborGreatDeeds
-"Nécessite Niveau 5\n Type de modificateur : Sort\nLes Gardes de Durin marquent un ennemi\nPendant 30 secondes les Gardes de Durin gagnent +25% de dégâts et d'armure lorsqu'ils sont près de l'ennemi choisi\nCliquez gauche puis cliquez gauche sur l'unité ennemie ciblée"
+"Requiert le niveau 3 \n Type de modificateur : Sort\nLes Gardes de Durin marquent un ennemi\n Pendant 30 secondes les Gardes de Durin gagnent +25 % de dégâts et d'armure lorsqu'ils sont près de l'ennemi choisi\n\n Cliquez gauche puis cliquez gauche sur l'unité ennemie ciblée"
 END
 
 CONTROLBAR:CustodianCharge
@@ -99217,7 +99774,7 @@ CONTROLBAR:CustodianCharge
 END
 
 CONTROLBAR:ToolTipCustodianCharge
-"Nécessite Niveau 3\nLes Gardes de Durin gagnent +25% de dégâts, +20% de vitesse de déplacement et peuvent piétiner les ennemis pendant 20 secondes\nCliquez gauche pour activer"
+"Type de modificateur : Buff\nLes Gardes de Durin chargent et gagnent +40 % de vitesse de déplacement, +25 % de dégâts et peuvent piétiner les ennemis pendant 20 secondes\nCliquez gauche pour activer"
 END
 
 CONTROLBAR:EreborCustodianDuty
@@ -107039,4 +107596,466 @@ OBJECT:KhazadExpeditionary
 END
 
 ///////////////
+
+
+
+///// STATS SCREEN (STATS:Rank<Side><level>, level 1-10; tabs hidden on the Stats screen use STATS:UnknownRank and SIDE:Unknown)
+SIDE:Unknown
+"???"
+END
+
+STATS:UnknownRank
+"???"
+END
+
+// Gondor
+STATS:RankMen1
+"Lancier conscrit"
+END
+
+STATS:RankMen2
+"Homme d'armes"
+END
+
+STATS:RankMen3
+"Chevalier"
+END
+
+STATS:RankMen4
+"Gardien de la Porte"
+END
+
+STATS:RankMen5
+"Garde de la Citadelle"
+END
+
+STATS:RankMen6
+"Lieutenant"
+END
+
+STATS:RankMen7
+"Capitaine"
+END
+
+STATS:RankMen8
+"Prince"
+END
+
+STATS:RankMen9
+"Intendant"
+END
+
+STATS:RankMen10
+"Haut Roi"
+END
+
+// Rohan
+STATS:RankRohan1
+"Serviteur de la Maison"
+END
+
+STATS:RankRohan2
+"Céorl"
+END
+
+STATS:RankRohan3
+"Guerrier monté"
+END
+
+STATS:RankRohan4
+"Portier"
+END
+
+STATS:RankRohan5
+"Garde du Roi"
+END
+
+STATS:RankRohan6
+"Ætheling"
+END
+
+STATS:RankRohan7
+"Troisième Maréchal"
+END
+
+STATS:RankRohan8
+"Deuxième Maréchal"
+END
+
+STATS:RankRohan9
+"Premier Maréchal"
+END
+
+STATS:RankRohan10
+"Seigneur de la Marche"
+END
+
+// Erebor
+STATS:RankDwarves1
+"Mineur"
+END
+
+STATS:RankDwarves2
+"Bricoleur"
+END
+
+STATS:RankDwarves3
+"Gardien de la forge"
+END
+
+STATS:RankDwarves4
+"Marchand"
+END
+
+STATS:RankDwarves5
+"Nain d'armes"
+END
+
+STATS:RankDwarves6
+"Garde Khazad"
+END
+
+STATS:RankDwarves7
+"Vétéran d'Azanulbizar"
+END
+
+STATS:RankDwarves8
+"Compagnon de Thorin"
+END
+
+STATS:RankDwarves9
+"Conseiller royal"
+END
+
+STATS:RankDwarves10
+"Roi sous la Montagne"
+END
+
+// Lothlorien
+STATS:RankElves1
+"Habitant des arbres"
+END
+
+STATS:RankElves2
+"Garde-frontière"
+END
+
+STATS:RankElves3
+"Porte-lance"
+END
+
+STATS:RankElves4
+"Sentinelle du Náith"
+END
+
+STATS:RankElves5
+"Capitaine de Caras Galadhon"
+END
+
+STATS:RankElves6
+"Maître du savoir"
+END
+
+STATS:RankElves7
+"Noble sinda"
+END
+
+STATS:RankElves8
+"Suivante"
+END
+
+STATS:RankElves9
+"Seigneur du Bois Doré"
+END
+
+STATS:RankElves10
+"Gardienne de Nenya"
+END
+
+// Rivendell
+STATS:RankArnor1
+"Habitant de la Vallée"
+END
+
+STATS:RankArnor2
+"Érudit"
+END
+
+STATS:RankArnor3
+"Gardien d'Imladris"
+END
+
+STATS:RankArnor4
+"Gardien du savoir"
+END
+
+STATS:RankArnor5
+"Poète vénéré"
+END
+
+STATS:RankArnor6
+"Seigneur noldo"
+END
+
+STATS:RankArnor7
+"Gondolindon"
+END
+
+STATS:RankArnor8
+"Lambengolmo"
+END
+
+STATS:RankArnor9
+"Héraut d'Elrond"
+END
+
+STATS:RankArnor10
+"Seigneur d'Imladris"
+END
+
+// Woodland Realm
+STATS:RankMirkwood1
+"Chasseur elfe sylvestre"
+END
+
+STATS:RankMirkwood2
+"Ithilron"
+END
+
+STATS:RankMirkwood3
+"Guetteur des clairières"
+END
+
+STATS:RankMirkwood4
+"Tonnelier"
+END
+
+STATS:RankMirkwood5
+"Garde de la Porte"
+END
+
+STATS:RankMirkwood6
+"Maître d'armes sinda"
+END
+
+STATS:RankMirkwood7
+"Noble de la Cour"
+END
+
+STATS:RankMirkwood8
+"Maître du vin"
+END
+
+STATS:RankMirkwood9
+"Jeune Prince"
+END
+
+STATS:RankMirkwood10
+"Roi des Elfes"
+END
+
+// Mordor
+STATS:RankMordor1
+"Snaga d'Ungol"
+END
+
+STATS:RankMordor2
+"Racaille de Gorgoroth"
+END
+
+STATS:RankMordor3
+"Guerrier de Morgul"
+END
+
+STATS:RankMordor4
+"Maraudeur Uruk noir"
+END
+
+STATS:RankMordor5
+"Troll des montagnes"
+END
+
+STATS:RankMordor6
+"Capitaine Olog"
+END
+
+STATS:RankMordor7
+"Lieutenant de la Tour Sombre"
+END
+
+STATS:RankMordor8
+"Main de Sauron"
+END
+
+STATS:RankMordor9
+"Seigneur des Nazgûl"
+END
+
+STATS:RankMordor10
+"Seigneur Noir"
+END
+
+// Isengard
+STATS:RankIsengard1
+"Larbin semi-orque"
+END
+
+STATS:RankIsengard2
+"Ruffian"
+END
+
+STATS:RankIsengard3
+"Racaille orque"
+END
+
+STATS:RankIsengard4
+"Dompteur de Wargs"
+END
+
+STATS:RankIsengard5
+"Guerrier Uruk"
+END
+
+STATS:RankIsengard6
+"Berserker"
+END
+
+STATS:RankIsengard7
+"Maître de siège"
+END
+
+STATS:RankIsengard8
+"Garde d'Angrenost"
+END
+
+STATS:RankIsengard9
+"Pantin du Magicien Blanc"
+END
+
+STATS:RankIsengard10
+"Seigneur d'Orthanc"
+END
+
+// Misty Mountains
+STATS:RankWild1
+"Rat familier de Lug"
+END
+
+STATS:RankWild2
+"Hurleur gobelin"
+END
+
+STATS:RankWild3
+"Habitant des huttes"
+END
+
+STATS:RankWild4
+"Pillard de Gundabad"
+END
+
+STATS:RankWild5
+"Chef de la Moria"
+END
+
+STATS:RankWild6
+"Chevaucheur de chauves-souris"
+END
+
+STATS:RankWild7
+"Garde du corps de Bolg"
+END
+
+STATS:RankWild8
+"Chaman noir"
+END
+
+STATS:RankWild9
+"Rejeton d'Azog"
+END
+
+STATS:RankWild10
+"Valarauko"
+END
+
+// Dol Guldur
+STATS:RankGuldur1
+"Esclave torturé"
+END
+
+STATS:RankGuldur2
+"Fossoyeur"
+END
+
+STATS:RankGuldur3
+"Spectre désincarné"
+END
+
+STATS:RankGuldur4
+"Snaga mutilé"
+END
+
+STATS:RankGuldur5
+"Ombre gémissante"
+END
+
+STATS:RankGuldur6
+"Tourmenteur"
+END
+
+STATS:RankGuldur7
+"Lame-spectre"
+END
+
+STATS:RankGuldur8
+"Seigneur-sorcier"
+END
+
+STATS:RankGuldur9
+"Lieutenant de Dol Guldur"
+END
+
+STATS:RankGuldur10
+"Nécromancien"
+END
+
+// Haradwaith
+STATS:RankAngmar1
+"Guerrier tribal"
+END
+
+STATS:RankAngmar2
+"Épée du Harondor"
+END
+
+STATS:RankAngmar3
+"Corsaire pillard"
+END
+
+STATS:RankAngmar4
+"Cavalier de mûmak"
+END
+
+STATS:RankAngmar5
+"Seigneur de guerre"
+END
+
+STATS:RankAngmar6
+"Porteur de serpent"
+END
+
+STATS:RankAngmar7
+"Seigneur d'Umbar"
+END
+
+STATS:RankAngmar8
+"Grand Vizir"
+END
+
+STATS:RankAngmar9
+"Héraut de Zigûr"
+END
+
+STATS:RankAngmar10
+"Le Roi Doré"
+END
 
